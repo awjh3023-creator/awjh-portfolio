@@ -1,0 +1,16 @@
+/* The host owns overview scrolling; use its viewport, never iframe height,
+   for minimum heights so ResizeObserver cannot create a sizing feedback loop. */
+html.portfolio-embed,
+html.portfolio-embed body { overflow: clip; }
+html.portfolio-embed .film { min-height: max(760px, var(--portfolio-viewport-height, 760px)); }
+html.portfolio-embed .film__title { top: clamp(126px, calc(var(--portfolio-viewport-height, 760px) * .15), 176px); }
+html.portfolio-embed .film__introduction { top: clamp(138px, calc(var(--portfolio-viewport-height, 760px) * .17), 195px); }
+@media (max-width: 1100px), (max-aspect-ratio: 1/1) {
+  html.portfolio-embed .film { min-height: var(--portfolio-viewport-height, 760px); }
+  html.portfolio-embed .film__title { top: auto; }
+  html.portfolio-embed .is-viewing .film { height: var(--portfolio-viewport-height, 760px); }
+}
+/* One scroll container per detail viewport: panel on desktop, dialog on mobile. */
+html.portfolio-embed .focus-panel,
+html.portfolio-embed .controller-focus,
+html.portfolio-embed .detail-sheet { overscroll-behavior: contain; }

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="TRIAD 产品系列。玩出新境，探索不止。发现游戏手柄、四旋翼无人机与机械键盘，让热爱与灵感自由发生。">
+  <title>TRIAD — 玩出新境，探索不止。</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css?v=c4d-web-final14-20260908&media=20261004">
+  <link rel="stylesheet" href="./controller-focus.css?v=detail-motion-20260906&media=20261004">
+  <link rel="stylesheet" href="./portfolio-embed.css?v=portfolio-20260906&media=20261004">
+  <script type="module" src="./portfolio-embed.js?v=c4d-loader-fix4-20260910&media=20261004"></script>
+</head>
+<body>
+  <a class="skip-link editorial-ui" href="#product-controller">跳到产品介绍</a>
+  <main class="film" id="exhibition" aria-label="TRIAD 产品系列">
+    <div class="film__stage" aria-label="三产品展厅影片">
+      <video class="film__video is-active" id="exhibition-film" muted playsinline preload="none" poster="./assets/empty-exhibition-5404x3040.png?media=20261004">你的浏览器无法播放此影片。</video>
+      <video class="film__video" id="exhibition-film-next" muted playsinline preload="none" aria-hidden="true"></video>
+      <button class="controller-hotspot" id="controller-hotspot" type="button" aria-haspopup="dialog" aria-label="聚焦游戏手柄，查看设计细节"><span>探索手柄 <b aria-hidden="true">↗</b></span></button>
+      <button class="controller-hotspot" id="drone-hotspot" type="button" aria-haspopup="dialog" aria-label="聚焦四旋翼无人机，查看设计细节"><span>探索无人机 <b aria-hidden="true">↗</b></span></button>
+      <button class="controller-hotspot" id="keyboard-hotspot" type="button" aria-haspopup="dialog" aria-label="聚焦机械键盘，查看设计细节"><span>探索键盘 <b aria-hidden="true">↗</b></span></button>
+    </div>
+    <div class="film__grade" aria-hidden="true"></div>
+    <header class="film__header editorial-ui" data-reveal>
+      <a class="wordmark" href="#exhibition" aria-label="TRIAD 首页">
+        <svg class="brand-mark" viewBox="0 0 30 27" aria-hidden="true"><path d="M15 2 2 25h8L19 9m1 4 7 12h-8"/></svg>
+        TRIAD<span class="wordmark__caption">FUTURE OBJECTS</span>
+      </a>
+    </header>
+    <section class="film__title editorial-ui" aria-labelledby="exhibition-title" data-reveal>
+      <p class="eyebrow">PLAY / FLY / CREATE</p>
+      <h1 id="exhibition-title">玩心，<span>不设限。</span></h1>
+    </section>
+    <aside class="film__introduction editorial-ui" aria-label="系列理念" data-reveal style="--reveal-delay: 160ms">
+      <p class="introduction-category">游戏 · 飞行 · 创作</p>
+      <p>点击产品，探索设计细节</p>
+    </aside>
+    <div class="film__bottom">
+      <section class="product-rail editorial-ui" aria-label="探索三款产品">
+        <button class="product-entry" type="button" data-detail="drone" aria-haspopup="dialog" data-reveal style="--reveal-delay: 70ms">
+          <span class="product-entry__category">FLIGHT</span>
+          <span class="product-entry__name">四旋翼无人机<small>换个视角，看世界</small></span>
+          <span class="product-entry__action">了解产品<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></span>
+        </button>
+        <button class="product-entry" id="product-controller" type="button" data-detail="controller" aria-haspopup="dialog" data-reveal style="--reveal-delay: 140ms">
+          <span class="product-entry__category">CONTROL</span>
+          <span class="product-entry__name">游戏手柄<small>尽兴，不止一局</small></span>
+          <span class="product-entry__action">了解产品<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></span>
+        </button>
+        <button class="product-entry" type="button" data-detail="keyboard" aria-haspopup="dialog" data-reveal style="--reveal-delay: 210ms">
+          <span class="product-entry__category">TYPE</span>
+          <span class="product-entry__name">机械键盘<small>把灵感，写成可能</small></span>
+          <span class="product-entry__action">了解产品<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></span>
+        </button>
+      </section>
+      <div class="mobile-about editorial-ui" data-reveal><span>TRIAD · 玩出新可能</span></div>
+    </div>
+    <p class="sr-only" id="ui-announcement" role="status"></p>
+  </main>
+  <dialog class="controller-focus" id="controller-focus" aria-labelledby="focus-title" data-product="controller">
+    <header class="focus-header">
+      <button class="focus-return" type="button" data-focus-close autofocus><span aria-hidden="true">←</span>返回总览</button>
+      <span class="focus-brand" aria-hidden="true">TRIAD <i>/</i> CONTROL</span>
+      <div class="focus-actions">
+        <button id="focus-playback" class="focus-icon" type="button" aria-label="暂停动态画面" title="暂停动态画面"><svg class="focus-pause-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5v10M13 5v10"/></svg><svg class="focus-play-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 9 6-9 6Z"/></svg></button>
+        <button class="focus-icon" type="button" data-focus-close aria-label="关闭手柄详情"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+      </div>
+    </header>
+    <div class="focus-canvas" aria-hidden="true"></div>
+    <button class="focus-scene-return" type="button" aria-label="点击产品画面，返回展厅总览"><span><b aria-hidden="true">↙</b> 点击画面，返回总览</span></button>
+    <div class="focus-scene-label" aria-hidden="true"><span>CONTROL</span><i></i><span>尽兴，不止一局。</span></div>
+    <section class="focus-panel" aria-label="游戏手柄设计细节">
+      <div class="focus-intro focus-reveal" style="--step: 0">
+        <p class="focus-eyebrow"><span></span>THE ART OF PLAY</p>
+        <h2 id="focus-title">尽兴，<br><em>不止一局。</em></h2>
+        <p class="focus-lede">游戏手柄 <span>/</span> 从掌心的轮廓，到指尖的光。</p>
+      </div>
+      <div class="focus-study focus-reveal" style="--step: 1">
+        <div class="focus-study-heading"><h3>产品设计细节</h3><span>正面设计图</span></div>
+        <div class="focus-detail-image" id="focus-detail-image" aria-label="手柄原图局部特写">
+          <span class="focus-image-index" id="focus-image-index" aria-hidden="true">01 / 03</span>
+          <div class="focus-crop" data-crop="stick"><img alt="原图中左摇杆的纹理与冰蓝环形细节" decoding="async"></div>
+          <div class="focus-crop" data-crop="keys" hidden><img alt="原图中的 A、B、X、Y 四个独立按键" decoding="async"></div>
+          <div class="focus-crop" data-crop="light" hidden><img alt="原图顶部沿外壳轮廓延伸的冰蓝灯带" decoding="async"></div>
+          <span class="focus-image-caption" id="focus-image-caption">ANALOG / 01</span>
+          <p class="focus-image-status" role="status">正在读取高清原图…</p>
+          <button class="focus-image-retry" type="button" hidden>重新加载原图</button>
+        </div>
+        <div class="focus-tabs" role="tablist" aria-label="选择手柄细节">
+          <button type="button" id="focus-tab-stick" role="tab" aria-controls="focus-feature" aria-selected="true" data-feature="stick"><span>01</span>摇杆布局<i aria-hidden="true"></i></button>
+          <button type="button" id="focus-tab-keys" role="tab" aria-controls="focus-feature" aria-selected="false" tabindex="-1" data-feature="keys"><span>02</span>独立按键<i aria-hidden="true"></i></button>
+          <button type="button" id="focus-tab-light" role="tab" aria-controls="focus-feature" aria-selected="false" tabindex="-1" data-feature="light"><span>03</span>冰蓝灯带<i aria-hidden="true"></i></button>
+          <span class="focus-tab-track" aria-hidden="true"></span>
+        </div>
+        <div class="focus-detail-map" aria-label="设计原图细节定位">
+          <div class="focus-map-visual" aria-hidden="true"><img id="focus-map-image" alt="" decoding="async"><svg id="focus-map-svg"><rect id="focus-map-area" x="0" y="0" width="0" height="0"/></svg></div>
+          <div class="focus-map-guide"><p>DETAIL LOCATOR <span id="focus-map-label">摇杆布局</span></p><div class="focus-map-controls" aria-label="定位产品细节"><button type="button" data-map-index="0" aria-pressed="true">01</button><button type="button" data-map-index="1" aria-pressed="false">02</button><button type="button" data-map-index="2" aria-pressed="false">03</button></div></div>
+        </div>
+      </div>
+      <div class="focus-feature focus-reveal" id="focus-feature" role="tabpanel" aria-labelledby="focus-tab-stick" tabindex="0" style="--step: 2">
+        <h3 id="focus-feature-title">指尖之间，掌控自如。</h3>
+        <p id="focus-feature-copy">双摇杆与十字方向键构成清晰的操控布局。环形冰蓝细节，勾勒出指尖落下的位置。</p>
+        <div class="focus-tags" id="focus-feature-tags"><span>双摇杆</span><span>十字方向键</span></div>
+        <ol class="focus-observations" id="focus-feature-observations"></ol>
+      </div>
+      <section class="focus-design-profile focus-reveal" aria-labelledby="focus-profile-title" style="--step: 3">
+        <div class="focus-section-heading"><h3 id="focus-profile-title">设计语言</h3><span>FORM / FINISH / LIGHT</span></div>
+        <dl class="focus-design-facts" id="focus-design-facts"></dl>
+        <div class="focus-section-heading focus-palette-heading"><h3>视觉配色</h3><span>COLOR STUDY</span></div>
+        <ul class="focus-palette" id="focus-palette"></ul>
+        <p class="focus-design-note">以设计原图呈现外观细节与配色。</p>
+      </section>
+    </section>
+  </dialog>
+  <dialog class="detail-sheet" id="detail-sheet" aria-labelledby="detail-title" aria-describedby="detail-copy">
+    <div class="detail-sheet__top"><span class="micro-label">THE TRIAD COLLECTION</span><button class="detail-close" type="button" aria-label="关闭产品介绍"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div>
+    <p class="detail-eyebrow" id="detail-eyebrow"></p>
+    <h2 id="detail-title"></h2>
+    <p class="detail-subtitle" id="detail-subtitle"></p>
+    <div class="material-study" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+    <p class="detail-copy" id="detail-copy"></p>
+    <dl class="detail-facts" id="detail-facts"></dl>
+    <button class="detail-back" type="button">继续探索<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></button>
+  </dialog>
+</body>
+</html>

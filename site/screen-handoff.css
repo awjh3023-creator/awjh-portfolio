@@ -1,0 +1,124 @@
+/* Transient chapter decoration: absolute, transparent and absent outside the crossing.
+   No chapter or iframe ancestor is transformed and no flow space is reserved. */
+.has-screen-handoff { --sh-travel: 1; --sh-energy: 0; --sh-shift: 0px; --sh-overlay-opacity: 0; --sh-overlay-visibility: hidden; --sh-content-opacity: 1; --sh-content-visibility: visible; }
+.screen-handoff {
+  position: absolute;
+  z-index: 7;
+  top: 108px;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  box-sizing: border-box;
+  width: min(86vw, 760px);
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 0 12px;
+  color: var(--sh-ink);
+  background: transparent;
+  text-align: center;
+  pointer-events: none;
+  opacity: var(--sh-overlay-opacity, 0);
+  visibility: var(--sh-overlay-visibility, hidden);
+  transform: translate3d(-50%, var(--sh-shift), 0);
+}
+.screen-handoff__caption {
+  margin: 0 0 12px !important;
+  font: 600 12px/1.4 'SF Mono', Menlo, Monaco, monospace;
+  letter-spacing: .16em;
+}
+.screen-handoff__numbers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(24px, 3vw, 44px);
+}
+.screen-handoff__numbers > :is(span, strong) {
+  margin: 0;
+  font: 800 clamp(72px, 7.2vw, 112px)/.84 'Avenir Next', 'PingFang SC', sans-serif;
+  letter-spacing: -.07em;
+  font-variant-numeric: tabular-nums;
+}
+.screen-handoff__numbers > span { color: var(--sh-source); }
+.screen-handoff__numbers > strong { color: var(--sh-to-color, var(--sh-destination)); }
+.screen-handoff__numbers > i { color: var(--sh-to-color, var(--sh-destination)); font: 400 40px/1 sans-serif; font-style: normal; }
+.screen-handoff__label { margin: 16px 0 0 !important; color: var(--sh-ink); font: 500 13px/1.5 'PingFang SC', sans-serif; letter-spacing: .03em; text-align: center; }
+.screen-handoff > small { display: block; margin-top: 5px; color: var(--sh-ink); font: 500 12px/1.4 'SF Mono', Menlo, Monaco, monospace; letter-spacing: .03em; text-align: center; }
+.screen-handoff__signal {
+  position: absolute;
+  right: 6%;
+  bottom: -18px;
+  left: 6%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--sh-source) 25%, var(--sh-destination) 75%, transparent);
+  opacity: .35;
+  transform: scaleX(calc(.4 + var(--sh-travel) * .6));
+  transform-origin: center;
+}
+.screen-handoff__signal > span {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--sh-destination);
+  box-shadow: 0 0 0 calc(var(--sh-energy) * 5px) color-mix(in srgb, var(--sh-destination) 18%, transparent);
+  transform: translate3d(var(--sh-signal-x, 0px), -50%, 0) translateX(-50%);
+}
+
+/* A whole first scene yields until the decoration has left. No flow dimensions,
+   transform or opaque wash are added, so iframe coordinates and chapter heights stay put. */
+.has-screen-handoff [data-screen-handoff-scene] {
+  opacity: var(--sh-content-opacity, 1) !important;
+  visibility: var(--sh-content-visibility, visible) !important;
+  transition: none !important;
+}
+/* Tab can enter as soon as the decoration is gone. Its focused scene must be
+   fully legible even in the first faint entry frame; inert scenes stay excluded. */
+.has-screen-handoff [data-screen-handoff-scene]:not([inert]):focus-within {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+#case-cmb-crm.has-screen-handoff .crm-showcase__head { opacity: 1 !important; transform: none !important; transition: none; }
+#case-cmb-crm.has-screen-handoff :is(.crm-showcase__footer, .crm-chapter-card) { opacity: 1 !important; transform: none !important; }
+#case-xiaozhaomao-aigc.has-screen-handoff :is(.xzm-bridge-mark, .xzm-transition-signal) { display: none; }
+#case-xiaozhaomao-aigc.has-screen-handoff :is(.xzm-project-hero__copy, .xzm-project-hero__media) { opacity: 1; transform: none; clip-path: none; }
+#case-xiaozhaomao-aigc.has-screen-handoff .xzm-case-study { opacity: 1; transform: none; }
+
+/* The old section-sized pale wash and pale intro were the unexplained rectangle.
+   The chapter is readable throughout; no full-width wash is reconstructed. */
+#case-treasury-dashboard.has-screen-handoff::before,
+#case-treasury-dashboard.has-screen-handoff .td-one-screen__intro::before { display: none; }
+#case-treasury-dashboard.has-screen-handoff :is(.td-one-screen__stage-status, .td-one-screen__story-head, .td-one-screen__process, .td-one-screen__visual, .td-one-screen__tabs) { opacity: 1; transform: none; }
+#case-treasury-dashboard.has-screen-handoff .td-one-screen__intro-copy { opacity: 1; transform: none; }
+#case-treasury-dashboard.has-screen-handoff .td-one-screen__intro-copy > p { color: #aaa69c; }
+#case-treasury-dashboard.has-screen-handoff .td-one-screen__intro-copy small { color: #b1aea6; }
+#case-treasury-dashboard.has-screen-handoff .td-one-screen__stage-status { color: #aaa69c; }
+#case-treasury-dashboard.has-screen-handoff .td-one-screen__stage-status em { color: #e2c273; }
+#case-treasury-dashboard.has-screen-handoff .project-index { --project-index-active: var(--sh-rail-destination, #e2c273); }
+#case-treasury-dashboard.has-screen-handoff .project-index[data-project-index-phase='source'] { --project-index-active: var(--sh-rail-source, #aa2130); }
+#case-c4d-visual.has-screen-handoff :is(.triad-case__heading-copy, .triad-case__description) { opacity: 1; transform: none; }
+
+@media (max-width: 760px) {
+  .screen-handoff { top: 104px; width: min(92vw, 600px); padding: 0 8px; }
+  .screen-handoff__caption { margin-bottom: 8px !important; font-size: 12px; }
+  .screen-handoff__numbers { gap: 24px; }
+  .screen-handoff__numbers > :is(span, strong) { font-size: 64px; }
+  .screen-handoff__numbers > i { font-size: 28px; }
+  .screen-handoff__label { margin-top: 10px !important; font-size: 12px; }
+  .screen-handoff > small { font-size: 12px; letter-spacing: 0; }
+}
+@media (max-height: 599px) {
+  .screen-handoff { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .has-screen-handoff { --sh-content-opacity: 1 !important; --sh-content-visibility: visible !important; }
+  .screen-handoff { display: none; }
+  .screen-handoff__numbers { transform: none; }
+  .screen-handoff__signal { transform: none; }
+  .screen-handoff__signal > span { box-shadow: none; }
+}

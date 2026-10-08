@@ -1,0 +1,112 @@
+{
+  "checked_at_utc": "2026-10-08T06:31:32.442923+00:00",
+  "resources": [
+    {
+      "path": "index.html",
+      "sha256": "461d48ca9e9b1ffde8cb8319f15c135308d1f97458f5f6cee252c1da21a8e39e",
+      "matches_baseline": true
+    },
+    {
+      "path": "copilot.js",
+      "sha256": "ff20d639491aa2a0fa53fa38edfd754dc1787d5b831c7b73653fa911d8768ad0",
+      "matches_baseline": true
+    },
+    {
+      "path": "project-index.css",
+      "sha256": "b0014409166b9ad942d68aad6f46a76122029b66d1361508323700136e36ff08",
+      "matches_baseline": true
+    },
+    {
+      "path": "screen-handoff.css",
+      "sha256": "bbb90cf7d0219dd41d93cc5f00fe280930c8b44b058ca30e595151cb15c11baf",
+      "matches_baseline": true
+    },
+    {
+      "path": "triad-exhibition.js",
+      "sha256": "b56f543f15a72c4298257901455eb754cdef1814d7bba4b11cd466e04d92efd2",
+      "matches_baseline": true
+    },
+    {
+      "path": "triad-exhibition.css",
+      "sha256": "9380663729f97277aa26ad584914de974e6f7f9b034362a46ed622e53e8e33c2",
+      "matches_baseline": true
+    },
+    {
+      "path": "styles.css",
+      "sha256": "abeec0a153316dfb7f4268d0c9fa5bc423293cb8e78b893311d5f812ff422fe3",
+      "matches_baseline": true
+    },
+    {
+      "path": "project-index.js",
+      "sha256": "b3dfa9429a18225100e4861ad5f52042be74ef0ead0e87bc97090e844df1219e",
+      "matches_baseline": true
+    },
+    {
+      "path": "crm-workspace.css",
+      "sha256": "aa69f57287facf0dc9dbb03fef4ae2ce40a960680b1f2772c4c78d2696b92174",
+      "matches_baseline": true
+    },
+    {
+      "path": "xiaozhaomao.js",
+      "sha256": "909018b91b56455751386b44665d3782b7e4ceef40119bddde5fbacfdf1e6d77",
+      "matches_baseline": true
+    },
+    {
+      "path": "screen-handoff.js",
+      "sha256": "f3737a32cea1e7f364d247dded9352ff36025e74488a2019d7ef8250bde34795",
+      "matches_baseline": true
+    },
+    {
+      "path": "copilot-direct.css",
+      "sha256": "f69145e75b319bdce3280fac25c89bebbf65da418e0a7ba86961721bac4e8224",
+      "matches_baseline": true
+    },
+    {
+      "path": "contact-panel.css",
+      "sha256": "8beb3a84d4eba7bb935828d9df6d86b011772df6629d7cdd2e5be02cef888bab",
+      "matches_baseline": true
+    },
+    {
+      "path": "treasury-dashboard.css",
+      "sha256": "97bd378cf9b00182f2dc07d009a820c0accc3ceb37320dc49096652494b607df",
+      "matches_baseline": true
+    },
+    {
+      "path": "copilot-showcase-data.js",
+      "sha256": "8a4f7618da20e8ea5cd699906609c85766bf05ee07197b30b35f54d77c62ea10",
+      "matches_baseline": true
+    },
+    {
+      "path": "contact-panel.js",
+      "sha256": "a7109b7faf66a681d53aec0dbbaa883dd71aeed7cbb641292eb3b409d398074d",
+      "matches_baseline": true
+    },
+    {
+      "path": "xiaozhaomao.css",
+      "sha256": "79d29a5f87e136e1c9a59b8b100d991913020d9d867a19995429172ca99b0921",
+      "matches_baseline": true
+    },
+    {
+      "path": "hero.js",
+      "sha256": "71100c2595e8e698291f4b9ac43d8c73e68e0f904eadc770c5503945f06bdaf0",
+      "matches_baseline": true
+    },
+    {
+      "path": "treasury-dashboard.js",
+      "sha256": "0cf14530a2def3415b843daa1f489819c052a3893f0a5041486be4f5ae88cbcf",
+      "matches_baseline": true
+    },
+    {
+      "path": "crm-case.js",
+      "sha256": "61e03ff55942f599c0b658877571aa16f4b4f3f51dfe4c482a7437c67521bb7f",
+      "matches_baseline": true
+    },
+    {
+      "path": "copilot-handoff.js",
+      "sha256": "7f9ae1ba6d78577352ae0631c7ba07b19ac8b1e36f6bc6ef242bab83e2890db3",
+      "matches_baseline": true
+    }
+  ],
+  "all_match": true,
+  "no_deployment_or_model_request": true
+}
