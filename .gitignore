@@ -1,29 +1,9 @@
-# Operating system / local editors
+原始素材/
 .DS_Store
-Thumbs.db
-desktop.ini
-.idea/
-.vscode/
-# Credentials and platform local state
-.env
-.env.*
-!.env.example
-!*.env.example
-.edgeone/
-.wrangler/
-*.pem
-*.key
-*.p12
-*.pfx
-.npmrc
-# Dependencies and local tooling outputs
-node_modules/
-.venv/
-venv/
 __pycache__/
 *.py[cod]
-# Local experiments, logs and release archives (runtime assets remain tracked)
-/outputs/
-/scratch/
-/releases/
-*.log
+.env
+.env.*
+*.pem
+*.p12
+*.pfx

@@ -1,0 +1,406 @@
+[
+  {
+    "path": "原始素材/crm-videos/chapter-01.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/crm-videos/chapter-01.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:05.04",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709, progressive), 1938x1070, 8519 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/crm-videos/chapter-01.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2mp41\n    encoder         : Lavf58.76.100\n  Duration: 00:00:05.04, start: 0.000000, bitrate: 8560 kb/s\n  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709, progressive), 1938x1070, 8519 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/crm-videos/chapter-02.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/crm-videos/chapter-02.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:05.04",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709, progressive), 1938x1070, 8023 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/crm-videos/chapter-02.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2mp41\n    encoder         : Lavf58.76.100\n  Duration: 00:00:05.04, start: 0.000000, bitrate: 8064 kb/s\n  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709, progressive), 1938x1070, 8023 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/crm-videos/chapter-03.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/crm-videos/chapter-03.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:05.04",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709, progressive), 1938x1070, 8743 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/crm-videos/chapter-03.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2mp41\n    encoder         : Lavf58.76.100\n  Duration: 00:00:05.04, start: 0.000000, bitrate: 8784 kb/s\n  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709, progressive), 1938x1070, 8743 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/crm-videos/chapter-04.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/crm-videos/chapter-04.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:05.04",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709, progressive), 1938x1070, 8240 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/crm-videos/chapter-04.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2mp41\n    encoder         : Lavf58.76.100\n  Duration: 00:00:05.04, start: 0.000000, bitrate: 8282 kb/s\n  Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), yuv420p10le(tv, bt709, progressive), 1938x1070, 8240 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-crf10-test.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-crf10-test.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:02.50",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 77816 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-crf10-test.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf58.76.100\n    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0\n  Duration: 00:00:02.50, start: 0.000000, bitrate: 77822 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 77816 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-hevc.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-hevc.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:02.50",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: hevc (Main) (hvc1 / 0x31637668), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 213318 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-hevc.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2mp41\n    encoder         : Lavf58.76.100\n    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0\n  Duration: 00:00:02.50, start: 0.000000, bitrate: 213333 kb/s\n  Stream #0:0[0x1](und): Video: hevc (Main) (hvc1 / 0x31637668), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 213318 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-ref1.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-ref1.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:02.50",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 159809 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-ref1.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf58.76.100\n    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0\n  Duration: 00:00:02.50, start: 0.000000, bitrate: 159817 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 159809 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:02.50",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 176711 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf58.76.100\n    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0\n  Duration: 00:00:02.50, start: 0.000000, bitrate: 176718 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 176711 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:02.50",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High 4:4:4 Predictive) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 286997 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60.mp4':\n  Metadata:\n    minor_version   : 512\n    major_brand     : isom\n    compatible_brands: isomiso2avc1mp41\n    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0\n    LvMetaInfo      : {\"data\":{\"os\":\"\",\"product\":\"dreamina\",\"exportType\":\"generation\",\"videoId\":\"0\"},\"trace_info\":{\"originItemId\":\"7682340729817058584\"}}\n    UserComment     : {\"aigc_label_type\":0,\"source_info\":\"dreamina\"}\n    AIGC            : {\"Label\": \"1\", \"ContentProducer\": \"00119144030008867405X210001\", \"ProduceID\": \"v02870g10004daeij7q7dld6eqr3gue0\", \"ContentPropagator\": \"00119144030008867405X220001\", \"PropagateID\": \"v02870g10004daeij7q7dld6eqr3gue0\"}\n    encoder         : Lavf62.12.102\n  Duration: 00:00:02.50, start: 0.000000, bitrate: 287008 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High 4:4:4 Predictive) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 286997 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/triad-exhibition/assets/bright-intro-4k60-web-crf10-test.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-intro-4k60-web-crf10-test.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:04.00",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 74194 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-intro-4k60-web-crf10-test.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf58.76.100\n    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0\n  Duration: 00:00:04.00, start: 0.000000, bitrate: 74199 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 74194 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/triad-exhibition/assets/bright-intro-4k60-web-hevc.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-intro-4k60-web-hevc.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:04.00",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: hevc (Main) (hvc1 / 0x31637668), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 205031 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-intro-4k60-web-hevc.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2mp41\n    encoder         : Lavf58.76.100\n    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0\n  Duration: 00:00:04.00, start: 0.000000, bitrate: 205042 kb/s\n  Stream #0:0[0x1](und): Video: hevc (Main) (hvc1 / 0x31637668), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 205031 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/triad-exhibition/assets/bright-intro-4k60-web-ref1.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-intro-4k60-web-ref1.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:04.00",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 161815 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-intro-4k60-web-ref1.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf58.76.100\n    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0\n  Duration: 00:00:04.00, start: 0.000000, bitrate: 161821 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 161815 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/triad-exhibition/assets/bright-intro-4k60-web.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-intro-4k60-web.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:04.00",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 169270 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-intro-4k60-web.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf58.76.100\n    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0\n  Duration: 00:00:04.00, start: 0.000000, bitrate: 169276 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 169270 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "原始素材/triad-exhibition/assets/bright-intro-4k60.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-intro-4k60.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:04.00",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High 4:4:4 Predictive) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 284991 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-intro-4k60.mp4':\n  Metadata:\n    minor_version   : 512\n    major_brand     : isom\n    compatible_brands: isomiso2avc1mp41\n    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0\n    LvMetaInfo      : {\"data\":{\"os\":\"\",\"product\":\"dreamina\",\"exportType\":\"generation\",\"videoId\":\"0\"},\"trace_info\":{\"originItemId\":\"7682340729817058584\"}}\n    UserComment     : {\"aigc_label_type\":0,\"source_info\":\"dreamina\"}\n    AIGC            : {\"Label\": \"1\", \"ContentProducer\": \"00119144030008867405X210001\", \"ProduceID\": \"v02870g10004daeij7q7dld6eqr3gue0\", \"ContentPropagator\": \"00119144030008867405X220001\", \"PropagateID\": \"v02870g10004daeij7q7dld6eqr3gue0\"}\n    encoder         : Lavf62.12.102\n  Duration: 00:00:04.00, start: 0.000000, bitrate: 285000 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High 4:4:4 Predictive) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 284991 kb/s, 60 fps, 60 tbr, 15360 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "网站文件/assets/crm-videos/chapter-01-browser.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/assets/crm-videos/chapter-01-browser.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:05.04",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1938x1070, 2975 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/assets/crm-videos/chapter-01-browser.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf61.7.100\n  Duration: 00:00:05.04, start: 0.000000, bitrate: 2978 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1938x1070, 2975 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\n      encoder         : Lavc61.19.100 libx264\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "网站文件/assets/crm-videos/chapter-02-browser.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/assets/crm-videos/chapter-02-browser.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:05.04",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1938x1070, 2951 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/assets/crm-videos/chapter-02-browser.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf61.7.100\n  Duration: 00:00:05.04, start: 0.000000, bitrate: 2955 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1938x1070, 2951 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\n      encoder         : Lavc61.19.100 libx264\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "网站文件/assets/crm-videos/chapter-03-browser.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/assets/crm-videos/chapter-03-browser.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:05.04",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1938x1070, 3042 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/assets/crm-videos/chapter-03-browser.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf61.7.100\n  Duration: 00:00:05.04, start: 0.000000, bitrate: 3045 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1938x1070, 3042 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\n      encoder         : Lavc61.19.100 libx264\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "网站文件/assets/crm-videos/chapter-04-browser.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/assets/crm-videos/chapter-04-browser.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:05.04",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1938x1070, 2861 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    ],
+    "audio_streams": [],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/assets/crm-videos/chapter-04-browser.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf61.7.100\n  Duration: 00:00:05.04, start: 0.000000, bitrate: 2865 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1938x1070, 2861 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\n      encoder         : Lavc61.19.100 libx264\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "网站文件/assets/xiaozhaomao/generative-ip-lab.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/assets/xiaozhaomao/generative-ip-lab.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:15.07",
+    "video_streams": [
+      "  Stream #0:1[0x2](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 8181 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    ],
+    "audio_streams": [
+      "  Stream #0:0[0x1](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 129 kb/s (default)"
+    ],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/assets/xiaozhaomao/generative-ip-lab.mp4':\n  Metadata:\n    major_brand     : M4V \n    minor_version   : 1\n    compatible_brands: M4V M4A isommp42\n    creation_time   : 2026-08-20T16:08:58.000000Z\n  Duration: 00:00:15.07, start: 0.000000, bitrate: 8299 kb/s\n  Stream #0:0[0x1](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 129 kb/s (default)\n    Metadata:\n      creation_time   : 2026-08-20T16:08:58.000000Z\n      handler_name    : Core Media Audio\n      vendor_id       : [0][0][0][0]\n  Stream #0:1[0x2](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 8181 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n    Metadata:\n      creation_time   : 2026-08-20T16:08:58.000000Z\n      handler_name    : Core Media Video\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  },
+  {
+    "path": "网站文件/hero-original.mp4",
+    "metadata_probe_command": [
+      "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/hero-original.mp4"
+    ],
+    "probe_via": "ffmpeg demuxer; ffprobe unavailable in PATH and known bundles",
+    "probe_returncode": 1,
+    "probe_expected_no_output_error": true,
+    "duration": "00:00:30.08",
+    "video_streams": [
+      "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 3840x2160 [SAR 1:1 DAR 16:9], 4171 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    ],
+    "audio_streams": [
+      "  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 128 kb/s (default)"
+    ],
+    "metadata_probe_ok": true,
+    "metadata_log": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/网站文件/hero-original.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf60.3.100\n  Duration: 00:00:30.08, start: 0.000000, bitrate: 4301 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 3840x2160 [SAR 1:1 DAR 16:9], 4171 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n    Metadata:\n      handler_name    : VideoHandler\n      vendor_id       : [0][0][0][0]\n      encoder         : Lavc60.3.100 libx264\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 32000 Hz, stereo, fltp, 128 kb/s (default)\n    Metadata:\n      handler_name    : SoundHandler\n      vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+  }
+]

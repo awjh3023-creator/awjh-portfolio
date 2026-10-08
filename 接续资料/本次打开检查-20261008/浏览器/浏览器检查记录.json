@@ -1,0 +1,73 @@
+{
+  "pageOpened": true,
+  "heroVideo": {
+    "decodedWidth": 3840,
+    "readyState": 4
+  },
+  "desktopNoHorizontalOverflow": true,
+  "mobileNoHorizontalOverflow": true,
+  "mobileMeasuredViewport": {
+    "width": 354,
+    "height": 767
+  },
+  "desktopMeasuredViewport": {
+    "width": 1163,
+    "height": 727
+  },
+  "contactOpenedOnDesktopAndMobile": true,
+  "skillsTabOpened": true,
+  "crmReaderOpened": true,
+  "crmImage09": {
+    "decodedWidth": 1920,
+    "decodedHeight": 1078
+  },
+  "crmNextPageDisplayed": true,
+  "xiaozhaomaoFourBrandImagesDecoded": true,
+  "treasuryComponentsTabOpened": true,
+  "c4dIframeOpened": true,
+  "c4dVideoSnapshots": {
+    "before": [
+      {
+        "error": null,
+        "paused": true,
+        "ready": 4,
+        "src": "http://127.0.0.1:4183/media/assets/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4?media=20261004",
+        "time": 0,
+        "width": 3840
+      },
+      {
+        "error": null,
+        "paused": false,
+        "ready": 4,
+        "src": "http://127.0.0.1:4183/media/assets/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4?media=20261004",
+        "time": 2.387898,
+        "width": 3840
+      }
+    ],
+    "after": [
+      {
+        "error": null,
+        "paused": false,
+        "ready": 4,
+        "src": "http://127.0.0.1:4183/media/assets/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4?media=20261004",
+        "time": 1.553784,
+        "width": 3840
+      },
+      {
+        "error": null,
+        "paused": true,
+        "ready": 0,
+        "src": "http://127.0.0.1:4183/media/assets/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4?media=20261004",
+        "time": 0,
+        "width": 0
+      }
+    ]
+  },
+  "c4dControllerFocusOpenedAndReturned": true,
+  "consoleWarningsAndErrors": [],
+  "realModelCalls": 0,
+  "limits": [
+    "本次未测实体手机、读屏或全站长时间播放性能",
+    "智能问答本地默认禁用，没有验证模型回复质量"
+  ]
+}

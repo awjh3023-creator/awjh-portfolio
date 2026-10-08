@@ -1,0 +1,1249 @@
+{
+  "checked": 207,
+  "passed": 207,
+  "full_response_bodies_hashed": true,
+  "results": [
+    {
+      "path": "/copilot.js",
+      "status": 200,
+      "bytes": 66554,
+      "matches": true
+    },
+    {
+      "path": "/project-index.css",
+      "status": 200,
+      "bytes": 11787,
+      "matches": true
+    },
+    {
+      "path": "/screen-handoff.css",
+      "status": 200,
+      "bytes": 6270,
+      "matches": true
+    },
+    {
+      "path": "/triad-exhibition.js",
+      "status": 200,
+      "bytes": 12885,
+      "matches": true
+    },
+    {
+      "path": "/index.html",
+      "status": 200,
+      "bytes": 114491,
+      "matches": true
+    },
+    {
+      "path": "/triad-exhibition.css",
+      "status": 200,
+      "bytes": 6808,
+      "matches": true
+    },
+    {
+      "path": "/styles.css",
+      "status": 200,
+      "bytes": 108339,
+      "matches": true
+    },
+    {
+      "path": "/project-index.js",
+      "status": 200,
+      "bytes": 11367,
+      "matches": true
+    },
+    {
+      "path": "/crm-workspace.css",
+      "status": 200,
+      "bytes": 41068,
+      "matches": true
+    },
+    {
+      "path": "/xiaozhaomao.js",
+      "status": 200,
+      "bytes": 37016,
+      "matches": true
+    },
+    {
+      "path": "/screen-handoff.js",
+      "status": 200,
+      "bytes": 10854,
+      "matches": true
+    },
+    {
+      "path": "/edgeone.json",
+      "status": 200,
+      "bytes": 375,
+      "matches": true
+    },
+    {
+      "path": "/copilot-direct.css",
+      "status": 200,
+      "bytes": 53861,
+      "matches": true
+    },
+    {
+      "path": "/contact-panel.css",
+      "status": 200,
+      "bytes": 13171,
+      "matches": true
+    },
+    {
+      "path": "/treasury-dashboard.css",
+      "status": 200,
+      "bytes": 33778,
+      "matches": true
+    },
+    {
+      "path": "/copilot-showcase-data.js",
+      "status": 200,
+      "bytes": 11480,
+      "matches": true
+    },
+    {
+      "path": "/perf-probe.js",
+      "status": 200,
+      "bytes": 14333,
+      "matches": true
+    },
+    {
+      "path": "/contact-panel.js",
+      "status": 200,
+      "bytes": 18859,
+      "matches": true
+    },
+    {
+      "path": "/hero-original.mp4",
+      "status": 200,
+      "bytes": 16173602,
+      "matches": true
+    },
+    {
+      "path": "/hero-poster.png",
+      "status": 200,
+      "bytes": 456752,
+      "matches": true
+    },
+    {
+      "path": "/xiaozhaomao.css",
+      "status": 200,
+      "bytes": 74211,
+      "matches": true
+    },
+    {
+      "path": "/hero.js",
+      "status": 200,
+      "bytes": 15811,
+      "matches": true
+    },
+    {
+      "path": "/treasury-dashboard.js",
+      "status": 200,
+      "bytes": 20949,
+      "matches": true
+    },
+    {
+      "path": "/crm-case.js",
+      "status": 200,
+      "bytes": 40829,
+      "matches": true
+    },
+    {
+      "path": "/copilot-handoff.js",
+      "status": 200,
+      "bytes": 2631,
+      "matches": true
+    },
+    {
+      "path": "/assets/favicon.svg",
+      "status": 200,
+      "bytes": 210,
+      "matches": true
+    },
+    {
+      "path": "/cloud-functions/api/dify-chat.js",
+      "status": 200,
+      "bytes": 13356,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-videos/chapter-03-browser.mp4",
+      "status": 200,
+      "bytes": 1919689,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-videos/chapter-02-browser.mp4",
+      "status": 200,
+      "bytes": 1862432,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-videos/chapter-01-browser.mp4",
+      "status": 200,
+      "bytes": 1877238,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-videos/chapter-04-browser.mp4",
+      "status": 200,
+      "bytes": 1805843,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/lead-density.webp",
+      "status": 200,
+      "bytes": 79634,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/task-health.webp",
+      "status": 200,
+      "bytes": 77098,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/design-system.webp",
+      "status": 200,
+      "bytes": 75782,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/analytics-overview.webp",
+      "status": 200,
+      "bytes": 86324,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/motivation-system.webp",
+      "status": 200,
+      "bytes": 93830,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/research.webp",
+      "status": 200,
+      "bytes": 107642,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/form-overview.webp",
+      "status": 200,
+      "bytes": 67384,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/lead-overview.webp",
+      "status": 200,
+      "bytes": 84368,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/workbench-before.webp",
+      "status": 200,
+      "bytes": 28226,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/advanced-filter.webp",
+      "status": 200,
+      "bytes": 74192,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/form-efficiency.webp",
+      "status": 200,
+      "bytes": 109614,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/navigation-system.webp",
+      "status": 200,
+      "bytes": 67644,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/mobile-analytics.webp",
+      "status": 200,
+      "bytes": 92982,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/stage-leads.webp",
+      "status": 200,
+      "bytes": 92266,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/hero-workbench.webp",
+      "status": 200,
+      "bytes": 79214,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/workbench-after.webp",
+      "status": 200,
+      "bytes": 34892,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/stage-form.webp",
+      "status": 200,
+      "bytes": 52402,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/mobile-workbench.webp",
+      "status": 200,
+      "bytes": 92098,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/stage-analytics.webp",
+      "status": 200,
+      "bytes": 89076,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm/lead-detail.webp",
+      "status": 200,
+      "bytes": 88154,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/training-stage-05.jpg",
+      "status": 200,
+      "bytes": 496928,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/training-stage-04.jpg",
+      "status": 200,
+      "bytes": 117376,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/training-stage-03.jpg",
+      "status": 200,
+      "bytes": 245256,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/training-stage-02.jpg",
+      "status": 200,
+      "bytes": 127313,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/brand-spring-full.png",
+      "status": 200,
+      "bytes": 2700768,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/brand-autumn-preview.jpg",
+      "status": 200,
+      "bytes": 379452,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/generative-ip-lab-poster.jpg",
+      "status": 200,
+      "bytes": 295301,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/brand-winter-preview.jpg",
+      "status": 200,
+      "bytes": 273736,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/brand-summer-full.png",
+      "status": 200,
+      "bytes": 3769179,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/application-outdoor-preview.jpg",
+      "status": 200,
+      "bytes": 1063164,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/aigc-workflow-comparison.png",
+      "status": 200,
+      "bytes": 602808,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/brand-winter-full.png",
+      "status": 200,
+      "bytes": 3586347,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/brand-autumn-full.png",
+      "status": 200,
+      "bytes": 4707398,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/application-public-preview.jpg",
+      "status": 200,
+      "bytes": 654556,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/generative-ip-lab.mp4",
+      "status": 200,
+      "bytes": 15636304,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/brand-spring-preview.jpg",
+      "status": 200,
+      "bytes": 217290,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/brand-summer-preview.jpg",
+      "status": 200,
+      "bytes": 291509,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/application-metro-preview.jpg",
+      "status": 200,
+      "bytes": 1479160,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/product-details.js",
+      "status": 200,
+      "bytes": 9352,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/controller-focus.css",
+      "status": 200,
+      "bytes": 14974,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/film-ui.js",
+      "status": 200,
+      "bytes": 30926,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/keyboard-legends-worker.js",
+      "status": 200,
+      "bytes": 3296,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/playback-config.js",
+      "status": 200,
+      "bytes": 614,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/index.html",
+      "status": 200,
+      "bytes": 11077,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/styles.css",
+      "status": 200,
+      "bytes": 17472,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/controller-focus.js",
+      "status": 200,
+      "bytes": 18101,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/exhibition-ui.js",
+      "status": 200,
+      "bytes": 10927,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/controller-camera.js",
+      "status": 200,
+      "bytes": 17422,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/portfolio-embed.js",
+      "status": 200,
+      "bytes": 10149,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/keyboard-legends.js",
+      "status": 200,
+      "bytes": 18300,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/portfolio-embed.css",
+      "status": 200,
+      "bytes": 1078,
+      "matches": true
+    },
+    {
+      "path": "/assets/treasury/process-components.png",
+      "status": 200,
+      "bytes": 1195863,
+      "matches": true
+    },
+    {
+      "path": "/assets/treasury/treasury-dashboard.png",
+      "status": 200,
+      "bytes": 1799115,
+      "matches": true
+    },
+    {
+      "path": "/assets/treasury/process-needs.png",
+      "status": 200,
+      "bytes": 1147420,
+      "matches": true
+    },
+    {
+      "path": "/assets/treasury/process-architecture.png",
+      "status": 200,
+      "bytes": 2682681,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/assets/controller-design-front-4096.png",
+      "status": 200,
+      "bytes": 3331160,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/assets/keyboard-legends-stable.json",
+      "status": 200,
+      "bytes": 559719,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/assets/empty-exhibition-5404x3040.png",
+      "status": 200,
+      "bytes": 17544048,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/assets/keyboard-design-front-5404.png",
+      "status": 200,
+      "bytes": 6731424,
+      "matches": true
+    },
+    {
+      "path": "/assets/triad-exhibition/assets/drone-design-right-front-2848.png",
+      "status": 200,
+      "bytes": 1938461,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/workflow/ai-enterprise-hero-2x.png",
+      "status": 200,
+      "bytes": 1221259,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/workflow/ai-app-enterprise-2x.png",
+      "status": 200,
+      "bytes": 502980,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/workflow/ai-app-customer-2x.png",
+      "status": 200,
+      "bytes": 519220,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/workflow/traditional-modeling-2x.png",
+      "status": 200,
+      "bytes": 506797,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/workflow/traditional-post-2x.png",
+      "status": 200,
+      "bytes": 575831,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/workflow/ai-calibration-group-2x.png",
+      "status": 200,
+      "bytes": 373997,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/workflow/ai-app-security-2x.png",
+      "status": 200,
+      "bytes": 526323,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/workflow/ai-app-ai-work-2x.png",
+      "status": 200,
+      "bytes": 517669,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/workflow/ai-batch-group-2x.png",
+      "status": 200,
+      "bytes": 596409,
+      "matches": true
+    },
+    {
+      "path": "/assets/xiaozhaomao/workflow/traditional-rendering-2x.png",
+      "status": 200,
+      "bytes": 322936,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-videos/posters/chapter-01.png",
+      "status": 200,
+      "bytes": 6471556,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-videos/posters/chapter-03.png",
+      "status": 200,
+      "bytes": 6122850,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-videos/posters/chapter-02.png",
+      "status": 200,
+      "bytes": 5555532,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-videos/posters/chapter-04.png",
+      "status": 200,
+      "bytes": 5767821,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-42.png",
+      "status": 200,
+      "bytes": 1345459,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-43.png",
+      "status": 200,
+      "bytes": 1400419,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-41.png",
+      "status": 200,
+      "bytes": 744748,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-40.png",
+      "status": 200,
+      "bytes": 942375,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-50.jpg",
+      "status": 200,
+      "bytes": 211445,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-44.png",
+      "status": 200,
+      "bytes": 896600,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-6.jpg",
+      "status": 200,
+      "bytes": 808382,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-7.jpg",
+      "status": 200,
+      "bytes": 760511,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-45.png",
+      "status": 200,
+      "bytes": 2088025,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-47.png",
+      "status": 200,
+      "bytes": 1059029,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-5.png",
+      "status": 200,
+      "bytes": 1234635,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-4.png",
+      "status": 200,
+      "bytes": 3830393,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-46.png",
+      "status": 200,
+      "bytes": 2351100,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-35.jpg",
+      "status": 200,
+      "bytes": 1001835,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-21.png",
+      "status": 200,
+      "bytes": 783006,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-20.png",
+      "status": 200,
+      "bytes": 659844,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-34.png",
+      "status": 200,
+      "bytes": 438744,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-36.jpg",
+      "status": 200,
+      "bytes": 977688,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-22.png",
+      "status": 200,
+      "bytes": 676444,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-37.png",
+      "status": 200,
+      "bytes": 1038652,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-23.png",
+      "status": 200,
+      "bytes": 859564,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-27.png",
+      "status": 200,
+      "bytes": 939345,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-33.png",
+      "status": 200,
+      "bytes": 687584,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-26.png",
+      "status": 200,
+      "bytes": 592714,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-18.png",
+      "status": 200,
+      "bytes": 858596,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-30.png",
+      "status": 200,
+      "bytes": 377028,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-24.png",
+      "status": 200,
+      "bytes": 1142382,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-25.png",
+      "status": 200,
+      "bytes": 752039,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-31.png",
+      "status": 200,
+      "bytes": 634535,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-19.png",
+      "status": 200,
+      "bytes": 1248550,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-14.png",
+      "status": 200,
+      "bytes": 1683205,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-28.png",
+      "status": 200,
+      "bytes": 714536,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-29.png",
+      "status": 200,
+      "bytes": 1048571,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-15.png",
+      "status": 200,
+      "bytes": 688665,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-17.png",
+      "status": 200,
+      "bytes": 1257488,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-16.png",
+      "status": 200,
+      "bytes": 886925,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-12.png",
+      "status": 200,
+      "bytes": 343782,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-13.png",
+      "status": 200,
+      "bytes": 1527976,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-11.png",
+      "status": 200,
+      "bytes": 678606,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-38.png",
+      "status": 200,
+      "bytes": 977241,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-10.jpg",
+      "status": 200,
+      "bytes": 1698875,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-9.png",
+      "status": 200,
+      "bytes": 708243,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-48.png",
+      "status": 200,
+      "bytes": 2474668,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/full/crm-49.png",
+      "status": 200,
+      "bytes": 1110268,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-7.webp",
+      "status": 200,
+      "bytes": 10940,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-14.webp",
+      "status": 200,
+      "bytes": 11540,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-43.webp",
+      "status": 200,
+      "bytes": 13998,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-38.webp",
+      "status": 200,
+      "bytes": 11278,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-18.webp",
+      "status": 200,
+      "bytes": 10700,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-34.webp",
+      "status": 200,
+      "bytes": 7804,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-22.webp",
+      "status": 200,
+      "bytes": 11494,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-23.webp",
+      "status": 200,
+      "bytes": 9346,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-35.webp",
+      "status": 200,
+      "bytes": 4978,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-19.webp",
+      "status": 200,
+      "bytes": 12704,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-42.webp",
+      "status": 200,
+      "bytes": 14392,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-6.webp",
+      "status": 200,
+      "bytes": 14394,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-15.webp",
+      "status": 200,
+      "bytes": 13042,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-49.webp",
+      "status": 200,
+      "bytes": 18722,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-24.webp",
+      "status": 200,
+      "bytes": 13238,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-12.webp",
+      "status": 200,
+      "bytes": 9356,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-45.webp",
+      "status": 200,
+      "bytes": 15214,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-28.webp",
+      "status": 200,
+      "bytes": 11972,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-29.webp",
+      "status": 200,
+      "bytes": 11538,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-44.webp",
+      "status": 200,
+      "bytes": 9096,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-13.webp",
+      "status": 200,
+      "bytes": 9500,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-25.webp",
+      "status": 200,
+      "bytes": 7902,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-33.webp",
+      "status": 200,
+      "bytes": 9808,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-48.webp",
+      "status": 200,
+      "bytes": 16836,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-26.webp",
+      "status": 200,
+      "bytes": 9866,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-30.webp",
+      "status": 200,
+      "bytes": 8268,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-47.webp",
+      "status": 200,
+      "bytes": 9386,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-10.webp",
+      "status": 200,
+      "bytes": 7190,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-50.webp",
+      "status": 200,
+      "bytes": 5200,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-11.webp",
+      "status": 200,
+      "bytes": 9414,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-46.webp",
+      "status": 200,
+      "bytes": 16380,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-31.webp",
+      "status": 200,
+      "bytes": 13540,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-27.webp",
+      "status": 200,
+      "bytes": 9654,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-41.webp",
+      "status": 200,
+      "bytes": 19390,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-5.webp",
+      "status": 200,
+      "bytes": 10604,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-16.webp",
+      "status": 200,
+      "bytes": 8494,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-20.webp",
+      "status": 200,
+      "bytes": 11294,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-36.webp",
+      "status": 200,
+      "bytes": 8418,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-9.webp",
+      "status": 200,
+      "bytes": 9582,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-37.webp",
+      "status": 200,
+      "bytes": 9642,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-21.webp",
+      "status": 200,
+      "bytes": 10120,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-4.webp",
+      "status": 200,
+      "bytes": 12380,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-17.webp",
+      "status": 200,
+      "bytes": 16362,
+      "matches": true
+    },
+    {
+      "path": "/assets/crm-archive/thumbs/crm-40.webp",
+      "status": 200,
+      "bytes": 12874,
+      "matches": true
+    },
+    {
+      "path": "/edge-functions/media/[[path]].js",
+      "status": 200,
+      "bytes": 6824,
+      "matches": true
+    },
+    {
+      "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/4.bin",
+      "status": 200,
+      "bytes": 752359,
+      "matches": true
+    },
+    {
+      "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/3.bin",
+      "status": 200,
+      "bytes": 20971520,
+      "matches": true
+    },
+    {
+      "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/2.bin",
+      "status": 200,
+      "bytes": 20971520,
+      "matches": true
+    },
+    {
+      "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/0.bin",
+      "status": 200,
+      "bytes": 20971520,
+      "matches": true
+    },
+    {
+      "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/1.bin",
+      "status": 200,
+      "bytes": 20971520,
+      "matches": true
+    },
+    {
+      "path": "/media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/2.bin",
+      "status": 200,
+      "bytes": 13281581,
+      "matches": true
+    },
+    {
+      "path": "/media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/0.bin",
+      "status": 200,
+      "bytes": 20971520,
+      "matches": true
+    },
+    {
+      "path": "/media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/1.bin",
+      "status": 200,
+      "bytes": 20971520,
+      "matches": true
+    },
+    {
+      "path": "/media-parts/b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf/0.bin",
+      "status": 200,
+      "bytes": 20971520,
+      "matches": true
+    },
+    {
+      "path": "/media-parts/b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf/1.bin",
+      "status": 200,
+      "bytes": 16142172,
+      "matches": true
+    },
+    {
+      "path": "/media/assets/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4",
+      "status": 200,
+      "bytes": 55224621,
+      "matches": true
+    },
+    {
+      "path": "/media/assets/triad-exhibition/assets/bright-intro-4k60-web.mp4",
+      "status": 200,
+      "bytes": 84638439,
+      "matches": true
+    },
+    {
+      "path": "/media/assets/xiaozhaomao/application-public-full.png",
+      "status": 200,
+      "bytes": 37113692,
+      "matches": true
+    }
+  ]
+}

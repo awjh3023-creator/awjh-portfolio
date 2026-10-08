@@ -1,0 +1,34 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08/原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60.mp4':
+  Metadata:
+    minor_version   : 512
+    major_brand     : isom
+    compatible_brands: isomiso2avc1mp41
+    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0
+    LvMetaInfo      : {"data":{"os":"","product":"dreamina","exportType":"generation","videoId":"0"},"trace_info":{"originItemId":"7682340729817058584"}}
+    UserComment     : {"aigc_label_type":0,"source_info":"dreamina"}
+    AIGC            : {"Label": "1", "ContentProducer": "00119144030008867405X210001", "ProduceID": "v02870g10004daeij7q7dld6eqr3gue0", "ContentPropagator": "00119144030008867405X220001", "PropagateID": "v02870g10004daeij7q7dld6eqr3gue0"}
+    encoder         : Lavf62.12.102
+  Duration: 00:00:02.50, start: 0.000000, bitrate: 287008 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High 4:4:4 Predictive) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 286997 kb/s, 60 fps, 60 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    minor_version   : 512
+    major_brand     : isom
+    compatible_brands: isomiso2avc1mp41
+    comment         : vid:v02870g10004daeij7q7dld6eqr3gue0
+    LvMetaInfo      : {"data":{"os":"","product":"dreamina","exportType":"generation","videoId":"0"},"trace_info":{"originItemId":"7682340729817058584"}}
+    UserComment     : {"aigc_label_type":0,"source_info":"dreamina"}
+    AIGC            : {"Label": "1", "ContentProducer": "00119144030008867405X210001", "ProduceID": "v02870g10004daeij7q7dld6eqr3gue0", "ContentPropagator": "00119144030008867405X220001", "PropagateID": "v02870g10004daeij7q7dld6eqr3gue0"}
+    encoder         : Lavf59.30.100
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 60 fps, 60 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc59.42.103 wrapped_avframe
+frame=  150 fps=0.0 q=-0.0 Lsize=N/A time=00:00:02.48 bitrate=N/A speed=4.81x    
+video:70kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: unknown

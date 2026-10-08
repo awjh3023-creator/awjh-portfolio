@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-10-08 18:38:09 +0800",
+  "root": "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08",
+  "read_only_website_and_originals": true,
+  "network_used": false,
+  "model_calls": false,
+  "media_transcoded": false,
+  "website_media_file_hashes": {
+    "passed": 165,
+    "total": 165
+  },
+  "original_records_full_file_hash_and_size": {
+    "passed": 55,
+    "total": 55,
+    "missing": [],
+    "extra": []
+  },
+  "virtual_media_reassembly": {
+    "passed": 3,
+    "total": 3,
+    "same_as_originals": 3,
+    "part_files_passed": 10,
+    "total_parts": 10
+  },
+  "raster_images_complete_decode": {
+    "passed": 187,
+    "total": 187,
+    "physical_website_files": 148,
+    "physical_original_files": 39,
+    "virtual_png_same_as_decoded_original": 1
+  },
+  "video_complete_decode": {
+    "passed": 20,
+    "total": 20,
+    "physical_website_files": 6,
+    "physical_original_files": 14,
+    "virtual_videos_same_as_decoded_originals": 2,
+    "metadata_only_remaining": []
+  },
+  "svg_xml_structure": {
+    "passed": 2,
+    "total": 2,
+    "render_not_tested": true
+  },
+  "crm_archive_old_manifest": {
+    "files_found": 48,
+    "total": 48,
+    "hashes_matched": 47,
+    "mismatch": {
+      "file": "网站文件/assets/crm-archive/full/crm-50.jpg",
+      "old_manifest_hash": "056d53c21fcf41fcbfb5db321cb56c525478fc575b0f538f42f1159c793f0146",
+      "current_website_hash": "ff56a973fb7c3b897520735ec39d401f1871594b170f4a829ec9f31e4bdb84a7",
+      "matches_current_website_manifest": true,
+      "complete_image_decode": true,
+      "privacy_redacted_marked": true,
+      "conclusion": "Existing archive manifest consistency discrepancy; not a damaged media file. Exact reason not established from new copy."
+    }
+  },
+  "damaged_media_found": [],
+  "tools": {
+    "Pillow": "12.3.0",
+    "ffprobe": "not available in PATH or installed application bundles",
+    "ffmpeg": "/Applications/Downie 4.app/Contents/Resources/ffmpeg",
+    "decode_output": "null sink; no generated media"
+  },
+  "not_verified": [
+    "Actual browser playback, autoplay, seek, buffering, hardware/browser codec compatibility and visual quality",
+    "SVG raster rendering and external embedded references",
+    "Historical claim semantics: no original old directory read or external source verification"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "checked_at": "2026-10-08T18:38:49.432489+08:00",
+  "root": "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08",
+  "website_files": 204,
+  "website_sha256_matches": 204,
+  "website_bytes": 354350421,
+  "original_files": 55,
+  "original_sha256_matches": 55,
+  "original_bytes": 976462344,
+  "missing_baseline_files": 0,
+  "hash_mismatches": 0,
+  "html_documents": 2,
+  "css_files": 12,
+  "js_files": 23,
+  "reference_occurrences": 232,
+  "reference_statuses": {
+    "embedded": 1,
+    "local_file": 224,
+    "edge_media_route": 3,
+    "external_not_requested": 3,
+    "edge_cloud_route": 1
+  },
+  "unique_local_file_targets": 190,
+  "missing_local_references": [],
+  "module_import_occurrences": 9,
+  "module_worker_count": 1,
+  "crm_slide_calls_expanded": 44,
+  "unresolved_dynamic_asset_templates": [],
+  "edge_media_routes": 3,
+  "edge_media_parts": 10,
+  "edge_media_concat_hash_matches": 3,
+  "node_path": "/usr/local/bin/node",
+  "javascript_syntax_checks": 24,
+  "javascript_syntax_passes": 24,
+  "javascript_syntax_failures": [],
+  "json_syntax_checks": 3,
+  "json_syntax_failures": [],
+  "auxiliary_crm_manifest_records": 48,
+  "auxiliary_crm_manifest_paths": 96,
+  "auxiliary_crm_manifest_missing_paths": [],
+  "auxiliary_crm_manifest_hash_mismatches": [
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-50.jpg",
+      "manifest_sha256": "056d53c21fcf41fcbfb5db321cb56c525478fc575b0f538f42f1159c793f0146",
+      "actual_sha256": "ff56a973fb7c3b897520735ec39d401f1871594b170f4a829ec9f31e4bdb84a7",
+      "hash_match": false,
+      "classification": "auxiliary_manifest_hash_inconsistent_with_current_release_baseline"
+    }
+  ],
+  "broken_anchor_occurrences": [
+    {
+      "source": "index.html",
+      "line": 32,
+      "value": "#featured-work",
+      "kind": "html_a_href",
+      "target_exists": false,
+      "classification": "existing_navigation_defect_not_missing_asset"
+    },
+    {
+      "source": "index.html",
+      "line": 34,
+      "value": "#about",
+      "kind": "html_a_href",
+      "target_exists": false,
+      "classification": "existing_navigation_defect_not_missing_asset"
+    },
+    {
+      "source": "index.html",
+      "line": 46,
+      "value": "#featured-work",
+      "kind": "html_a_href",
+      "target_exists": false,
+      "classification": "existing_navigation_defect_not_missing_asset"
+    },
+    {
+      "source": "index.html",
+      "line": 48,
+      "value": "#about",
+      "kind": "html_a_href",
+      "target_exists": false,
+      "classification": "existing_navigation_defect_not_missing_asset"
+    },
+    {
+      "source": "index.html",
+      "line": 136,
+      "value": "#case-hubei-job-matching",
+      "kind": "html_a_href",
+      "target_exists": false,
+      "classification": "existing_navigation_defect_not_missing_asset"
+    }
+  ],
+  "limits": [
+    "No application JavaScript or server function was executed; Node was used only with --check.",
+    "No network request, model request, API request, credential scan, or credential capture was performed.",
+    "This is a static offline resource audit. Runtime assigned values, model-returned links, user-created URLs, external services and environment configuration were not validated.",
+    "Known asset templates in crm-case.js were expanded from 44 actual makeSlide calls and the videoBase constant. Other runtime value flow is covered only where its source literal is present.",
+    "HTML is parsed for attributes and document anchors; CSS syntax is not certified by a full CSS parser.",
+    "Production /media routes need EdgeOne function execution or a compatible local route adapter; a plain static server does not supply those route URLs."
+  ]
+}

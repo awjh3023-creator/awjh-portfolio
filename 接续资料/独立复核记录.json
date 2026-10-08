@@ -1,0 +1,26 @@
+{
+  "website": {
+    "files": 204,
+    "bytes": 354350421,
+    "all_hashes_match_original_release_and_manifest": true,
+    "missing": 0,
+    "extra": 0,
+    "different": 0
+  },
+  "originals": {
+    "files": 55,
+    "bytes": 976462344,
+    "all_hashes_match_desktop_unique_originals": true,
+    "missing": 0,
+    "different": 0
+  },
+  "crm_archive": {
+    "items": 48,
+    "website_full_images": 44,
+    "original_full_images": 4
+  },
+  "old_directories_still_exist": true,
+  "old_directory_total_gib": 17.726,
+  "website_not_republished": true,
+  "reviewer": "Independent read-only preservation review"
+}

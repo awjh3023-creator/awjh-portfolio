@@ -1,0 +1,17 @@
+{
+  "tests_run": 4,
+  "tests_passed": 4,
+  "website_and_nested_exhibition_get": true,
+  "cross_part_media_range": true,
+  "head_and_invalid_range": true,
+  "default_chat_disabled": true,
+  "real_chat_requires_explicit_flag": true,
+  "occupied_port_preserved": true,
+  "synthetic_curl_response_parse": true,
+  "python_syntax": true,
+  "shell_syntax_and_executable_permissions": true,
+  "old_absolute_directory_dependencies": 0,
+  "real_model_calls": 0,
+  "temporary_servers_closed": true,
+  "limitation": "Native Finder double-click and full GUI were not retested; website content was unchanged."
+}

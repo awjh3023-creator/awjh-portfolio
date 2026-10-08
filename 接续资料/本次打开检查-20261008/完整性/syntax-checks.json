@@ -1,0 +1,212 @@
+{
+  "node": "/usr/local/bin/node",
+  "javascript": [
+    {
+      "source": "assets/triad-exhibition/controller-camera.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "assets/triad-exhibition/controller-focus.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "assets/triad-exhibition/exhibition-ui.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "assets/triad-exhibition/film-ui.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "assets/triad-exhibition/keyboard-legends-worker.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "assets/triad-exhibition/keyboard-legends.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "assets/triad-exhibition/playback-config.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "assets/triad-exhibition/portfolio-embed.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "assets/triad-exhibition/product-details.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "cloud-functions/api/dify-chat.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "contact-panel.js",
+      "kind": "javascript_file",
+      "mode": "commonjs",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "copilot-handoff.js",
+      "kind": "javascript_file",
+      "mode": "commonjs",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "copilot-showcase-data.js",
+      "kind": "javascript_file",
+      "mode": "commonjs",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "copilot.js",
+      "kind": "javascript_file",
+      "mode": "commonjs",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "crm-case.js",
+      "kind": "javascript_file",
+      "mode": "commonjs",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "edge-functions/media/[[path]].js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "hero.js",
+      "kind": "javascript_file",
+      "mode": "commonjs",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "perf-probe.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "project-index.js",
+      "kind": "javascript_file",
+      "mode": "commonjs",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "screen-handoff.js",
+      "kind": "javascript_file",
+      "mode": "commonjs",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "treasury-dashboard.js",
+      "kind": "javascript_file",
+      "mode": "commonjs",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "triad-exhibition.js",
+      "kind": "javascript_file",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "xiaozhaomao.js",
+      "kind": "javascript_file",
+      "mode": "commonjs",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    },
+    {
+      "source": "index.html",
+      "line": 1431,
+      "kind": "inline_javascript",
+      "mode": "module",
+      "exit_code": 0,
+      "pass": true,
+      "diagnostic": ""
+    }
+  ],
+  "json": [
+    {
+      "source": "网站文件/assets/triad-exhibition/assets/keyboard-legends-stable.json",
+      "pass": true
+    },
+    {
+      "source": "网站文件/edgeone.json",
+      "pass": true
+    },
+    {
+      "source": "原始素材/crm-archive/manifest.json",
+      "pass": true
+    }
+  ]
+}

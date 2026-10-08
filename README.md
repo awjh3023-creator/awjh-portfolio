@@ -1,80 +1,48 @@
-# 魏佳豪个人作品集 · awjh-portfolio
+# 魏佳豪个人作品集 · 最新正式版
 
-这是 [awjh.design](https://awjh.design/) 的开发仓库，GitHub 地址为 [awjh3023-creator/awjh-portfolio](https://github.com/awjh3023-creator/awjh-portfolio)，可见性为 **Private**。
+这是 [awjh.design](https://awjh.design/) 最新已上线版本的完整整理，版本 `hero-type-grid-20261008`。本仓库属于 **awjh3023-creator（3023 账号）**，保持私有。
 
-`site/` 从最新正式线上版本 `hero-type-grid-20261008` 的完整发布包导入，初始 **204 个文件保持原字节**。正式部署为腾讯云 EdgeOne Pages，部署 ID `dps7znsy7xkz`。GitHub 保存代码、协作和版本历史；**提交或 push 不会自动更新网站**，本仓库不启用 GitHub Pages 或自动发布流水线。
+![本次实际预览首页](接续资料/本次打开检查-20261008/浏览器/desktop-home.jpg)
 
-![正式版首页截图](docs/images/homepage.jpg)
+## 文件在哪里
 
-## 从哪里继续开发
-
-它们属于同一个网站，不是三个独立项目：
-
-| 位置 | 用途 |
+| 位置 | 内容 |
 | --- | --- |
-| 本仓库的 `site/` | 后续 Mac 与 Windows 唯一建议的开发入口 |
-| 旧桌面维护目录 | 历史维护与实验保留，部分内容没有上线，不再作为新的 Git 源 |
-| 旧 `outputs/` 中的 `candidate-release` | 正式发布时的只读快照，保留作追溯，不能继续直接修改 |
+| `网站文件/` | 最新已上线的 204 个文件：页面代码、图片、视频、媒体分片、EdgeOne 函数和发布配置 |
+| `工具/`、根目录启动文件 | 独立本地预览工具，无需旧文件夹或 npm 安装 |
+| `接续资料/` | 本次完整性和浏览器检查记录，以及已标明的历史原文 |
+| [原始素材下载附件](https://github.com/awjh3023-creator/awjh-portfolio/releases/tag/consolidated-20261008) | 另外 55 个完整原始素材，以 ZIP 保存；其中一个原视频超过普通 Git 的单文件限制 |
 
-桌面目录混合了维护代码、已镜像的部分最新修改与未上线实验，并不是整目录都是旧版。迁移比对时，相对完整正式包有 7 个同路径文件字节不同、23 个文件缺失，因此 Git 的 `site/` 从完整正式快照导入。
+网站文件保持原字节；55 个原始素材全部保留，没有转码或降低画质。[从这里开始](从这里开始.md)说明文件用途。[本次实际检查结论](接续资料/本次打开检查-20261008/检查结论.md)记录已验证范围和现有问题。
 
-历史目录的详细说明在 [历史接续快照](docs/历史接续-20261008.md)。以后从本仓库的当前代码、Git 状态和 [HANDOFF](docs/HANDOFF.md) 开始；历史快照中的绝对路径、启动脚本和旧授权仅供参考。
+## 本地打开
 
-## 本地预览
-
-这是原生 HTML、CSS、JavaScript 网站，无需 npm 安装或构建。安装 Python **3.10 或以上**，在仓库根目录执行：
+需要 Python 3.10 或以上。在仓库根目录运行：
 
 Mac：
 
 ```bash
-python3 tools/preview.py --port 4183
+python3 -B 工具/preview.py --port 4183
 ```
 
 Windows：
 
 ```powershell
-py -3 tools/preview.py --port 4183
+py -3 -X utf8 -B "工具/preview.py" --port 4183
 ```
 
-打开 [本地预览](http://127.0.0.1:4183/)，停止时按 `Ctrl+C`。预览工具支持正式版的分片媒体与浏览器 Range 请求；请通过此入口检查视频，不要双击 `index.html` 验收。
+打开 <http://127.0.0.1:4183/>，停止时按 `Ctrl+C`。Mac 也可以双击 `启动本地预览.command`。预览支持正式网站的媒体分片，下载原始素材不是预览的前提。
 
-本地 `/api/dify-chat` 返回 **503**，用于呈现服务不可用状态，不连接真实 Dify 或模型。真实问答及生产边缘函数需要 EdgeOne 服务端环境。[配置示例](config/dify.env.example) 只列名称和空值，预览工具不会加载它。
+默认预览不连接模型。Mac 上名称含“真实问答”的可选启动器会连接线上代理，提交问题可能产生模型费用；本次上传没有调用模型。真实平台配置留在平台，仓库不含实际密钥。
 
-## 文件结构
+## 取回全部原始素材
 
-```text
-site/       网站完整源文件、原媒体、生产函数与 EdgeOne 配置
-tools/      跨平台预览、初始基线校验、提交前凭据扫描
-baseline/   首次导入的正式版本信息及 204 文件 SHA-256 清单
-config/     仅含空值的配置名称示例
-docs/       当前协作说明、截图与历史接续快照
-```
+登录有访问权限的 GitHub 账号，打开上方下载附件，下载 `original-assets-20261008.zip`，解压到仓库根目录，得到 `原始素材/` 文件夹。压缩包内保留全部 55 个原文件的路径及字节。
 
-初次克隆后可校验正式包：
+[原始素材文件清单](原始素材文件清单.json)记录逐文件 SHA-256；同一附件页还有压缩包整体校验值和一份清单。GitHub 自动生成的“Source code”下载只含仓库文件，原始素材需下载这个单独 ZIP。
 
-```bash
-python3 tools/verify-baseline.py
-```
+## 修改与发布
 
-Windows 将 `python3` 换成 `py -3`。该检查针对初始正式基线；后续有意修改 `site/` 后出现差异是预期结果，不能为让它通过而重写旧清单。
+以后修改从 `网站文件/` 开始。正式网站托管在腾讯云 EdgeOne Pages，当前部署 `dps7znsy7xkz`。本次 GitHub 文件替换不重新发布网站，也不启用自动部署。部署网站时只使用完整的 `网站文件/` 内容。
 
-提交前暂存本次文件并扫描：
-
-```bash
-git diff --staged
-python3 tools/check-secrets.py --staged
-```
-
-扫描通过不等于完整安全审计，仍需人工检查差异。不要提交实际 `.env`、密钥、token、登录资料或平台配置值。
-
-## 协作与发布
-
-两台电脑采用“拉取 → `codex/` 分支 → 修改 → 预览与检查 → 提交 → push → Pull Request → 审阅合并”的流程。它不是实时文件共享；换电脑前提交并 push，另一台先拉取再继续。
-
-- [Mac / Windows 安装、登录与协作步骤](docs/MAC_WINDOWS.md)
-- [当前代码地图与接续事项](docs/HANDOFF.md)
-- [Codex 本地与云端接入](docs/CODEX.md)
-- [EdgeOne 发布与回退边界](docs/DEPLOYMENT.md)
-- [仓库工作规则](AGENTS.md)
-
-正式发布需要本次用户明确授权。当前版本参数 [`?v=hero-type-grid-20261008`](https://awjh.design/?v=hero-type-grid-20261008) 是检查入口，不是历史版本选择器。基线标签保持固定；以后的正式版本另建标签，回退通过新提交保留历史。
+历史文档中的旧路径与旧命令供追溯；以当前目录和当前说明为准。旧仓库目录已在当前版本中替换，之前的 Git 提交和正式基线标签仍可用于恢复。

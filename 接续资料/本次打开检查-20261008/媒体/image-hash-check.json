@@ -1,0 +1,4499 @@
+{
+  "generated_at": "2026-10-08 18:35:37 +0800",
+  "scope": "/Users/weijiahao/Desktop/个人作品集网站-正式最新版-2026-10-08",
+  "decode_libraries": {
+    "Pillow": "12.3.0",
+    "webp": true
+  },
+  "website_media_hashes": [
+    {
+      "path": "assets/crm-archive/full/crm-10.jpg",
+      "expected_sha256": "75c23260f99de9c30f8e36d400af322c234bd0cb52906a866edf39b9c35151db",
+      "actual_sha256": "75c23260f99de9c30f8e36d400af322c234bd0cb52906a866edf39b9c35151db",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-11.png",
+      "expected_sha256": "b5398756439c040d88ea159aa9a36de4f5151b9ee93c7eb0f2021577c1066285",
+      "actual_sha256": "b5398756439c040d88ea159aa9a36de4f5151b9ee93c7eb0f2021577c1066285",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-12.png",
+      "expected_sha256": "73971b51b3c476f2d9cfa9bdf8b1280a0944e2416a2d0b4aaebf309423f2b13a",
+      "actual_sha256": "73971b51b3c476f2d9cfa9bdf8b1280a0944e2416a2d0b4aaebf309423f2b13a",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-13.png",
+      "expected_sha256": "105b1acaacf30d7857b42d56a9dfa2984cbcb9115b88ebb175c3e763fef6a470",
+      "actual_sha256": "105b1acaacf30d7857b42d56a9dfa2984cbcb9115b88ebb175c3e763fef6a470",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-14.png",
+      "expected_sha256": "0ec46c7239d23d85aad78105d551a654d11f4f4e90c43294430b7ebf29b01678",
+      "actual_sha256": "0ec46c7239d23d85aad78105d551a654d11f4f4e90c43294430b7ebf29b01678",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-15.png",
+      "expected_sha256": "b642f05838c1d0d7ad424d3faf4b19a82dad32ded4044402039d4d7da9ca9058",
+      "actual_sha256": "b642f05838c1d0d7ad424d3faf4b19a82dad32ded4044402039d4d7da9ca9058",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-16.png",
+      "expected_sha256": "cd64a4957772381a411a11449ca2c8c89ab289d7121e2d4367b4e1e3fcff65ea",
+      "actual_sha256": "cd64a4957772381a411a11449ca2c8c89ab289d7121e2d4367b4e1e3fcff65ea",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-17.png",
+      "expected_sha256": "362358cad80925cb610c606a912532adadd355f37256e696061699876e3159b2",
+      "actual_sha256": "362358cad80925cb610c606a912532adadd355f37256e696061699876e3159b2",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-18.png",
+      "expected_sha256": "c3a2a606de2a163ffd22a293a847de77e177edc24b74240d8bbf781904a19893",
+      "actual_sha256": "c3a2a606de2a163ffd22a293a847de77e177edc24b74240d8bbf781904a19893",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-19.png",
+      "expected_sha256": "9bde3291a7c95cbb1c5ef38be398a3f109cf4ca1cb3d4db9a15f14802dbe27cd",
+      "actual_sha256": "9bde3291a7c95cbb1c5ef38be398a3f109cf4ca1cb3d4db9a15f14802dbe27cd",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-20.png",
+      "expected_sha256": "9b40fd4ce8212f5251dc9981e2dc040aaff1f92afee04e4fa09b60d5a47f0964",
+      "actual_sha256": "9b40fd4ce8212f5251dc9981e2dc040aaff1f92afee04e4fa09b60d5a47f0964",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-21.png",
+      "expected_sha256": "bb2a4238b1ed4a4543b3e86fd3a65033e5ef6c82a532fdefe07c47be02255ffe",
+      "actual_sha256": "bb2a4238b1ed4a4543b3e86fd3a65033e5ef6c82a532fdefe07c47be02255ffe",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-22.png",
+      "expected_sha256": "39b97efc4ba15fe37a18f638d1a8663252cdaee8cfc8c1690d50aedc0d9e09d8",
+      "actual_sha256": "39b97efc4ba15fe37a18f638d1a8663252cdaee8cfc8c1690d50aedc0d9e09d8",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-23.png",
+      "expected_sha256": "9192a56e4390486082057cff5805061b6cdc9e3652a5e741e99dad979bbe8897",
+      "actual_sha256": "9192a56e4390486082057cff5805061b6cdc9e3652a5e741e99dad979bbe8897",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-24.png",
+      "expected_sha256": "76440d5377227946063720bdc122a8b29fae501de521b034b608d7236f0f288c",
+      "actual_sha256": "76440d5377227946063720bdc122a8b29fae501de521b034b608d7236f0f288c",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-25.png",
+      "expected_sha256": "bdc75889e0523334f1dbda384fe5bef4d3bd298e45bad83af5b6a30199920da8",
+      "actual_sha256": "bdc75889e0523334f1dbda384fe5bef4d3bd298e45bad83af5b6a30199920da8",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-26.png",
+      "expected_sha256": "ac633822fbedb71aae3b7df5214e131ac0dfce17266737a8e390edc40e99a736",
+      "actual_sha256": "ac633822fbedb71aae3b7df5214e131ac0dfce17266737a8e390edc40e99a736",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-27.png",
+      "expected_sha256": "9a464f37f76e492f4ad87d13a0c2f60903d485420f1ba7727a3106297667e3b7",
+      "actual_sha256": "9a464f37f76e492f4ad87d13a0c2f60903d485420f1ba7727a3106297667e3b7",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-28.png",
+      "expected_sha256": "3e6b3f90da4e554c03a77899e9f5802606c87724c61e2597f0f77ce568cc4fa9",
+      "actual_sha256": "3e6b3f90da4e554c03a77899e9f5802606c87724c61e2597f0f77ce568cc4fa9",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-29.png",
+      "expected_sha256": "97fcef12db0ab5d64b110a203c6ce93a701c74970a42d07bc9a36338e1c509d1",
+      "actual_sha256": "97fcef12db0ab5d64b110a203c6ce93a701c74970a42d07bc9a36338e1c509d1",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-30.png",
+      "expected_sha256": "2fc78e4f43d7517f7499b05a34651a8fa1a372695f79471330e83537dba7b24c",
+      "actual_sha256": "2fc78e4f43d7517f7499b05a34651a8fa1a372695f79471330e83537dba7b24c",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-31.png",
+      "expected_sha256": "63a2a52d9f15924212739a59e558fe5d2773b84a7adfda10abdcabe9745ce9ea",
+      "actual_sha256": "63a2a52d9f15924212739a59e558fe5d2773b84a7adfda10abdcabe9745ce9ea",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-33.png",
+      "expected_sha256": "2e71d57a3f0dc9e6127dd4c755ed220ddc963f68dec9e04d33cd18822df7031e",
+      "actual_sha256": "2e71d57a3f0dc9e6127dd4c755ed220ddc963f68dec9e04d33cd18822df7031e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-34.png",
+      "expected_sha256": "c42a586d701e943f10d3bc07615a487fd34c91036140b1b0dfee4a039a3600e3",
+      "actual_sha256": "c42a586d701e943f10d3bc07615a487fd34c91036140b1b0dfee4a039a3600e3",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-35.jpg",
+      "expected_sha256": "b03283d94219894afd5109097aa4d3d0062dcc720e8b36ed3312bb62a221ec8f",
+      "actual_sha256": "b03283d94219894afd5109097aa4d3d0062dcc720e8b36ed3312bb62a221ec8f",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-36.jpg",
+      "expected_sha256": "8e81d981fef318c65bf702b8da2a25a431ab17daff89b81122de186d59d93c98",
+      "actual_sha256": "8e81d981fef318c65bf702b8da2a25a431ab17daff89b81122de186d59d93c98",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-37.png",
+      "expected_sha256": "b76310f593cdfc109bb15885ff379ca120a20d5a49119e133c8ba6af803883df",
+      "actual_sha256": "b76310f593cdfc109bb15885ff379ca120a20d5a49119e133c8ba6af803883df",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-38.png",
+      "expected_sha256": "6822ff497d21b0ba8bf9083d78348cc3613ac054472174f7c072b0dfe69c7ff5",
+      "actual_sha256": "6822ff497d21b0ba8bf9083d78348cc3613ac054472174f7c072b0dfe69c7ff5",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-4.png",
+      "expected_sha256": "e8c06dc595ac1eac563748bf01e88abdbf6bf1151ca582604b912d1069dda22e",
+      "actual_sha256": "e8c06dc595ac1eac563748bf01e88abdbf6bf1151ca582604b912d1069dda22e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-40.png",
+      "expected_sha256": "fc111c77cdc4a8f48d056fbd28cb2d3181d54efa0cd4d005e27ee5b6642f7473",
+      "actual_sha256": "fc111c77cdc4a8f48d056fbd28cb2d3181d54efa0cd4d005e27ee5b6642f7473",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-41.png",
+      "expected_sha256": "4d22dc985b74fa257b5d09c254bc555a893fe4b0afd91fe32120b39448451060",
+      "actual_sha256": "4d22dc985b74fa257b5d09c254bc555a893fe4b0afd91fe32120b39448451060",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-42.png",
+      "expected_sha256": "a667460eae9aa779a8944baf661fd0445066fd25c6d0827d1dc09d02872a71cd",
+      "actual_sha256": "a667460eae9aa779a8944baf661fd0445066fd25c6d0827d1dc09d02872a71cd",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-43.png",
+      "expected_sha256": "d4a792135a5a830deea94915a995fadc8388ea1ad05bed1521ff6bf1da7a4d1c",
+      "actual_sha256": "d4a792135a5a830deea94915a995fadc8388ea1ad05bed1521ff6bf1da7a4d1c",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-44.png",
+      "expected_sha256": "641be90b1af40458dc788fb783a57c950c6e1520a42c8fc263b0076f85fab984",
+      "actual_sha256": "641be90b1af40458dc788fb783a57c950c6e1520a42c8fc263b0076f85fab984",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-45.png",
+      "expected_sha256": "fea1d06f042795bec030e578cb1de613af41092c3eec962f6847f1980b85b97d",
+      "actual_sha256": "fea1d06f042795bec030e578cb1de613af41092c3eec962f6847f1980b85b97d",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-46.png",
+      "expected_sha256": "ef9ac5a1bf8ae63e00984d5f4ba1aff8d59d04447fa83da70ead435a2ed45b78",
+      "actual_sha256": "ef9ac5a1bf8ae63e00984d5f4ba1aff8d59d04447fa83da70ead435a2ed45b78",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-47.png",
+      "expected_sha256": "954974e62eab6729f994cf21b178079939afbc0422f366824712c68a84b6d7aa",
+      "actual_sha256": "954974e62eab6729f994cf21b178079939afbc0422f366824712c68a84b6d7aa",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-48.png",
+      "expected_sha256": "c42b858e5d916491ca14c5b55beb0622fb9f2dc36dd54037e6dc948251ff2864",
+      "actual_sha256": "c42b858e5d916491ca14c5b55beb0622fb9f2dc36dd54037e6dc948251ff2864",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-49.png",
+      "expected_sha256": "dc396fcf41c9e65986ec76bb4f135f94f82d0a5e46dc6c275f29d57e5490178e",
+      "actual_sha256": "dc396fcf41c9e65986ec76bb4f135f94f82d0a5e46dc6c275f29d57e5490178e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-5.png",
+      "expected_sha256": "8584fce63028e7bd768158d691f854117d4c4f66343567f89a27584195e6bc0e",
+      "actual_sha256": "8584fce63028e7bd768158d691f854117d4c4f66343567f89a27584195e6bc0e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-50.jpg",
+      "expected_sha256": "ff56a973fb7c3b897520735ec39d401f1871594b170f4a829ec9f31e4bdb84a7",
+      "actual_sha256": "ff56a973fb7c3b897520735ec39d401f1871594b170f4a829ec9f31e4bdb84a7",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-6.jpg",
+      "expected_sha256": "d2f84dda637aec8680ba750f244060ffeb243e16fccf33a6e1d9db5f49b1497c",
+      "actual_sha256": "d2f84dda637aec8680ba750f244060ffeb243e16fccf33a6e1d9db5f49b1497c",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-7.jpg",
+      "expected_sha256": "9be06b7018a6995afb2e4959cb7a77b459f1ac8bbd8024a097332c6221a7279a",
+      "actual_sha256": "9be06b7018a6995afb2e4959cb7a77b459f1ac8bbd8024a097332c6221a7279a",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/full/crm-9.png",
+      "expected_sha256": "7a7166f787417dfb0662bbf3e58d4c33e2d2a2bbaad71eb264cfa5b7862609b6",
+      "actual_sha256": "7a7166f787417dfb0662bbf3e58d4c33e2d2a2bbaad71eb264cfa5b7862609b6",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-10.webp",
+      "expected_sha256": "e5ba9b14a9bce99fd3a79d2792823b418b6f8118a4ff878cab9991b03f5fcc93",
+      "actual_sha256": "e5ba9b14a9bce99fd3a79d2792823b418b6f8118a4ff878cab9991b03f5fcc93",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-11.webp",
+      "expected_sha256": "6c205322bad7d0d6349e1840ac70c6774985ea9eaf2b96d81029f34cebdd97e1",
+      "actual_sha256": "6c205322bad7d0d6349e1840ac70c6774985ea9eaf2b96d81029f34cebdd97e1",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-12.webp",
+      "expected_sha256": "c39da888adca3af57bf292dd15738ce547a221d5e7fb3e3f93b7b4bbe18b9515",
+      "actual_sha256": "c39da888adca3af57bf292dd15738ce547a221d5e7fb3e3f93b7b4bbe18b9515",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-13.webp",
+      "expected_sha256": "f11e4195d0a4dcffe1b728851fddbfe4b1c0a0fd2c4c95014a74d67cb4e729ff",
+      "actual_sha256": "f11e4195d0a4dcffe1b728851fddbfe4b1c0a0fd2c4c95014a74d67cb4e729ff",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-14.webp",
+      "expected_sha256": "9c20761e1bf7203a29b1512c99b46578dae3133b97960f4686f83663a20f83ad",
+      "actual_sha256": "9c20761e1bf7203a29b1512c99b46578dae3133b97960f4686f83663a20f83ad",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-15.webp",
+      "expected_sha256": "f9928cf8397903f035401caba334fe6f8809054cea710a2751e5f10fbcfd7cdf",
+      "actual_sha256": "f9928cf8397903f035401caba334fe6f8809054cea710a2751e5f10fbcfd7cdf",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-16.webp",
+      "expected_sha256": "31f5ff39f753463b7409290805009da8fd8aff93e1c384054731696b030b1e5e",
+      "actual_sha256": "31f5ff39f753463b7409290805009da8fd8aff93e1c384054731696b030b1e5e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-17.webp",
+      "expected_sha256": "6bab515f0b851d631b731760483f4fe170aa6c638db507be50ab7fdd20920a5e",
+      "actual_sha256": "6bab515f0b851d631b731760483f4fe170aa6c638db507be50ab7fdd20920a5e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-18.webp",
+      "expected_sha256": "ea6fc3bfa72c24603ae6e3469a0c454d5190fa82d5709bdeeee8eb690051874d",
+      "actual_sha256": "ea6fc3bfa72c24603ae6e3469a0c454d5190fa82d5709bdeeee8eb690051874d",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-19.webp",
+      "expected_sha256": "e48f6467a0a61bb8894162052f8913b4faff16a4883e6790498131b7c515c932",
+      "actual_sha256": "e48f6467a0a61bb8894162052f8913b4faff16a4883e6790498131b7c515c932",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-20.webp",
+      "expected_sha256": "74776782125314ee378aa6fd6748f13b525aa21abaa32406af45c08319884483",
+      "actual_sha256": "74776782125314ee378aa6fd6748f13b525aa21abaa32406af45c08319884483",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-21.webp",
+      "expected_sha256": "aad83de1660b285728b5976f72fd9cd1ec30bed8a46ccea36cbda7a79ce58ea4",
+      "actual_sha256": "aad83de1660b285728b5976f72fd9cd1ec30bed8a46ccea36cbda7a79ce58ea4",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-22.webp",
+      "expected_sha256": "4ffa02cf37d33d472f99d279984db1086abbed2d1afcbcfed8ce522315caa10e",
+      "actual_sha256": "4ffa02cf37d33d472f99d279984db1086abbed2d1afcbcfed8ce522315caa10e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-23.webp",
+      "expected_sha256": "6d5d1e8d0715682d87e3c02607f96de8dc061cbc875fe421b5ac7246a287881e",
+      "actual_sha256": "6d5d1e8d0715682d87e3c02607f96de8dc061cbc875fe421b5ac7246a287881e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-24.webp",
+      "expected_sha256": "7adeb2b2915e9d5138866ec7cbe77b10c053db932b43d477dd23ab94f5c76126",
+      "actual_sha256": "7adeb2b2915e9d5138866ec7cbe77b10c053db932b43d477dd23ab94f5c76126",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-25.webp",
+      "expected_sha256": "64f58fb957d3d6a2f2a99121751ecc08825ce0d98b054bca3da7622b95e69eb4",
+      "actual_sha256": "64f58fb957d3d6a2f2a99121751ecc08825ce0d98b054bca3da7622b95e69eb4",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-26.webp",
+      "expected_sha256": "68aafc6831c108fa59cd4a829d77193cc242236f7ff5ea8385931464044511b1",
+      "actual_sha256": "68aafc6831c108fa59cd4a829d77193cc242236f7ff5ea8385931464044511b1",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-27.webp",
+      "expected_sha256": "b044ce3fb87223c8622e6e7cd911f9549cb20a3e04b3025adf834b09fb4163a4",
+      "actual_sha256": "b044ce3fb87223c8622e6e7cd911f9549cb20a3e04b3025adf834b09fb4163a4",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-28.webp",
+      "expected_sha256": "f3a0ce82ca67cf1c45a12f7823ab1e61e07e97ae82d23bcdcee5f3aaad256a8a",
+      "actual_sha256": "f3a0ce82ca67cf1c45a12f7823ab1e61e07e97ae82d23bcdcee5f3aaad256a8a",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-29.webp",
+      "expected_sha256": "28c14e7382cf2502daf8dd8ad976f2267688dc1b34784dfef0273a225a270573",
+      "actual_sha256": "28c14e7382cf2502daf8dd8ad976f2267688dc1b34784dfef0273a225a270573",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-30.webp",
+      "expected_sha256": "fd7675350a03d05df4e603e9dab765d33aaa9bdb999bbeceacc4ec630852cbe7",
+      "actual_sha256": "fd7675350a03d05df4e603e9dab765d33aaa9bdb999bbeceacc4ec630852cbe7",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-31.webp",
+      "expected_sha256": "d3bfce010525896dc52312f8389c804ae0e24bf335d0df42afae3cb7da6eea52",
+      "actual_sha256": "d3bfce010525896dc52312f8389c804ae0e24bf335d0df42afae3cb7da6eea52",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-33.webp",
+      "expected_sha256": "a6f7aa740ef9a54682908bafb9b686130dae5a1eb788a62e39dd0ec0a77e28d0",
+      "actual_sha256": "a6f7aa740ef9a54682908bafb9b686130dae5a1eb788a62e39dd0ec0a77e28d0",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-34.webp",
+      "expected_sha256": "8910701005f6b8c46746f7c187aa59644a67f18f93f7e77915ddea5bea6c9fab",
+      "actual_sha256": "8910701005f6b8c46746f7c187aa59644a67f18f93f7e77915ddea5bea6c9fab",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-35.webp",
+      "expected_sha256": "388ccf7aab0b3a6a70d6afc702ffc6697eee7fa025ed8896f111fd6114533ffc",
+      "actual_sha256": "388ccf7aab0b3a6a70d6afc702ffc6697eee7fa025ed8896f111fd6114533ffc",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-36.webp",
+      "expected_sha256": "7e3fd9ece0d955c0ad85cb639d32dbdeae0f334b781c96900994e51727682a4e",
+      "actual_sha256": "7e3fd9ece0d955c0ad85cb639d32dbdeae0f334b781c96900994e51727682a4e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-37.webp",
+      "expected_sha256": "42c54742b1fa2a2901105ac716f95a8ddd47ce1d23f58d8b2772d644f978af39",
+      "actual_sha256": "42c54742b1fa2a2901105ac716f95a8ddd47ce1d23f58d8b2772d644f978af39",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-38.webp",
+      "expected_sha256": "a921d7e37cbd5061e0fee749049359e86e6fce2eb700502b4c2989bf36c52f66",
+      "actual_sha256": "a921d7e37cbd5061e0fee749049359e86e6fce2eb700502b4c2989bf36c52f66",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-4.webp",
+      "expected_sha256": "1be2c5e8390240a64cca1a0f3cf93b497a559d5f17e20751794fe2ed28009b31",
+      "actual_sha256": "1be2c5e8390240a64cca1a0f3cf93b497a559d5f17e20751794fe2ed28009b31",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-40.webp",
+      "expected_sha256": "c865c26f81e1ad7fa890d3c6bcdb59b5e82b3ab00a24221c254baf011d2ec7e6",
+      "actual_sha256": "c865c26f81e1ad7fa890d3c6bcdb59b5e82b3ab00a24221c254baf011d2ec7e6",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-41.webp",
+      "expected_sha256": "8a8fad005efd02a2e1c3d925d7f167e64aa4e9d85a09f259e195dc84eff58e8a",
+      "actual_sha256": "8a8fad005efd02a2e1c3d925d7f167e64aa4e9d85a09f259e195dc84eff58e8a",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-42.webp",
+      "expected_sha256": "ce4d38c83a56ee911110014ddb0e0207efd281ec856fb99eece1d09a67e99861",
+      "actual_sha256": "ce4d38c83a56ee911110014ddb0e0207efd281ec856fb99eece1d09a67e99861",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-43.webp",
+      "expected_sha256": "eaf867d207a871ba2c2cb8e5c2af8299a82f012c674804f2e56bdb5fe43ba874",
+      "actual_sha256": "eaf867d207a871ba2c2cb8e5c2af8299a82f012c674804f2e56bdb5fe43ba874",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-44.webp",
+      "expected_sha256": "fe790a694b3adfc9a835d5826ec839314743e4c765bcb5d1d12a21812c91916c",
+      "actual_sha256": "fe790a694b3adfc9a835d5826ec839314743e4c765bcb5d1d12a21812c91916c",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-45.webp",
+      "expected_sha256": "0f2cb15384b635e73f54f9474475dae3c69af4f6d2b39e7638e6d453dad5ded6",
+      "actual_sha256": "0f2cb15384b635e73f54f9474475dae3c69af4f6d2b39e7638e6d453dad5ded6",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-46.webp",
+      "expected_sha256": "d4b70a2ca651d161f3c011d9d4c3224fdcffeeb5424e4186d91c7fb45484fcc4",
+      "actual_sha256": "d4b70a2ca651d161f3c011d9d4c3224fdcffeeb5424e4186d91c7fb45484fcc4",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-47.webp",
+      "expected_sha256": "c253fa400aa50a0a415f9755aec9aa9c35e23d0cd51a6fecde07e3ad3ac813d5",
+      "actual_sha256": "c253fa400aa50a0a415f9755aec9aa9c35e23d0cd51a6fecde07e3ad3ac813d5",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-48.webp",
+      "expected_sha256": "7d96b70a736e86e40f3b8493d3bdde7b6459fd7f64c4dac0c616c5b00b5307fa",
+      "actual_sha256": "7d96b70a736e86e40f3b8493d3bdde7b6459fd7f64c4dac0c616c5b00b5307fa",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-49.webp",
+      "expected_sha256": "9b8b0651e2105e6ed7d212f754fde1f0c933f01ef31b5320a0f5bdb4dc389ebf",
+      "actual_sha256": "9b8b0651e2105e6ed7d212f754fde1f0c933f01ef31b5320a0f5bdb4dc389ebf",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-5.webp",
+      "expected_sha256": "a6b21546f209815f955bcdc0e6cc6651dbf2e8d716c99ba7d8e75a04097cc571",
+      "actual_sha256": "a6b21546f209815f955bcdc0e6cc6651dbf2e8d716c99ba7d8e75a04097cc571",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-50.webp",
+      "expected_sha256": "adf003a02d92b0a9c52ff87e5c095280ce9fb2a350490232bab542c461f7695c",
+      "actual_sha256": "adf003a02d92b0a9c52ff87e5c095280ce9fb2a350490232bab542c461f7695c",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-6.webp",
+      "expected_sha256": "60061cb5c581554d486f65c83d44a0b07f8ba8f7f28d5accdaeb809bc65bf29e",
+      "actual_sha256": "60061cb5c581554d486f65c83d44a0b07f8ba8f7f28d5accdaeb809bc65bf29e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-7.webp",
+      "expected_sha256": "1b524ffa18eb203b732f856c6a61be7c9aadf9890c3b83c8a965757150e7ba8b",
+      "actual_sha256": "1b524ffa18eb203b732f856c6a61be7c9aadf9890c3b83c8a965757150e7ba8b",
+      "match": true
+    },
+    {
+      "path": "assets/crm-archive/thumbs/crm-9.webp",
+      "expected_sha256": "a9ee07186d77540a44f056b08848af4da4d92953baef5e14878115eeb3ea3b0e",
+      "actual_sha256": "a9ee07186d77540a44f056b08848af4da4d92953baef5e14878115eeb3ea3b0e",
+      "match": true
+    },
+    {
+      "path": "assets/crm-videos/chapter-01-browser.mp4",
+      "expected_sha256": "a7df2422fe7296db39251d028c33b8d6c7bbbe7d5cf329f5902743d0da181ecc",
+      "actual_sha256": "a7df2422fe7296db39251d028c33b8d6c7bbbe7d5cf329f5902743d0da181ecc",
+      "match": true
+    },
+    {
+      "path": "assets/crm-videos/chapter-02-browser.mp4",
+      "expected_sha256": "93703216ca45c8db535760fb4b4e6f88884912bef81f5a317f665eac918e4dc9",
+      "actual_sha256": "93703216ca45c8db535760fb4b4e6f88884912bef81f5a317f665eac918e4dc9",
+      "match": true
+    },
+    {
+      "path": "assets/crm-videos/chapter-03-browser.mp4",
+      "expected_sha256": "069e2ec1c240919e0109b0757dac942e0923af2d3310e82cd0720e4b33136aee",
+      "actual_sha256": "069e2ec1c240919e0109b0757dac942e0923af2d3310e82cd0720e4b33136aee",
+      "match": true
+    },
+    {
+      "path": "assets/crm-videos/chapter-04-browser.mp4",
+      "expected_sha256": "ad5aabded556cd8706a60c1f5f6212c8cb2fecd76fd19b7127a5930a13684671",
+      "actual_sha256": "ad5aabded556cd8706a60c1f5f6212c8cb2fecd76fd19b7127a5930a13684671",
+      "match": true
+    },
+    {
+      "path": "assets/crm-videos/posters/chapter-01.png",
+      "expected_sha256": "939fa3ba764d4cd9cc1a4baec9d7da5778282d7a54162c13e9ee0d6ce36a9a94",
+      "actual_sha256": "939fa3ba764d4cd9cc1a4baec9d7da5778282d7a54162c13e9ee0d6ce36a9a94",
+      "match": true
+    },
+    {
+      "path": "assets/crm-videos/posters/chapter-02.png",
+      "expected_sha256": "209358b3e5a907967651feb26e864edd812bdc0941b17293596c51a9fcc4bd37",
+      "actual_sha256": "209358b3e5a907967651feb26e864edd812bdc0941b17293596c51a9fcc4bd37",
+      "match": true
+    },
+    {
+      "path": "assets/crm-videos/posters/chapter-03.png",
+      "expected_sha256": "9bbdde08b44e919222d15fc92ee83780d18210ee84548adb73d2298208e60864",
+      "actual_sha256": "9bbdde08b44e919222d15fc92ee83780d18210ee84548adb73d2298208e60864",
+      "match": true
+    },
+    {
+      "path": "assets/crm-videos/posters/chapter-04.png",
+      "expected_sha256": "efccea45bf28c8321b464ad83437f009b587731e7b6d3cb8e555d1083f89b079",
+      "actual_sha256": "efccea45bf28c8321b464ad83437f009b587731e7b6d3cb8e555d1083f89b079",
+      "match": true
+    },
+    {
+      "path": "assets/crm/advanced-filter.webp",
+      "expected_sha256": "3d4553dff243e3efba6e64db6d819b8addfeb1b2fe9ad0e07e8616f4cdc4d198",
+      "actual_sha256": "3d4553dff243e3efba6e64db6d819b8addfeb1b2fe9ad0e07e8616f4cdc4d198",
+      "match": true
+    },
+    {
+      "path": "assets/crm/analytics-overview.webp",
+      "expected_sha256": "3de07b2885640bed2c7d01efec57debed772296052a7a2644014b00023fe1e3b",
+      "actual_sha256": "3de07b2885640bed2c7d01efec57debed772296052a7a2644014b00023fe1e3b",
+      "match": true
+    },
+    {
+      "path": "assets/crm/design-system.webp",
+      "expected_sha256": "db17cff9e11453548cebf4e22ffb05c85ee373d3adb939e690834de1452e9491",
+      "actual_sha256": "db17cff9e11453548cebf4e22ffb05c85ee373d3adb939e690834de1452e9491",
+      "match": true
+    },
+    {
+      "path": "assets/crm/form-efficiency.webp",
+      "expected_sha256": "5531a6df0c67fc7a6a00b3ed9de171bb0836c0a250226c4cfaa6f5cbe92f13c8",
+      "actual_sha256": "5531a6df0c67fc7a6a00b3ed9de171bb0836c0a250226c4cfaa6f5cbe92f13c8",
+      "match": true
+    },
+    {
+      "path": "assets/crm/form-overview.webp",
+      "expected_sha256": "dc987f34112a3d09190ca39d2d14152c645e314dfe1fd11001a83ad5687f138b",
+      "actual_sha256": "dc987f34112a3d09190ca39d2d14152c645e314dfe1fd11001a83ad5687f138b",
+      "match": true
+    },
+    {
+      "path": "assets/crm/hero-workbench.webp",
+      "expected_sha256": "3c8955d0e32f7b54bce347f885c34b43d64e4b6b2380bf315ccb063e256dc576",
+      "actual_sha256": "3c8955d0e32f7b54bce347f885c34b43d64e4b6b2380bf315ccb063e256dc576",
+      "match": true
+    },
+    {
+      "path": "assets/crm/lead-density.webp",
+      "expected_sha256": "579bebfd222776372b527a9d8a52f28954e2f830b6d263454e1ea5f27d83c913",
+      "actual_sha256": "579bebfd222776372b527a9d8a52f28954e2f830b6d263454e1ea5f27d83c913",
+      "match": true
+    },
+    {
+      "path": "assets/crm/lead-detail.webp",
+      "expected_sha256": "7b8d265a2c841c93732db30c66f9fc4d39ceda2cfa8affd2d99842a3f9cd3d1d",
+      "actual_sha256": "7b8d265a2c841c93732db30c66f9fc4d39ceda2cfa8affd2d99842a3f9cd3d1d",
+      "match": true
+    },
+    {
+      "path": "assets/crm/lead-overview.webp",
+      "expected_sha256": "2cf863ef51a13d4dbbeece904f791f84a7de98f868c145f0912e39d2f645aa61",
+      "actual_sha256": "2cf863ef51a13d4dbbeece904f791f84a7de98f868c145f0912e39d2f645aa61",
+      "match": true
+    },
+    {
+      "path": "assets/crm/mobile-analytics.webp",
+      "expected_sha256": "8b0c6693b9643944f16397c6d8e061652112713169224a91fe51e0f9e6c96299",
+      "actual_sha256": "8b0c6693b9643944f16397c6d8e061652112713169224a91fe51e0f9e6c96299",
+      "match": true
+    },
+    {
+      "path": "assets/crm/mobile-workbench.webp",
+      "expected_sha256": "1e35967575513837202f85221777d5dd25359133d776bcd2d4855375fca4bf7a",
+      "actual_sha256": "1e35967575513837202f85221777d5dd25359133d776bcd2d4855375fca4bf7a",
+      "match": true
+    },
+    {
+      "path": "assets/crm/motivation-system.webp",
+      "expected_sha256": "b910e676bee202c33686c5906abc8e7e3556a0be1c9404f12aedbbf4eceee276",
+      "actual_sha256": "b910e676bee202c33686c5906abc8e7e3556a0be1c9404f12aedbbf4eceee276",
+      "match": true
+    },
+    {
+      "path": "assets/crm/navigation-system.webp",
+      "expected_sha256": "fade5e5a3033a84586eeca3aab14d26b6fdf8bcf3926eee4ce859ae23875b27d",
+      "actual_sha256": "fade5e5a3033a84586eeca3aab14d26b6fdf8bcf3926eee4ce859ae23875b27d",
+      "match": true
+    },
+    {
+      "path": "assets/crm/research.webp",
+      "expected_sha256": "b198185e980cc83966de92823b46ab58e5a8447b55e209ad7fe62204edd50bfd",
+      "actual_sha256": "b198185e980cc83966de92823b46ab58e5a8447b55e209ad7fe62204edd50bfd",
+      "match": true
+    },
+    {
+      "path": "assets/crm/stage-analytics.webp",
+      "expected_sha256": "900f233033b656bcb0234c94da65fb653e3610eb2db9f4aadd015db18f524921",
+      "actual_sha256": "900f233033b656bcb0234c94da65fb653e3610eb2db9f4aadd015db18f524921",
+      "match": true
+    },
+    {
+      "path": "assets/crm/stage-form.webp",
+      "expected_sha256": "a47e150ac39e71d23024c2eb8f3cd09e1d6aef354f047231c137dd13d98677e4",
+      "actual_sha256": "a47e150ac39e71d23024c2eb8f3cd09e1d6aef354f047231c137dd13d98677e4",
+      "match": true
+    },
+    {
+      "path": "assets/crm/stage-leads.webp",
+      "expected_sha256": "c33393a6b187123b19546ff7cfbb8a94e9275771d01c57095d47ee2b5dad27b1",
+      "actual_sha256": "c33393a6b187123b19546ff7cfbb8a94e9275771d01c57095d47ee2b5dad27b1",
+      "match": true
+    },
+    {
+      "path": "assets/crm/task-health.webp",
+      "expected_sha256": "f55ba15ebc10cc33bf1b3059eff9ef9afdb2e614d9111a8ffb8662b0c61b672a",
+      "actual_sha256": "f55ba15ebc10cc33bf1b3059eff9ef9afdb2e614d9111a8ffb8662b0c61b672a",
+      "match": true
+    },
+    {
+      "path": "assets/crm/workbench-after.webp",
+      "expected_sha256": "714f4ad9d52f6c4973447295fc41d4055fd67134c32ef6c62c847452614ae1e5",
+      "actual_sha256": "714f4ad9d52f6c4973447295fc41d4055fd67134c32ef6c62c847452614ae1e5",
+      "match": true
+    },
+    {
+      "path": "assets/crm/workbench-before.webp",
+      "expected_sha256": "52417a08deb4b5702367e859a291bdff2bcec3a8b8be025a1849ebce0555fecf",
+      "actual_sha256": "52417a08deb4b5702367e859a291bdff2bcec3a8b8be025a1849ebce0555fecf",
+      "match": true
+    },
+    {
+      "path": "assets/favicon.svg",
+      "expected_sha256": "39fdf1edd211d043f191a0d4f75ad0c63c6943c8d3f0b19ca81c3703c94d75eb",
+      "actual_sha256": "39fdf1edd211d043f191a0d4f75ad0c63c6943c8d3f0b19ca81c3703c94d75eb",
+      "match": true
+    },
+    {
+      "path": "assets/treasury/process-architecture.png",
+      "expected_sha256": "4e2e72696608aaaf758139b16b9bd03173ae9a781395115557b4dfc9f6b3ee1c",
+      "actual_sha256": "4e2e72696608aaaf758139b16b9bd03173ae9a781395115557b4dfc9f6b3ee1c",
+      "match": true
+    },
+    {
+      "path": "assets/treasury/process-components.png",
+      "expected_sha256": "cfe914df82183e2bf0bd5d5006b74f936abd2e9c261207ec6965340d8409ed96",
+      "actual_sha256": "cfe914df82183e2bf0bd5d5006b74f936abd2e9c261207ec6965340d8409ed96",
+      "match": true
+    },
+    {
+      "path": "assets/treasury/process-needs.png",
+      "expected_sha256": "ce356e5b8fc4d3a6ed445694c943298d830c98333e213304c6ef25727767a1f3",
+      "actual_sha256": "ce356e5b8fc4d3a6ed445694c943298d830c98333e213304c6ef25727767a1f3",
+      "match": true
+    },
+    {
+      "path": "assets/treasury/treasury-dashboard.png",
+      "expected_sha256": "c1b1d50d4ab9e79b9616777ee3a19a1055e450685a524dfbf437eae91436a50d",
+      "actual_sha256": "c1b1d50d4ab9e79b9616777ee3a19a1055e450685a524dfbf437eae91436a50d",
+      "match": true
+    },
+    {
+      "path": "assets/triad-exhibition/assets/controller-design-front-4096.png",
+      "expected_sha256": "368623598d0a34925ae7194ca1d5c3f3b9c61b37f3837b4abb3da19add3eb86a",
+      "actual_sha256": "368623598d0a34925ae7194ca1d5c3f3b9c61b37f3837b4abb3da19add3eb86a",
+      "match": true
+    },
+    {
+      "path": "assets/triad-exhibition/assets/drone-design-right-front-2848.png",
+      "expected_sha256": "10ff4635c9b550f65cc9bfaa258dde1b8c225ac15c65d35d4f86cd973db3cb05",
+      "actual_sha256": "10ff4635c9b550f65cc9bfaa258dde1b8c225ac15c65d35d4f86cd973db3cb05",
+      "match": true
+    },
+    {
+      "path": "assets/triad-exhibition/assets/empty-exhibition-5404x3040.png",
+      "expected_sha256": "d3c0af96c65a60cf194b8d7552faec166a08f57b020e7a3dc948c386455698ce",
+      "actual_sha256": "d3c0af96c65a60cf194b8d7552faec166a08f57b020e7a3dc948c386455698ce",
+      "match": true
+    },
+    {
+      "path": "assets/triad-exhibition/assets/keyboard-design-front-5404.png",
+      "expected_sha256": "55cd2fa2ea9b8a4bcb608df9c5016221efa5115608d410dd82e7d3b33d13c4e9",
+      "actual_sha256": "55cd2fa2ea9b8a4bcb608df9c5016221efa5115608d410dd82e7d3b33d13c4e9",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/aigc-workflow-comparison.png",
+      "expected_sha256": "098f062594838e3c04e48311f31a420d6002cab61425746e5c5015eb92fe2a6e",
+      "actual_sha256": "098f062594838e3c04e48311f31a420d6002cab61425746e5c5015eb92fe2a6e",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/application-metro-preview.jpg",
+      "expected_sha256": "208b71b4bb99fc2f0c710fea89f21b2de7d588775feee43f8c604ccc57e33fab",
+      "actual_sha256": "208b71b4bb99fc2f0c710fea89f21b2de7d588775feee43f8c604ccc57e33fab",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/application-outdoor-preview.jpg",
+      "expected_sha256": "bd6cdd6c521570edd39b0737ee2617c9bf36c4a016bf1f18c887f349a739887d",
+      "actual_sha256": "bd6cdd6c521570edd39b0737ee2617c9bf36c4a016bf1f18c887f349a739887d",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/application-public-preview.jpg",
+      "expected_sha256": "535433695624030a9b8990477ecb0b30c80b87dc5e89211592a62d31a6f66be7",
+      "actual_sha256": "535433695624030a9b8990477ecb0b30c80b87dc5e89211592a62d31a6f66be7",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/brand-autumn-full.png",
+      "expected_sha256": "5e6e2799a466584b2e293f818284435a0838a881b1316aa398732404732eeab7",
+      "actual_sha256": "5e6e2799a466584b2e293f818284435a0838a881b1316aa398732404732eeab7",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/brand-autumn-preview.jpg",
+      "expected_sha256": "8d09bce1b6bda768d502012db69eb9175e191894e8ec5ea030fe0744ea660865",
+      "actual_sha256": "8d09bce1b6bda768d502012db69eb9175e191894e8ec5ea030fe0744ea660865",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/brand-spring-full.png",
+      "expected_sha256": "3af2237962f499a20ba6d824669b496dc89739ca21202f2594cd887ef68e4c02",
+      "actual_sha256": "3af2237962f499a20ba6d824669b496dc89739ca21202f2594cd887ef68e4c02",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/brand-spring-preview.jpg",
+      "expected_sha256": "3f380f86a6eda3e65fc290dae169578f5637d75cac7122ca7b636bc23b6de394",
+      "actual_sha256": "3f380f86a6eda3e65fc290dae169578f5637d75cac7122ca7b636bc23b6de394",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/brand-summer-full.png",
+      "expected_sha256": "b3da6cbccdd4e8864cd05e1f1d0694d4df32e57c515976bfb47a4595cadd393a",
+      "actual_sha256": "b3da6cbccdd4e8864cd05e1f1d0694d4df32e57c515976bfb47a4595cadd393a",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/brand-summer-preview.jpg",
+      "expected_sha256": "442a3f4344cafbd20e00cc4eec79c5522ed6f35cc33bf355903c41fd031d4b51",
+      "actual_sha256": "442a3f4344cafbd20e00cc4eec79c5522ed6f35cc33bf355903c41fd031d4b51",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/brand-winter-full.png",
+      "expected_sha256": "82a421db81d1b58ee79f9a06c24cfa25f96f91fbae3b6875807a717cf9c9eac1",
+      "actual_sha256": "82a421db81d1b58ee79f9a06c24cfa25f96f91fbae3b6875807a717cf9c9eac1",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/brand-winter-preview.jpg",
+      "expected_sha256": "f78f4b7305398d6b2ee0a63061bbae00eceffad6b2e19ad21cfd3f0ffaf0a8fd",
+      "actual_sha256": "f78f4b7305398d6b2ee0a63061bbae00eceffad6b2e19ad21cfd3f0ffaf0a8fd",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/generative-ip-lab-poster.jpg",
+      "expected_sha256": "d06789997e7f74113689df709e149f20b7857988f4f912c1acb1563714e65b99",
+      "actual_sha256": "d06789997e7f74113689df709e149f20b7857988f4f912c1acb1563714e65b99",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/generative-ip-lab.mp4",
+      "expected_sha256": "cddd41b5ce3c0b35b6370984c2d55a9ebe5014f05471a8a253507b0be2aceda2",
+      "actual_sha256": "cddd41b5ce3c0b35b6370984c2d55a9ebe5014f05471a8a253507b0be2aceda2",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/training-stage-02.jpg",
+      "expected_sha256": "1f69b6058d1869294cb363509b362ae2f87878537ccddfa1ccda1b7708f22d7b",
+      "actual_sha256": "1f69b6058d1869294cb363509b362ae2f87878537ccddfa1ccda1b7708f22d7b",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/training-stage-03.jpg",
+      "expected_sha256": "5e29ceab087dac9c773ff4c35448b39ee9894e2f41329d5eda558dc85ac8064c",
+      "actual_sha256": "5e29ceab087dac9c773ff4c35448b39ee9894e2f41329d5eda558dc85ac8064c",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/training-stage-04.jpg",
+      "expected_sha256": "9717d5bf83e536c9272f0b5e93b8c2d04587354f24df22e0b41557a35feb4bf3",
+      "actual_sha256": "9717d5bf83e536c9272f0b5e93b8c2d04587354f24df22e0b41557a35feb4bf3",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/training-stage-05.jpg",
+      "expected_sha256": "defc25a8e5dccf9b0678c3719ff413745550b12823d0b1f03d7c44830fb09b37",
+      "actual_sha256": "defc25a8e5dccf9b0678c3719ff413745550b12823d0b1f03d7c44830fb09b37",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/workflow/ai-app-ai-work-2x.png",
+      "expected_sha256": "b2bb3c3b781314b36e9542aa70fcb033f29119e2f11b879658446396506854fd",
+      "actual_sha256": "b2bb3c3b781314b36e9542aa70fcb033f29119e2f11b879658446396506854fd",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/workflow/ai-app-customer-2x.png",
+      "expected_sha256": "5d193052ce18f0841b5611c580b2515e04ceb1941a5b7d552ecbae43235fa147",
+      "actual_sha256": "5d193052ce18f0841b5611c580b2515e04ceb1941a5b7d552ecbae43235fa147",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/workflow/ai-app-enterprise-2x.png",
+      "expected_sha256": "3d91b872170652a028af739cf25f6ccf8ad3aeeae821c698209c3ade40ead6bf",
+      "actual_sha256": "3d91b872170652a028af739cf25f6ccf8ad3aeeae821c698209c3ade40ead6bf",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/workflow/ai-app-security-2x.png",
+      "expected_sha256": "0645364dd934105dca28dd077ef11b0b302198e972b15a1e72ef2708733dfcd4",
+      "actual_sha256": "0645364dd934105dca28dd077ef11b0b302198e972b15a1e72ef2708733dfcd4",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/workflow/ai-batch-group-2x.png",
+      "expected_sha256": "0d847ebc9dfcd744fa44f6a3e71d533f614e1239284b9d218c6e8bc06f88359e",
+      "actual_sha256": "0d847ebc9dfcd744fa44f6a3e71d533f614e1239284b9d218c6e8bc06f88359e",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/workflow/ai-calibration-group-2x.png",
+      "expected_sha256": "d884ff5829f0189f2b6fbaaf2d0674da66aad8e44d9a3859119cb96d0824ed68",
+      "actual_sha256": "d884ff5829f0189f2b6fbaaf2d0674da66aad8e44d9a3859119cb96d0824ed68",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/workflow/ai-enterprise-hero-2x.png",
+      "expected_sha256": "79032ab98b02629f5d35f68df6ca48e53494f4ebcd9616bf1983a2cca9758e83",
+      "actual_sha256": "79032ab98b02629f5d35f68df6ca48e53494f4ebcd9616bf1983a2cca9758e83",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/workflow/traditional-modeling-2x.png",
+      "expected_sha256": "24fedc0cf1f74baf8c28d04210dadf0307847700482880b550b56bc4ca71e393",
+      "actual_sha256": "24fedc0cf1f74baf8c28d04210dadf0307847700482880b550b56bc4ca71e393",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/workflow/traditional-post-2x.png",
+      "expected_sha256": "6c4989b27fd67fef81d76f9ef19bccbd305075cbbc8620ab2f8f4fab97fa7d02",
+      "actual_sha256": "6c4989b27fd67fef81d76f9ef19bccbd305075cbbc8620ab2f8f4fab97fa7d02",
+      "match": true
+    },
+    {
+      "path": "assets/xiaozhaomao/workflow/traditional-rendering-2x.png",
+      "expected_sha256": "e661933bb4225dbbd15382107a3a8713a7bffe9447d3b5dbdc40f797ba64c997",
+      "actual_sha256": "e661933bb4225dbbd15382107a3a8713a7bffe9447d3b5dbdc40f797ba64c997",
+      "match": true
+    },
+    {
+      "path": "hero-original.mp4",
+      "expected_sha256": "06f6158769305abc6666502adaa6260b3265d09ec86887acf6b4c5f96c950fe4",
+      "actual_sha256": "06f6158769305abc6666502adaa6260b3265d09ec86887acf6b4c5f96c950fe4",
+      "match": true
+    },
+    {
+      "path": "hero-poster.png",
+      "expected_sha256": "5285c5a55aa2e78d41f871279359cdc50d8af42e76747ac0dff56e1fcdc73a1d",
+      "actual_sha256": "5285c5a55aa2e78d41f871279359cdc50d8af42e76747ac0dff56e1fcdc73a1d",
+      "match": true
+    },
+    {
+      "path": "media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/0.bin",
+      "expected_sha256": "cacd992e409f0817f8dc588359cf4044430101376cf5f11a0ad97aa54186f510",
+      "actual_sha256": "cacd992e409f0817f8dc588359cf4044430101376cf5f11a0ad97aa54186f510",
+      "match": true
+    },
+    {
+      "path": "media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/1.bin",
+      "expected_sha256": "08950737436e7ff097bdf72c30c00fd3e3b2f11d3f74c7071b5a86a3243d909c",
+      "actual_sha256": "08950737436e7ff097bdf72c30c00fd3e3b2f11d3f74c7071b5a86a3243d909c",
+      "match": true
+    },
+    {
+      "path": "media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/2.bin",
+      "expected_sha256": "707d62a4609894f063d5fd5620fe4ce437ace3b775ec4f09532b2099b3a61af5",
+      "actual_sha256": "707d62a4609894f063d5fd5620fe4ce437ace3b775ec4f09532b2099b3a61af5",
+      "match": true
+    },
+    {
+      "path": "media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/3.bin",
+      "expected_sha256": "80b670a36fc235814ac212fcf3e8fa1f18832def91c083877c966c22b7ecaa47",
+      "actual_sha256": "80b670a36fc235814ac212fcf3e8fa1f18832def91c083877c966c22b7ecaa47",
+      "match": true
+    },
+    {
+      "path": "media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/4.bin",
+      "expected_sha256": "91bafd88953dd7fba608770c009860be760545f7b167fe7e16183f1089bbed79",
+      "actual_sha256": "91bafd88953dd7fba608770c009860be760545f7b167fe7e16183f1089bbed79",
+      "match": true
+    },
+    {
+      "path": "media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/0.bin",
+      "expected_sha256": "b50f1b5c18dce96c8286f2b56b382838dd44349c31abf20962f8ba247313e716",
+      "actual_sha256": "b50f1b5c18dce96c8286f2b56b382838dd44349c31abf20962f8ba247313e716",
+      "match": true
+    },
+    {
+      "path": "media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/1.bin",
+      "expected_sha256": "68329d4591daac5b0717588937c5e8944e00b3e8e3a454e5707ef5e37f03ce04",
+      "actual_sha256": "68329d4591daac5b0717588937c5e8944e00b3e8e3a454e5707ef5e37f03ce04",
+      "match": true
+    },
+    {
+      "path": "media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/2.bin",
+      "expected_sha256": "2db90006eb01da66e3456bab6f68eeab6530b41e23fe04d9ae73d1e08bfaecaf",
+      "actual_sha256": "2db90006eb01da66e3456bab6f68eeab6530b41e23fe04d9ae73d1e08bfaecaf",
+      "match": true
+    },
+    {
+      "path": "media-parts/b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf/0.bin",
+      "expected_sha256": "c6c1598d04a5419dbe7f46a76e6a1f9c7afb48c792dd4415a13060230cf3b090",
+      "actual_sha256": "c6c1598d04a5419dbe7f46a76e6a1f9c7afb48c792dd4415a13060230cf3b090",
+      "match": true
+    },
+    {
+      "path": "media-parts/b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf/1.bin",
+      "expected_sha256": "a186eac61085aed56a4c826fc6a4943b4543a4bced488632bc56622ec716da1d",
+      "actual_sha256": "a186eac61085aed56a4c826fc6a4943b4543a4bced488632bc56622ec716da1d",
+      "match": true
+    }
+  ],
+  "original_files": [
+    {
+      "path": "crm/product-overview.webp",
+      "expected_bytes": 82244,
+      "actual_bytes": 82244,
+      "expected_sha256": "b68bab0f3b2b0c6b1d44b2cf5d7827e2e9ad985d04a6039fe923a716a0f5ae22",
+      "actual_sha256": "b68bab0f3b2b0c6b1d44b2cf5d7827e2e9ad985d04a6039fe923a716a0f5ae22",
+      "match": true
+    },
+    {
+      "path": "crm/workbench-redesign.webp",
+      "expected_bytes": 158056,
+      "actual_bytes": 158056,
+      "expected_sha256": "49c23745c1cb366764b1340c04edb89781026f4930626540001106af1ddc85bc",
+      "actual_sha256": "49c23745c1cb366764b1340c04edb89781026f4930626540001106af1ddc85bc",
+      "match": true
+    },
+    {
+      "path": "crm-archive/full/crm-18-1.jpg",
+      "expected_bytes": 454325,
+      "actual_bytes": 454325,
+      "expected_sha256": "6f2ca5b58ae24d062191f9873095975b2f01e4b592bf3c6697f6a6c571e43edb",
+      "actual_sha256": "6f2ca5b58ae24d062191f9873095975b2f01e4b592bf3c6697f6a6c571e43edb",
+      "match": true
+    },
+    {
+      "path": "crm-archive/full/crm-32.png",
+      "expected_bytes": 777569,
+      "actual_bytes": 777569,
+      "expected_sha256": "ffd6982d8b41183d2c872ef487ff7b7de0430f293efad735b717d07bd6b4a714",
+      "actual_sha256": "ffd6982d8b41183d2c872ef487ff7b7de0430f293efad735b717d07bd6b4a714",
+      "match": true
+    },
+    {
+      "path": "crm-archive/full/crm-39.png",
+      "expected_bytes": 751966,
+      "actual_bytes": 751966,
+      "expected_sha256": "5a3b3b5a3e680d862d1e1ec9dc10c890f1cf00fcc648fc479714a20432276aae",
+      "actual_sha256": "5a3b3b5a3e680d862d1e1ec9dc10c890f1cf00fcc648fc479714a20432276aae",
+      "match": true
+    },
+    {
+      "path": "crm-archive/full/crm-8.png",
+      "expected_bytes": 741201,
+      "actual_bytes": 741201,
+      "expected_sha256": "11f02ebe00c15ef1b364f09bb738661be11fb1e13f2c5a205502b78ec3807380",
+      "actual_sha256": "11f02ebe00c15ef1b364f09bb738661be11fb1e13f2c5a205502b78ec3807380",
+      "match": true
+    },
+    {
+      "path": "crm-archive/manifest.json",
+      "expected_bytes": 11505,
+      "actual_bytes": 11505,
+      "expected_sha256": "691bcc0421045beb54b93a1d95f763060b91cede4436c5e20259d3e0ff5bc26d",
+      "actual_sha256": "691bcc0421045beb54b93a1d95f763060b91cede4436c5e20259d3e0ff5bc26d",
+      "match": true
+    },
+    {
+      "path": "crm-archive/thumbs/crm-18-1.webp",
+      "expected_bytes": 6284,
+      "actual_bytes": 6284,
+      "expected_sha256": "cb4d04f69f6b327352912534d81482de385e33c2b4bda2430a2f4cc549558ade",
+      "actual_sha256": "cb4d04f69f6b327352912534d81482de385e33c2b4bda2430a2f4cc549558ade",
+      "match": true
+    },
+    {
+      "path": "crm-archive/thumbs/crm-32.webp",
+      "expected_bytes": 6974,
+      "actual_bytes": 6974,
+      "expected_sha256": "ff81c30b9c58893765464078e8205942b94b76b363987b538301c412c7a6be8b",
+      "actual_sha256": "ff81c30b9c58893765464078e8205942b94b76b363987b538301c412c7a6be8b",
+      "match": true
+    },
+    {
+      "path": "crm-archive/thumbs/crm-39.webp",
+      "expected_bytes": 6752,
+      "actual_bytes": 6752,
+      "expected_sha256": "c3574197cedc2115319e60eb5420513d4ff8f7faf92e3c571de3f7d52bc61db4",
+      "actual_sha256": "c3574197cedc2115319e60eb5420513d4ff8f7faf92e3c571de3f7d52bc61db4",
+      "match": true
+    },
+    {
+      "path": "crm-archive/thumbs/crm-8.webp",
+      "expected_bytes": 6090,
+      "actual_bytes": 6090,
+      "expected_sha256": "ffb1f5c1915337168d0893aba64890274648692244229725e2728d92ec79fd13",
+      "actual_sha256": "ffb1f5c1915337168d0893aba64890274648692244229725e2728d92ec79fd13",
+      "match": true
+    },
+    {
+      "path": "crm-videos/chapter-01.mp4",
+      "expected_bytes": 5395308,
+      "actual_bytes": 5395308,
+      "expected_sha256": "d20fa876dfc6a22e224461b8818fb8df03bc0f73ff34c56798f5682221054b7e",
+      "actual_sha256": "d20fa876dfc6a22e224461b8818fb8df03bc0f73ff34c56798f5682221054b7e",
+      "match": true
+    },
+    {
+      "path": "crm-videos/chapter-02.mp4",
+      "expected_bytes": 5082960,
+      "actual_bytes": 5082960,
+      "expected_sha256": "b6ad199166c47b6c19c173e26b778d8c6f3b27194d461dbb6512e184db6ef150",
+      "actual_sha256": "b6ad199166c47b6c19c173e26b778d8c6f3b27194d461dbb6512e184db6ef150",
+      "match": true
+    },
+    {
+      "path": "crm-videos/chapter-03.mp4",
+      "expected_bytes": 5536545,
+      "actual_bytes": 5536545,
+      "expected_sha256": "c6b0eb14f975d7e49635c194a2d517b52e60277f2892711af44505d01615abfe",
+      "actual_sha256": "c6b0eb14f975d7e49635c194a2d517b52e60277f2892711af44505d01615abfe",
+      "match": true
+    },
+    {
+      "path": "crm-videos/chapter-04.mp4",
+      "expected_bytes": 5219854,
+      "actual_bytes": 5219854,
+      "expected_sha256": "daf5c6903b6381c9d2cbb8d4f980159540d9905ca902407447a37a245dbbd34b",
+      "actual_sha256": "daf5c6903b6381c9d2cbb8d4f980159540d9905ca902407447a37a245dbbd34b",
+      "match": true
+    },
+    {
+      "path": "treasury/figma-source.svg",
+      "expected_bytes": 16664359,
+      "actual_bytes": 16664359,
+      "expected_sha256": "f628fa677089f7af3474ef7ee40116f94e707332288d8b015d43ba7776f47751",
+      "actual_sha256": "f628fa677089f7af3474ef7ee40116f94e707332288d8b015d43ba7776f47751",
+      "match": true
+    },
+    {
+      "path": "triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-crf10-test.mp4",
+      "expected_bytes": 24319548,
+      "actual_bytes": 24319548,
+      "expected_sha256": "f772bcc0aaa1e52733ce6d1635e243709e7897baaf9ce0f6ebf46a1363ca3e1a",
+      "actual_sha256": "f772bcc0aaa1e52733ce6d1635e243709e7897baaf9ce0f6ebf46a1363ca3e1a",
+      "match": true
+    },
+    {
+      "path": "triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-hevc.mp4",
+      "expected_bytes": 66666824,
+      "actual_bytes": 66666824,
+      "expected_sha256": "f5564f7649dd96f2d82e12f25b83ecae78077d7df8c62d877a71008f63fa84ec",
+      "actual_sha256": "f5564f7649dd96f2d82e12f25b83ecae78077d7df8c62d877a71008f63fa84ec",
+      "match": true
+    },
+    {
+      "path": "triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-ref1.mp4",
+      "expected_bytes": 49942871,
+      "actual_bytes": 49942871,
+      "expected_sha256": "c2910abab42e8ce5324d4779c35f1a93a7dd80fe8be5d477679d58a2767cea45",
+      "actual_sha256": "c2910abab42e8ce5324d4779c35f1a93a7dd80fe8be5d477679d58a2767cea45",
+      "match": true
+    },
+    {
+      "path": "triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4",
+      "expected_bytes": 55224621,
+      "actual_bytes": 55224621,
+      "expected_sha256": "b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217",
+      "actual_sha256": "b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217",
+      "match": true
+    },
+    {
+      "path": "triad-exhibition/assets/bright-idle-smooth-turns-4k60.mp4",
+      "expected_bytes": 89690095,
+      "actual_bytes": 89690095,
+      "expected_sha256": "6aad0288768b603aabe5f9711fe1c79e4d2ec430f5894e3391f56bb806d0afce",
+      "actual_sha256": "6aad0288768b603aabe5f9711fe1c79e4d2ec430f5894e3391f56bb806d0afce",
+      "match": true
+    },
+    {
+      "path": "triad-exhibition/assets/bright-intro-4k60-web-crf10-test.mp4",
+      "expected_bytes": 37099638,
+      "actual_bytes": 37099638,
+      "expected_sha256": "b2d529c64c48304d1c27231738439e93357e2c98b4aaf6bdf6728528586653f6",
+      "actual_sha256": "b2d529c64c48304d1c27231738439e93357e2c98b4aaf6bdf6728528586653f6",
+      "match": true
+    },
+    {
+      "path": "triad-exhibition/assets/bright-intro-4k60-web-hevc.mp4",
+      "expected_bytes": 102521369,
+      "actual_bytes": 102521369,
+      "expected_sha256": "87ab188b277d10035b878f4d0d698ecf007edbb8e76585df1b3b11a286e2e5ba",
+      "actual_sha256": "87ab188b277d10035b878f4d0d698ecf007edbb8e76585df1b3b11a286e2e5ba",
+      "match": true
+    },
+    {
+      "path": "triad-exhibition/assets/bright-intro-4k60-web-ref1.mp4",
+      "expected_bytes": 80910795,
+      "actual_bytes": 80910795,
+      "expected_sha256": "7f26a42562afd162aa97ed785f53fcbbbebc10f40c503f8b052cfb4132e526b0",
+      "actual_sha256": "7f26a42562afd162aa97ed785f53fcbbbebc10f40c503f8b052cfb4132e526b0",
+      "match": true
+    },
+    {
+      "path": "triad-exhibition/assets/bright-intro-4k60-web.mp4",
+      "expected_bytes": 84638439,
+      "actual_bytes": 84638439,
+      "expected_sha256": "7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27",
+      "actual_sha256": "7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27",
+      "match": true
+    },
+    {
+      "path": "triad-exhibition/assets/bright-intro-4k60.mp4",
+      "expected_bytes": 142500008,
+      "actual_bytes": 142500008,
+      "expected_sha256": "0296a580b723dd886fc31e5c93bdd0accefc471683620c3b12ee637254ece5d7",
+      "actual_sha256": "0296a580b723dd886fc31e5c93bdd0accefc471683620c3b12ee637254ece5d7",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/application-lightbox.jpg",
+      "expected_bytes": 740755,
+      "actual_bytes": 740755,
+      "expected_sha256": "161a6765c6157c0d2aa088ce381d1e8c1e5f3f62688819e9be8b632ae05a25a9",
+      "actual_sha256": "161a6765c6157c0d2aa088ce381d1e8c1e5f3f62688819e9be8b632ae05a25a9",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/application-metro-full.png",
+      "expected_bytes": 74979544,
+      "actual_bytes": 74979544,
+      "expected_sha256": "18e36d1697f9e22e07bfeab901f4211583fc05cf31bb32cbe3d44782b471d243",
+      "actual_sha256": "18e36d1697f9e22e07bfeab901f4211583fc05cf31bb32cbe3d44782b471d243",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/application-metro.jpg",
+      "expected_bytes": 947205,
+      "actual_bytes": 947205,
+      "expected_sha256": "4ed83b06a7dbf8c587bec2d0188de6b32394561abe62a1bb26757beb48e65a53",
+      "actual_sha256": "4ed83b06a7dbf8c587bec2d0188de6b32394561abe62a1bb26757beb48e65a53",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/application-outdoor-full.png",
+      "expected_bytes": 63685006,
+      "actual_bytes": 63685006,
+      "expected_sha256": "e7f0857813b8feec1ca56ddd24a515cb38295fef7987e743fc4fe28b061406b1",
+      "actual_sha256": "e7f0857813b8feec1ca56ddd24a515cb38295fef7987e743fc4fe28b061406b1",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/application-outdoor.jpg",
+      "expected_bytes": 608635,
+      "actual_bytes": 608635,
+      "expected_sha256": "602a7c01763faf99e078ee1ec9abf81aaa95b5de003e0e432ae9fa018b935374",
+      "actual_sha256": "602a7c01763faf99e078ee1ec9abf81aaa95b5de003e0e432ae9fa018b935374",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/application-public-full.png",
+      "expected_bytes": 37113692,
+      "actual_bytes": 37113692,
+      "expected_sha256": "b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf",
+      "actual_sha256": "b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/application-public.jpg",
+      "expected_bytes": 407197,
+      "actual_bytes": 407197,
+      "expected_sha256": "25869054618bf214d05f58ac28665205843cff3ce39903ddec0f06a6e94919ba",
+      "actual_sha256": "25869054618bf214d05f58ac28665205843cff3ce39903ddec0f06a6e94919ba",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/brand-application.png",
+      "expected_bytes": 16023562,
+      "actual_bytes": 16023562,
+      "expected_sha256": "ab5750a2fe383b7740d014fd98b15d82f9172ccd8b597ac77aedf8510acb68a6",
+      "actual_sha256": "ab5750a2fe383b7740d014fd98b15d82f9172ccd8b597ac77aedf8510acb68a6",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/ip-line.png",
+      "expected_bytes": 76451,
+      "actual_bytes": 76451,
+      "expected_sha256": "612a53499905fcd90513eca06041dcef7a6804e11123e023e3cdb1a311a27f31",
+      "actual_sha256": "612a53499905fcd90513eca06041dcef7a6804e11123e023e3cdb1a311a27f31",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/ip-seed.png",
+      "expected_bytes": 103299,
+      "actual_bytes": 103299,
+      "expected_sha256": "ecc3920a4afd7e617d44cd6dfda643df2e2dbf27263ce9b4d2955f615b88f603",
+      "actual_sha256": "ecc3920a4afd7e617d44cd6dfda643df2e2dbf27263ce9b4d2955f615b88f603",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/mascot-hero.png",
+      "expected_bytes": 841188,
+      "actual_bytes": 841188,
+      "expected_sha256": "6e0e1f83a7abc23439802a1ef7932b7dee47aecb654ae0dca2d980c2292aaf7b",
+      "actual_sha256": "6e0e1f83a7abc23439802a1ef7932b7dee47aecb654ae0dca2d980c2292aaf7b",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/season-autumn.jpg",
+      "expected_bytes": 328944,
+      "actual_bytes": 328944,
+      "expected_sha256": "765dbb3f3c8d8372f0e2023549e549b75ee883200a3559a8ab3ed74c8fa659d7",
+      "actual_sha256": "765dbb3f3c8d8372f0e2023549e549b75ee883200a3559a8ab3ed74c8fa659d7",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/season-spring.jpg",
+      "expected_bytes": 200485,
+      "actual_bytes": 200485,
+      "expected_sha256": "8e4fd496c65f0a3feb1c16812e16c38bb416365200820d14d0697519cc981114",
+      "actual_sha256": "8e4fd496c65f0a3feb1c16812e16c38bb416365200820d14d0697519cc981114",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/season-summer.jpg",
+      "expected_bytes": 265114,
+      "actual_bytes": 265114,
+      "expected_sha256": "5d9520ba8061ec20ef764379b650a49da1495661a643387294068451be6f56e1",
+      "actual_sha256": "5d9520ba8061ec20ef764379b650a49da1495661a643387294068451be6f56e1",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/season-winter.jpg",
+      "expected_bytes": 265744,
+      "actual_bytes": 265744,
+      "expected_sha256": "4ce301cf280fafaf23ec7845efd8ec751b3cfee44a3fb855ad8dec378d83a784",
+      "actual_sha256": "4ce301cf280fafaf23ec7845efd8ec751b3cfee44a3fb855ad8dec378d83a784",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/training-matrix.png",
+      "expected_bytes": 1588985,
+      "actual_bytes": 1588985,
+      "expected_sha256": "9cf88d7d5848f85abeb3f8b67ee2ad6b5ab8037bced5d4fba7969398fb6470c8",
+      "actual_sha256": "9cf88d7d5848f85abeb3f8b67ee2ad6b5ab8037bced5d4fba7969398fb6470c8",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/training-process.png",
+      "expected_bytes": 3178462,
+      "actual_bytes": 3178462,
+      "expected_sha256": "48ca5eaf43b341313d23d03fab5c767c5a4cbffe444cd15708b83ad4eabd79a5",
+      "actual_sha256": "48ca5eaf43b341313d23d03fab5c767c5a4cbffe444cd15708b83ad4eabd79a5",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/training-stage-01.jpg",
+      "expected_bytes": 65739,
+      "actual_bytes": 65739,
+      "expected_sha256": "539192bec4d314f805cb61315f9a924fcfed560b7d1fccbd21c05858ce4f66b7",
+      "actual_sha256": "539192bec4d314f805cb61315f9a924fcfed560b7d1fccbd21c05858ce4f66b7",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/ai-app-ai-work.png",
+      "expected_bytes": 28533,
+      "actual_bytes": 28533,
+      "expected_sha256": "43167c6a34c1958518d8044e97923833fee8da7fa4e52cc3bf03798d63e4f95f",
+      "actual_sha256": "43167c6a34c1958518d8044e97923833fee8da7fa4e52cc3bf03798d63e4f95f",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/ai-app-customer.png",
+      "expected_bytes": 29434,
+      "actual_bytes": 29434,
+      "expected_sha256": "a70e2e00c5e4683b472eab23dc685374f9ae01a86fab80266e011427aaff668a",
+      "actual_sha256": "a70e2e00c5e4683b472eab23dc685374f9ae01a86fab80266e011427aaff668a",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/ai-app-enterprise.png",
+      "expected_bytes": 28505,
+      "actual_bytes": 28505,
+      "expected_sha256": "f3a4da6b05eda675e9d3298e0b4dbcdea70caa5910fc89e3794457f10fbca925",
+      "actual_sha256": "f3a4da6b05eda675e9d3298e0b4dbcdea70caa5910fc89e3794457f10fbca925",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/ai-app-security.png",
+      "expected_bytes": 29185,
+      "actual_bytes": 29185,
+      "expected_sha256": "38a9d022cd0047f5d07eba0c771553dcf719b5ea6927220a1b832be2b293390a",
+      "actual_sha256": "38a9d022cd0047f5d07eba0c771553dcf719b5ea6927220a1b832be2b293390a",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/ai-application-group.png",
+      "expected_bytes": 126142,
+      "actual_bytes": 126142,
+      "expected_sha256": "bf63e5eb3b0dad09a8ab4caf0d9d285f5bb55f3f7af1dfcee1043873aaea09f3",
+      "actual_sha256": "bf63e5eb3b0dad09a8ab4caf0d9d285f5bb55f3f7af1dfcee1043873aaea09f3",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/ai-batch-group.png",
+      "expected_bytes": 60942,
+      "actual_bytes": 60942,
+      "expected_sha256": "e75e5d9680da1a63128d2267a233b78c759f4237f67c6a7b59e5d6e71b5ee860",
+      "actual_sha256": "e75e5d9680da1a63128d2267a233b78c759f4237f67c6a7b59e5d6e71b5ee860",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/ai-calibration-group.png",
+      "expected_bytes": 17641,
+      "actual_bytes": 17641,
+      "expected_sha256": "699321379b8cbf911a83ddaff178ed0a61560e7811ff108aed10395167071681",
+      "actual_sha256": "699321379b8cbf911a83ddaff178ed0a61560e7811ff108aed10395167071681",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/ai-enterprise-hero.png",
+      "expected_bytes": 247225,
+      "actual_bytes": 247225,
+      "expected_sha256": "7827eec4ce3bdbe9f56aab13ebbdcc6e9f75677d0527454990402dffa5a125c6",
+      "actual_sha256": "7827eec4ce3bdbe9f56aab13ebbdcc6e9f75677d0527454990402dffa5a125c6",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/traditional-modeling.png",
+      "expected_bytes": 25346,
+      "actual_bytes": 25346,
+      "expected_sha256": "16467ede93d8a8901ff5003332c5be65b4065af7fe8cc27325372f867771dbc7",
+      "actual_sha256": "16467ede93d8a8901ff5003332c5be65b4065af7fe8cc27325372f867771dbc7",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/traditional-post.png",
+      "expected_bytes": 17367,
+      "actual_bytes": 17367,
+      "expected_sha256": "4df07ecee77551760c89ac682395ea038c89dbb74feb20214e7688317587cfa2",
+      "actual_sha256": "4df07ecee77551760c89ac682395ea038c89dbb74feb20214e7688317587cfa2",
+      "match": true
+    },
+    {
+      "path": "xiaozhaomao/workflow/traditional-rendering.png",
+      "expected_bytes": 15817,
+      "actual_bytes": 15817,
+      "expected_sha256": "c50a53a432b660eb89347999a7dd85c9ca3855a07bbd8495f26d907292570130",
+      "actual_sha256": "c50a53a432b660eb89347999a7dd85c9ca3855a07bbd8495f26d907292570130",
+      "match": true
+    }
+  ],
+  "virtual_media": [
+    {
+      "route": "/media/assets/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4",
+      "expected_bytes": 55224621,
+      "actual_bytes": 55224621,
+      "expected_sha256": "b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217",
+      "actual_sha256": "b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217",
+      "match": true,
+      "original_path": "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4",
+      "original_sha256": "b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217",
+      "original_matches_virtual": true,
+      "parts": [
+        {
+          "path": "/media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/0.bin",
+          "bytes": 20971520,
+          "sha256": "b50f1b5c18dce96c8286f2b56b382838dd44349c31abf20962f8ba247313e716",
+          "expected_part_bytes": 20971520
+        },
+        {
+          "path": "/media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/1.bin",
+          "bytes": 20971520,
+          "sha256": "68329d4591daac5b0717588937c5e8944e00b3e8e3a454e5707ef5e37f03ce04",
+          "expected_part_bytes": 20971520
+        },
+        {
+          "path": "/media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/2.bin",
+          "bytes": 13281581,
+          "sha256": "2db90006eb01da66e3456bab6f68eeab6530b41e23fe04d9ae73d1e08bfaecaf",
+          "expected_part_bytes": 13281581
+        }
+      ]
+    },
+    {
+      "route": "/media/assets/triad-exhibition/assets/bright-intro-4k60-web.mp4",
+      "expected_bytes": 84638439,
+      "actual_bytes": 84638439,
+      "expected_sha256": "7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27",
+      "actual_sha256": "7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27",
+      "match": true,
+      "original_path": "原始素材/triad-exhibition/assets/bright-intro-4k60-web.mp4",
+      "original_sha256": "7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27",
+      "original_matches_virtual": true,
+      "parts": [
+        {
+          "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/0.bin",
+          "bytes": 20971520,
+          "sha256": "cacd992e409f0817f8dc588359cf4044430101376cf5f11a0ad97aa54186f510",
+          "expected_part_bytes": 20971520
+        },
+        {
+          "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/1.bin",
+          "bytes": 20971520,
+          "sha256": "08950737436e7ff097bdf72c30c00fd3e3b2f11d3f74c7071b5a86a3243d909c",
+          "expected_part_bytes": 20971520
+        },
+        {
+          "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/2.bin",
+          "bytes": 20971520,
+          "sha256": "707d62a4609894f063d5fd5620fe4ce437ace3b775ec4f09532b2099b3a61af5",
+          "expected_part_bytes": 20971520
+        },
+        {
+          "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/3.bin",
+          "bytes": 20971520,
+          "sha256": "80b670a36fc235814ac212fcf3e8fa1f18832def91c083877c966c22b7ecaa47",
+          "expected_part_bytes": 20971520
+        },
+        {
+          "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/4.bin",
+          "bytes": 752359,
+          "sha256": "91bafd88953dd7fba608770c009860be760545f7b167fe7e16183f1089bbed79",
+          "expected_part_bytes": 752359
+        }
+      ]
+    },
+    {
+      "route": "/media/assets/xiaozhaomao/application-public-full.png",
+      "expected_bytes": 37113692,
+      "actual_bytes": 37113692,
+      "expected_sha256": "b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf",
+      "actual_sha256": "b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf",
+      "match": true,
+      "original_path": "原始素材/xiaozhaomao/application-public-full.png",
+      "original_sha256": "b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf",
+      "original_matches_virtual": true,
+      "parts": [
+        {
+          "path": "/media-parts/b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf/0.bin",
+          "bytes": 20971520,
+          "sha256": "c6c1598d04a5419dbe7f46a76e6a1f9c7afb48c792dd4415a13060230cf3b090",
+          "expected_part_bytes": 20971520
+        },
+        {
+          "path": "/media-parts/b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf/1.bin",
+          "bytes": 16142172,
+          "sha256": "a186eac61085aed56a4c826fc6a4943b4543a4bced488632bc56622ec716da1d",
+          "expected_part_bytes": 16142172
+        }
+      ],
+      "full_pixel_decode_via_identical_original": true
+    }
+  ],
+  "crm_archive": [
+    {
+      "public": "crm-4.png",
+      "expected_sha256": "e8c06dc595ac1eac563748bf01e88abdbf6bf1151ca582604b912d1069dda22e",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-4.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-5.png",
+      "expected_sha256": "8584fce63028e7bd768158d691f854117d4c4f66343567f89a27584195e6bc0e",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-5.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-6.jpg",
+      "expected_sha256": "d2f84dda637aec8680ba750f244060ffeb243e16fccf33a6e1d9db5f49b1497c",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-6.jpg"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-7.jpg",
+      "expected_sha256": "9be06b7018a6995afb2e4959cb7a77b459f1ac8bbd8024a097332c6221a7279a",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-7.jpg"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-8.png",
+      "expected_sha256": "11f02ebe00c15ef1b364f09bb738661be11fb1e13f2c5a205502b78ec3807380",
+      "found": [
+        "原始素材/crm-archive/full/crm-8.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-9.png",
+      "expected_sha256": "7a7166f787417dfb0662bbf3e58d4c33e2d2a2bbaad71eb264cfa5b7862609b6",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-9.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-10.jpg",
+      "expected_sha256": "75c23260f99de9c30f8e36d400af322c234bd0cb52906a866edf39b9c35151db",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-10.jpg"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-11.png",
+      "expected_sha256": "b5398756439c040d88ea159aa9a36de4f5151b9ee93c7eb0f2021577c1066285",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-11.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-12.png",
+      "expected_sha256": "73971b51b3c476f2d9cfa9bdf8b1280a0944e2416a2d0b4aaebf309423f2b13a",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-12.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-13.png",
+      "expected_sha256": "105b1acaacf30d7857b42d56a9dfa2984cbcb9115b88ebb175c3e763fef6a470",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-13.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-14.png",
+      "expected_sha256": "0ec46c7239d23d85aad78105d551a654d11f4f4e90c43294430b7ebf29b01678",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-14.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-15.png",
+      "expected_sha256": "b642f05838c1d0d7ad424d3faf4b19a82dad32ded4044402039d4d7da9ca9058",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-15.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-16.png",
+      "expected_sha256": "cd64a4957772381a411a11449ca2c8c89ab289d7121e2d4367b4e1e3fcff65ea",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-16.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-17.png",
+      "expected_sha256": "362358cad80925cb610c606a912532adadd355f37256e696061699876e3159b2",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-17.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-18.png",
+      "expected_sha256": "c3a2a606de2a163ffd22a293a847de77e177edc24b74240d8bbf781904a19893",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-18.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-18-1.jpg",
+      "expected_sha256": "6f2ca5b58ae24d062191f9873095975b2f01e4b592bf3c6697f6a6c571e43edb",
+      "found": [
+        "原始素材/crm-archive/full/crm-18-1.jpg"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-19.png",
+      "expected_sha256": "9bde3291a7c95cbb1c5ef38be398a3f109cf4ca1cb3d4db9a15f14802dbe27cd",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-19.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-20.png",
+      "expected_sha256": "9b40fd4ce8212f5251dc9981e2dc040aaff1f92afee04e4fa09b60d5a47f0964",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-20.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-21.png",
+      "expected_sha256": "bb2a4238b1ed4a4543b3e86fd3a65033e5ef6c82a532fdefe07c47be02255ffe",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-21.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-22.png",
+      "expected_sha256": "39b97efc4ba15fe37a18f638d1a8663252cdaee8cfc8c1690d50aedc0d9e09d8",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-22.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-23.png",
+      "expected_sha256": "9192a56e4390486082057cff5805061b6cdc9e3652a5e741e99dad979bbe8897",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-23.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-24.png",
+      "expected_sha256": "76440d5377227946063720bdc122a8b29fae501de521b034b608d7236f0f288c",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-24.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-25.png",
+      "expected_sha256": "bdc75889e0523334f1dbda384fe5bef4d3bd298e45bad83af5b6a30199920da8",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-25.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-26.png",
+      "expected_sha256": "ac633822fbedb71aae3b7df5214e131ac0dfce17266737a8e390edc40e99a736",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-26.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-27.png",
+      "expected_sha256": "9a464f37f76e492f4ad87d13a0c2f60903d485420f1ba7727a3106297667e3b7",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-27.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-28.png",
+      "expected_sha256": "3e6b3f90da4e554c03a77899e9f5802606c87724c61e2597f0f77ce568cc4fa9",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-28.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-29.png",
+      "expected_sha256": "97fcef12db0ab5d64b110a203c6ce93a701c74970a42d07bc9a36338e1c509d1",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-29.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-30.png",
+      "expected_sha256": "2fc78e4f43d7517f7499b05a34651a8fa1a372695f79471330e83537dba7b24c",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-30.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-31.png",
+      "expected_sha256": "63a2a52d9f15924212739a59e558fe5d2773b84a7adfda10abdcabe9745ce9ea",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-31.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-32.png",
+      "expected_sha256": "ffd6982d8b41183d2c872ef487ff7b7de0430f293efad735b717d07bd6b4a714",
+      "found": [
+        "原始素材/crm-archive/full/crm-32.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-33.png",
+      "expected_sha256": "2e71d57a3f0dc9e6127dd4c755ed220ddc963f68dec9e04d33cd18822df7031e",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-33.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-34.png",
+      "expected_sha256": "c42a586d701e943f10d3bc07615a487fd34c91036140b1b0dfee4a039a3600e3",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-34.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-35.jpg",
+      "expected_sha256": "b03283d94219894afd5109097aa4d3d0062dcc720e8b36ed3312bb62a221ec8f",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-35.jpg"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-36.jpg",
+      "expected_sha256": "8e81d981fef318c65bf702b8da2a25a431ab17daff89b81122de186d59d93c98",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-36.jpg"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-37.png",
+      "expected_sha256": "b76310f593cdfc109bb15885ff379ca120a20d5a49119e133c8ba6af803883df",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-37.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-38.png",
+      "expected_sha256": "6822ff497d21b0ba8bf9083d78348cc3613ac054472174f7c072b0dfe69c7ff5",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-38.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-39.png",
+      "expected_sha256": "5a3b3b5a3e680d862d1e1ec9dc10c890f1cf00fcc648fc479714a20432276aae",
+      "found": [
+        "原始素材/crm-archive/full/crm-39.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-40.png",
+      "expected_sha256": "fc111c77cdc4a8f48d056fbd28cb2d3181d54efa0cd4d005e27ee5b6642f7473",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-40.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-41.png",
+      "expected_sha256": "4d22dc985b74fa257b5d09c254bc555a893fe4b0afd91fe32120b39448451060",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-41.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-42.png",
+      "expected_sha256": "a667460eae9aa779a8944baf661fd0445066fd25c6d0827d1dc09d02872a71cd",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-42.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-43.png",
+      "expected_sha256": "d4a792135a5a830deea94915a995fadc8388ea1ad05bed1521ff6bf1da7a4d1c",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-43.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-44.png",
+      "expected_sha256": "641be90b1af40458dc788fb783a57c950c6e1520a42c8fc263b0076f85fab984",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-44.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-45.png",
+      "expected_sha256": "fea1d06f042795bec030e578cb1de613af41092c3eec962f6847f1980b85b97d",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-45.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-46.png",
+      "expected_sha256": "ef9ac5a1bf8ae63e00984d5f4ba1aff8d59d04447fa83da70ead435a2ed45b78",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-46.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-47.png",
+      "expected_sha256": "954974e62eab6729f994cf21b178079939afbc0422f366824712c68a84b6d7aa",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-47.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-48.png",
+      "expected_sha256": "c42b858e5d916491ca14c5b55beb0622fb9f2dc36dd54037e6dc948251ff2864",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-48.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-49.png",
+      "expected_sha256": "dc396fcf41c9e65986ec76bb4f135f94f82d0a5e46dc6c275f29d57e5490178e",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-49.png"
+      ],
+      "matches": [
+        true
+      ]
+    },
+    {
+      "public": "crm-50.jpg",
+      "expected_sha256": "056d53c21fcf41fcbfb5db321cb56c525478fc575b0f538f42f1159c793f0146",
+      "found": [
+        "网站文件/assets/crm-archive/full/crm-50.jpg"
+      ],
+      "matches": [
+        false
+      ]
+    }
+  ],
+  "raster_images": [
+    {
+      "path": "网站文件/assets/crm/advanced-filter.webp",
+      "bytes": 74192,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/analytics-overview.webp",
+      "bytes": 86324,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/design-system.webp",
+      "bytes": 75782,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/form-efficiency.webp",
+      "bytes": 109614,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1527
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/form-overview.webp",
+      "bytes": 67384,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1010
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/hero-workbench.webp",
+      "bytes": 79214,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1040
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/lead-density.webp",
+      "bytes": 79634,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/lead-detail.webp",
+      "bytes": 88154,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/lead-overview.webp",
+      "bytes": 84368,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/mobile-analytics.webp",
+      "bytes": 92982,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/mobile-workbench.webp",
+      "bytes": 92098,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/motivation-system.webp",
+      "bytes": 93830,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/navigation-system.webp",
+      "bytes": 67644,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/research.webp",
+      "bytes": 107642,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1013
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/stage-analytics.webp",
+      "bytes": 89076,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1040
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/stage-form.webp",
+      "bytes": 52402,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1040
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/stage-leads.webp",
+      "bytes": 92266,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1040
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/task-health.webp",
+      "bytes": 77098,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1011
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/workbench-after.webp",
+      "bytes": 34892,
+      "format": "WEBP",
+      "dimensions": [
+        1200,
+        760
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm/workbench-before.webp",
+      "bytes": 28226,
+      "format": "WEBP",
+      "dimensions": [
+        1200,
+        760
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-10.jpg",
+      "bytes": 1698875,
+      "format": "JPEG",
+      "dimensions": [
+        1920,
+        2760
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-11.png",
+      "bytes": 678606,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-12.png",
+      "bytes": 343782,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-13.png",
+      "bytes": 1527976,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        2137
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-14.png",
+      "bytes": 1683205,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-15.png",
+      "bytes": 688665,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-16.png",
+      "bytes": 886925,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-17.png",
+      "bytes": 1257488,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-18.png",
+      "bytes": 858596,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-19.png",
+      "bytes": 1248550,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-20.png",
+      "bytes": 659844,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-21.png",
+      "bytes": 783006,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-22.png",
+      "bytes": 676444,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-23.png",
+      "bytes": 859564,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-24.png",
+      "bytes": 1142382,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-25.png",
+      "bytes": 752039,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-26.png",
+      "bytes": 592714,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-27.png",
+      "bytes": 939345,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-28.png",
+      "bytes": 714536,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-29.png",
+      "bytes": 1048571,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-30.png",
+      "bytes": 377028,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-31.png",
+      "bytes": 634535,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-33.png",
+      "bytes": 687584,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-34.png",
+      "bytes": 438744,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-35.jpg",
+      "bytes": 1001835,
+      "format": "JPEG",
+      "dimensions": [
+        1920,
+        2237
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-36.jpg",
+      "bytes": 977688,
+      "format": "JPEG",
+      "dimensions": [
+        1920,
+        1629
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-37.png",
+      "bytes": 1038652,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-38.png",
+      "bytes": 977241,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-4.png",
+      "bytes": 3830393,
+      "format": "PNG",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-40.png",
+      "bytes": 942375,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-41.png",
+      "bytes": 744748,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-42.png",
+      "bytes": 1345459,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-43.png",
+      "bytes": 1400419,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-44.png",
+      "bytes": 896600,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-45.png",
+      "bytes": 2088025,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1077
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-46.png",
+      "bytes": 2351100,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-47.png",
+      "bytes": 1059029,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-48.png",
+      "bytes": 2474668,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1079
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-49.png",
+      "bytes": 1110268,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1079
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-5.png",
+      "bytes": 1234635,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-50.jpg",
+      "bytes": 211445,
+      "format": "JPEG",
+      "dimensions": [
+        1920,
+        1079
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-6.jpg",
+      "bytes": 808382,
+      "format": "JPEG",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-7.jpg",
+      "bytes": 760511,
+      "format": "JPEG",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/full/crm-9.png",
+      "bytes": 708243,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-10.webp",
+      "bytes": 7190,
+      "format": "WEBP",
+      "dimensions": [
+        181,
+        260
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-11.webp",
+      "bytes": 9414,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-12.webp",
+      "bytes": 9356,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-13.webp",
+      "bytes": 9500,
+      "format": "WEBP",
+      "dimensions": [
+        234,
+        260
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-14.webp",
+      "bytes": 11540,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-15.webp",
+      "bytes": 13042,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-16.webp",
+      "bytes": 8494,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-17.webp",
+      "bytes": 16362,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-18.webp",
+      "bytes": 10700,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-19.webp",
+      "bytes": 12704,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-20.webp",
+      "bytes": 11294,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-21.webp",
+      "bytes": 10120,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-22.webp",
+      "bytes": 11494,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-23.webp",
+      "bytes": 9346,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-24.webp",
+      "bytes": 13238,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-25.webp",
+      "bytes": 7902,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-26.webp",
+      "bytes": 9866,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-27.webp",
+      "bytes": 9654,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-28.webp",
+      "bytes": 11972,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-29.webp",
+      "bytes": 11538,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-30.webp",
+      "bytes": 8268,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-31.webp",
+      "bytes": 13540,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-33.webp",
+      "bytes": 9808,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-34.webp",
+      "bytes": 7804,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-35.webp",
+      "bytes": 4978,
+      "format": "WEBP",
+      "dimensions": [
+        223,
+        260
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-36.webp",
+      "bytes": 8418,
+      "format": "WEBP",
+      "dimensions": [
+        306,
+        260
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-37.webp",
+      "bytes": 9642,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-38.webp",
+      "bytes": 11278,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-4.webp",
+      "bytes": 12380,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-40.webp",
+      "bytes": 12874,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-41.webp",
+      "bytes": 19390,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-42.webp",
+      "bytes": 14392,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-43.webp",
+      "bytes": 13998,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-44.webp",
+      "bytes": 9096,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-45.webp",
+      "bytes": 15214,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-46.webp",
+      "bytes": 16380,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-47.webp",
+      "bytes": 9386,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-48.webp",
+      "bytes": 16836,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-49.webp",
+      "bytes": 18722,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-5.webp",
+      "bytes": 10604,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-50.webp",
+      "bytes": 5200,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-6.webp",
+      "bytes": 14394,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-7.webp",
+      "bytes": 10940,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-archive/thumbs/crm-9.webp",
+      "bytes": 9582,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        236
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-videos/posters/chapter-01.png",
+      "bytes": 6471556,
+      "format": "PNG",
+      "dimensions": [
+        2752,
+        1520
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-videos/posters/chapter-02.png",
+      "bytes": 5555532,
+      "format": "PNG",
+      "dimensions": [
+        2752,
+        1520
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-videos/posters/chapter-03.png",
+      "bytes": 6122850,
+      "format": "PNG",
+      "dimensions": [
+        2752,
+        1520
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/crm-videos/posters/chapter-04.png",
+      "bytes": 5767821,
+      "format": "PNG",
+      "dimensions": [
+        2752,
+        1520
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/treasury/process-architecture.png",
+      "bytes": 2682681,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1079
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/treasury/process-components.png",
+      "bytes": 1195863,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1079
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/treasury/process-needs.png",
+      "bytes": 1147420,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1078
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/treasury/treasury-dashboard.png",
+      "bytes": 1799115,
+      "format": "PNG",
+      "dimensions": [
+        1416,
+        798
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/triad-exhibition/assets/controller-design-front-4096.png",
+      "bytes": 3331160,
+      "format": "PNG",
+      "dimensions": [
+        4096,
+        2304
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/triad-exhibition/assets/drone-design-right-front-2848.png",
+      "bytes": 1938461,
+      "format": "PNG",
+      "dimensions": [
+        2848,
+        1600
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/triad-exhibition/assets/empty-exhibition-5404x3040.png",
+      "bytes": 17544048,
+      "format": "PNG",
+      "dimensions": [
+        5404,
+        3040
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/triad-exhibition/assets/keyboard-design-front-5404.png",
+      "bytes": 6731424,
+      "format": "PNG",
+      "dimensions": [
+        5404,
+        3040
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/aigc-workflow-comparison.png",
+      "bytes": 602808,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/application-metro-preview.jpg",
+      "bytes": 1479160,
+      "format": "JPEG",
+      "dimensions": [
+        2400,
+        1608
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/application-outdoor-preview.jpg",
+      "bytes": 1063164,
+      "format": "JPEG",
+      "dimensions": [
+        2400,
+        1597
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/application-public-preview.jpg",
+      "bytes": 654556,
+      "format": "JPEG",
+      "dimensions": [
+        2400,
+        1600
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/brand-autumn-full.png",
+      "bytes": 4707398,
+      "format": "PNG",
+      "dimensions": [
+        1580,
+        2812
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/brand-autumn-preview.jpg",
+      "bytes": 379452,
+      "format": "JPEG",
+      "dimensions": [
+        899,
+        1600
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/brand-spring-full.png",
+      "bytes": 2700768,
+      "format": "PNG",
+      "dimensions": [
+        1580,
+        2812
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/brand-spring-preview.jpg",
+      "bytes": 217290,
+      "format": "JPEG",
+      "dimensions": [
+        899,
+        1600
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/brand-summer-full.png",
+      "bytes": 3769179,
+      "format": "PNG",
+      "dimensions": [
+        1572,
+        2812
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/brand-summer-preview.jpg",
+      "bytes": 291509,
+      "format": "JPEG",
+      "dimensions": [
+        894,
+        1600
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/brand-winter-full.png",
+      "bytes": 3586347,
+      "format": "PNG",
+      "dimensions": [
+        1564,
+        2812
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/brand-winter-preview.jpg",
+      "bytes": 273736,
+      "format": "JPEG",
+      "dimensions": [
+        890,
+        1600
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/generative-ip-lab-poster.jpg",
+      "bytes": 295301,
+      "format": "JPEG",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/training-stage-02.jpg",
+      "bytes": 127313,
+      "format": "JPEG",
+      "dimensions": [
+        1820,
+        520
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/training-stage-03.jpg",
+      "bytes": 245256,
+      "format": "JPEG",
+      "dimensions": [
+        1820,
+        500
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/training-stage-04.jpg",
+      "bytes": 117376,
+      "format": "JPEG",
+      "dimensions": [
+        1820,
+        430
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/training-stage-05.jpg",
+      "bytes": 496928,
+      "format": "JPEG",
+      "dimensions": [
+        1820,
+        560
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/workflow/ai-app-ai-work-2x.png",
+      "bytes": 517669,
+      "format": "PNG",
+      "dimensions": [
+        1368,
+        428
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/workflow/ai-app-customer-2x.png",
+      "bytes": 519220,
+      "format": "PNG",
+      "dimensions": [
+        1368,
+        428
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/workflow/ai-app-enterprise-2x.png",
+      "bytes": 502980,
+      "format": "PNG",
+      "dimensions": [
+        1368,
+        428
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/workflow/ai-app-security-2x.png",
+      "bytes": 526323,
+      "format": "PNG",
+      "dimensions": [
+        1368,
+        428
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/workflow/ai-batch-group-2x.png",
+      "bytes": 596409,
+      "format": "PNG",
+      "dimensions": [
+        1352,
+        332
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/workflow/ai-calibration-group-2x.png",
+      "bytes": 373997,
+      "format": "PNG",
+      "dimensions": [
+        1778,
+        688
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/workflow/ai-enterprise-hero-2x.png",
+      "bytes": 1221259,
+      "format": "PNG",
+      "dimensions": [
+        3374,
+        902
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/workflow/traditional-modeling-2x.png",
+      "bytes": 506797,
+      "format": "PNG",
+      "dimensions": [
+        1754,
+        946
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/workflow/traditional-post-2x.png",
+      "bytes": 575831,
+      "format": "PNG",
+      "dimensions": [
+        1760,
+        1280
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/assets/xiaozhaomao/workflow/traditional-rendering-2x.png",
+      "bytes": 322936,
+      "format": "PNG",
+      "dimensions": [
+        1754,
+        1340
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "网站文件/hero-poster.png",
+      "bytes": 456752,
+      "format": "PNG",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/crm/product-overview.webp",
+      "bytes": 82244,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        1013
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/crm/workbench-redesign.webp",
+      "bytes": 158056,
+      "format": "WEBP",
+      "dimensions": [
+        1800,
+        2003
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/crm-archive/full/crm-18-1.jpg",
+      "bytes": 454325,
+      "format": "JPEG",
+      "dimensions": [
+        1920,
+        600
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/crm-archive/full/crm-32.png",
+      "bytes": 777569,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        600
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/crm-archive/full/crm-39.png",
+      "bytes": 751966,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        600
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/crm-archive/full/crm-8.png",
+      "bytes": 741201,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        600
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/crm-archive/thumbs/crm-18-1.webp",
+      "bytes": 6284,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        131
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/crm-archive/thumbs/crm-32.webp",
+      "bytes": 6974,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        131
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/crm-archive/thumbs/crm-39.webp",
+      "bytes": 6752,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        131
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/crm-archive/thumbs/crm-8.webp",
+      "bytes": 6090,
+      "format": "WEBP",
+      "dimensions": [
+        420,
+        131
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/application-lightbox.jpg",
+      "bytes": 740755,
+      "format": "JPEG",
+      "dimensions": [
+        1880,
+        1370
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/application-metro-full.png",
+      "bytes": 74979544,
+      "format": "PNG",
+      "dimensions": [
+        9392,
+        6292
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/application-metro.jpg",
+      "bytes": 947205,
+      "format": "JPEG",
+      "dimensions": [
+        1880,
+        1260
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/application-outdoor-full.png",
+      "bytes": 63685006,
+      "format": "PNG",
+      "dimensions": [
+        9396,
+        6252
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/application-outdoor.jpg",
+      "bytes": 608635,
+      "format": "JPEG",
+      "dimensions": [
+        1880,
+        1040
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/application-public-full.png",
+      "bytes": 37113692,
+      "format": "PNG",
+      "dimensions": [
+        9392,
+        6264
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/application-public.jpg",
+      "bytes": 407197,
+      "format": "JPEG",
+      "dimensions": [
+        1880,
+        990
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/brand-application.png",
+      "bytes": 16023562,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        7442
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/ip-line.png",
+      "bytes": 76451,
+      "format": "PNG",
+      "dimensions": [
+        320,
+        440
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/ip-seed.png",
+      "bytes": 103299,
+      "format": "PNG",
+      "dimensions": [
+        410,
+        500
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/mascot-hero.png",
+      "bytes": 841188,
+      "format": "PNG",
+      "dimensions": [
+        1214,
+        1295
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/season-autumn.jpg",
+      "bytes": 328944,
+      "format": "JPEG",
+      "dimensions": [
+        840,
+        1650
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/season-spring.jpg",
+      "bytes": 200485,
+      "format": "JPEG",
+      "dimensions": [
+        840,
+        1650
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/season-summer.jpg",
+      "bytes": 265114,
+      "format": "JPEG",
+      "dimensions": [
+        840,
+        1650
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/season-winter.jpg",
+      "bytes": 265744,
+      "format": "JPEG",
+      "dimensions": [
+        840,
+        1650
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/training-matrix.png",
+      "bytes": 1588985,
+      "format": "PNG",
+      "dimensions": [
+        1880,
+        820
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/training-process.png",
+      "bytes": 3178462,
+      "format": "PNG",
+      "dimensions": [
+        1920,
+        2395
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/training-stage-01.jpg",
+      "bytes": 65739,
+      "format": "JPEG",
+      "dimensions": [
+        620,
+        650
+      ],
+      "mode": "RGB",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/ai-app-ai-work.png",
+      "bytes": 28533,
+      "format": "PNG",
+      "dimensions": [
+        260,
+        84
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/ai-app-customer.png",
+      "bytes": 29434,
+      "format": "PNG",
+      "dimensions": [
+        260,
+        84
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/ai-app-enterprise.png",
+      "bytes": 28505,
+      "format": "PNG",
+      "dimensions": [
+        260,
+        84
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/ai-app-security.png",
+      "bytes": 29185,
+      "format": "PNG",
+      "dimensions": [
+        260,
+        84
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/ai-application-group.png",
+      "bytes": 126142,
+      "format": "PNG",
+      "dimensions": [
+        1088,
+        84
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/ai-batch-group.png",
+      "bytes": 60942,
+      "format": "PNG",
+      "dimensions": [
+        360,
+        96
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/ai-calibration-group.png",
+      "bytes": 17641,
+      "format": "PNG",
+      "dimensions": [
+        280,
+        96
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/ai-enterprise-hero.png",
+      "bytes": 247225,
+      "format": "PNG",
+      "dimensions": [
+        1088,
+        258
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/traditional-modeling.png",
+      "bytes": 25346,
+      "format": "PNG",
+      "dimensions": [
+        210,
+        120
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/traditional-post.png",
+      "bytes": 17367,
+      "format": "PNG",
+      "dimensions": [
+        210,
+        120
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    },
+    {
+      "path": "原始素材/xiaozhaomao/workflow/traditional-rendering.png",
+      "bytes": 15817,
+      "format": "PNG",
+      "dimensions": [
+        210,
+        120
+      ],
+      "mode": "RGBA",
+      "decoded_frames": 1,
+      "full_pixel_decode": true,
+      "warnings": []
+    }
+  ],
+  "svg_xml": [
+    {
+      "path": "网站文件/assets/favicon.svg",
+      "parsed": true,
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "attributes": {
+        "viewBox": "0 0 64 64"
+      },
+      "note": "XML structure verified; raster rendering not performed"
+    },
+    {
+      "path": "原始素材/treasury/figma-source.svg",
+      "parsed": true,
+      "root": "{http://www.w3.org/2000/svg}svg",
+      "attributes": {
+        "width": "1920",
+        "height": "1080",
+        "viewBox": "0 0 1920 1080",
+        "fill": "none"
+      },
+      "note": "XML structure verified; raster rendering not performed"
+    }
+  ],
+  "original_missing": [],
+  "original_extra": [],
+  "summary": {
+    "website_media_hashes_passed": 165,
+    "website_media_hashes_total": 165,
+    "original_files_passed": 55,
+    "original_files_total": 55,
+    "virtual_media_passed": 3,
+    "virtual_media_total": 3,
+    "crm_archive_found": 48,
+    "crm_archive_hashes_passed": 47,
+    "crm_archive_total": 48,
+    "raster_images_fully_decoded": 187,
+    "raster_images_total": 187,
+    "svg_xml_parsed": 2,
+    "svg_total": 2
+  }
+}

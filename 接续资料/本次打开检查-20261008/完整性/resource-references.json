@@ -1,0 +1,3485 @@
+{
+  "references": [
+    {
+      "source": "assets/triad-exhibition/index.html",
+      "line": 9,
+      "value": "data:,",
+      "kind": "html_link_href",
+      "status": "embedded",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/index.html",
+      "line": 10,
+      "value": "./styles.css?v=c4d-web-final14-20260908&media=20261004",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/styles.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/index.html",
+      "line": 11,
+      "value": "./controller-focus.css?v=detail-motion-20260906&media=20261004",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/controller-focus.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/index.html",
+      "line": 12,
+      "value": "./portfolio-embed.css?v=portfolio-20260906&media=20261004",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/portfolio-embed.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/index.html",
+      "line": 13,
+      "value": "./portfolio-embed.js?v=c4d-loader-fix4-20260910&media=20261004",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/portfolio-embed.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/index.html",
+      "line": 19,
+      "value": "./assets/empty-exhibition-5404x3040.png?media=20261004",
+      "kind": "html_video_poster",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/assets/empty-exhibition-5404x3040.png",
+      "kinds": [
+        "html_video_poster"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 11,
+      "value": "./assets/favicon.svg",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "assets/favicon.svg",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 12,
+      "value": "./styles.css?v=hero-type-grid-20261008&media=20261004",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "styles.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 13,
+      "value": "./copilot-direct.css?v=screen2-experience-20261007",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "copilot-direct.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 14,
+      "value": "./crm-workspace.css?v=reading-experience-20261007",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "crm-workspace.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 15,
+      "value": "./xiaozhaomao.css?v=reading-experience-20261007",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "xiaozhaomao.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 16,
+      "value": "./treasury-dashboard.css?v=project-index-20260910-1&media=20261004",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "treasury-dashboard.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 17,
+      "value": "./triad-exhibition.css?v=project-index-20260910-1&media=20261004",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "triad-exhibition.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 18,
+      "value": "./project-index.css?v=project-index-airier-20261007",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "project-index.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 19,
+      "value": "./screen-handoff.css?v=transition-clear-20261007",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "screen-handoff.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 20,
+      "value": "./contact-panel.css?v=transient-motion-20261007",
+      "kind": "html_link_href",
+      "status": "local_file",
+      "resolved_path": "contact-panel.css",
+      "kinds": [
+        "html_link_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 62,
+      "value": "./hero-original.mp4?media=20261004",
+      "kind": "html_video_src",
+      "status": "local_file",
+      "resolved_path": "hero-original.mp4",
+      "kinds": [
+        "html_video_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 63,
+      "value": "./hero-poster.png?media=20261004",
+      "kind": "html_video_poster",
+      "status": "local_file",
+      "resolved_path": "hero-poster.png",
+      "kinds": [
+        "html_video_poster"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 375,
+      "value": "./assets/crm-videos/chapter-01-browser.mp4?media=20261004",
+      "kind": "html_video_data-crm-src",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/chapter-01-browser.mp4",
+      "kinds": [
+        "html_video_data-crm-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 375,
+      "value": "./assets/crm-videos/posters/chapter-01.png?media=20261004",
+      "kind": "html_video_data-crm-poster",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/posters/chapter-01.png",
+      "kinds": [
+        "html_video_data-crm-poster"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 386,
+      "value": "./assets/crm-videos/chapter-02-browser.mp4?media=20261004",
+      "kind": "html_video_data-crm-src",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/chapter-02-browser.mp4",
+      "kinds": [
+        "html_video_data-crm-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 386,
+      "value": "./assets/crm-videos/posters/chapter-02.png?media=20261004",
+      "kind": "html_video_data-crm-poster",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/posters/chapter-02.png",
+      "kinds": [
+        "html_video_data-crm-poster"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 397,
+      "value": "./assets/crm-videos/chapter-03-browser.mp4?media=20261004",
+      "kind": "html_video_data-crm-src",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/chapter-03-browser.mp4",
+      "kinds": [
+        "html_video_data-crm-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 397,
+      "value": "./assets/crm-videos/posters/chapter-03.png?media=20261004",
+      "kind": "html_video_data-crm-poster",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/posters/chapter-03.png",
+      "kinds": [
+        "html_video_data-crm-poster"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 408,
+      "value": "./assets/crm-videos/chapter-04-browser.mp4?media=20261004",
+      "kind": "html_video_data-crm-src",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/chapter-04-browser.mp4",
+      "kinds": [
+        "html_video_data-crm-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 408,
+      "value": "./assets/crm-videos/posters/chapter-04.png?media=20261004",
+      "kind": "html_video_data-crm-poster",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/posters/chapter-04.png",
+      "kinds": [
+        "html_video_data-crm-poster"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 434,
+      "value": "./assets/crm-archive/full/crm-9.png",
+      "kind": "html_a_href",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-9.png",
+      "kinds": [
+        "html_a_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 523,
+      "value": "./assets/xiaozhaomao/generative-ip-lab-poster.jpg?media=20261004",
+      "kind": "html_video_poster",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/generative-ip-lab-poster.jpg",
+      "kinds": [
+        "html_video_poster"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 527,
+      "value": "./assets/xiaozhaomao/generative-ip-lab.mp4?media=20261004",
+      "kind": "html_source_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/generative-ip-lab.mp4",
+      "kinds": [
+        "html_source_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 629,
+      "value": "./assets/xiaozhaomao/training-stage-04.jpg?v=2&media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/training-stage-04.jpg",
+      "kinds": [
+        "html_button_data-xzm-zoom-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 630,
+      "value": "./assets/xiaozhaomao/training-stage-02.jpg?v=2&media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/training-stage-02.jpg",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 631,
+      "value": "./assets/xiaozhaomao/training-stage-03.jpg?v=2&media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/training-stage-03.jpg",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 632,
+      "value": "./assets/xiaozhaomao/training-stage-04.jpg?v=2&media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/training-stage-04.jpg",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 633,
+      "value": "./assets/xiaozhaomao/training-stage-05.jpg?v=2&media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/training-stage-05.jpg",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 655,
+      "value": "./assets/xiaozhaomao/brand-spring-full.png?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/brand-spring-full.png",
+      "kinds": [
+        "html_button_data-xzm-zoom-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 655,
+      "value": "./assets/xiaozhaomao/brand-spring-preview.jpg?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/brand-spring-preview.jpg",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 656,
+      "value": "./assets/xiaozhaomao/brand-summer-full.png?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/brand-summer-full.png",
+      "kinds": [
+        "html_button_data-xzm-zoom-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 656,
+      "value": "./assets/xiaozhaomao/brand-summer-preview.jpg?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/brand-summer-preview.jpg",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 657,
+      "value": "./assets/xiaozhaomao/brand-autumn-full.png?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/brand-autumn-full.png",
+      "kinds": [
+        "html_button_data-xzm-zoom-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 657,
+      "value": "./assets/xiaozhaomao/brand-autumn-preview.jpg?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/brand-autumn-preview.jpg",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 658,
+      "value": "./assets/xiaozhaomao/brand-winter-full.png?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/brand-winter-full.png",
+      "kinds": [
+        "html_button_data-xzm-zoom-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 658,
+      "value": "./assets/xiaozhaomao/brand-winter-preview.jpg?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/brand-winter-preview.jpg",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 672,
+      "value": "./assets/xiaozhaomao/application-outdoor-preview.jpg?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/application-outdoor-preview.jpg",
+      "kinds": [
+        "html_button_data-xzm-zoom-src",
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 673,
+      "value": "./assets/xiaozhaomao/application-metro-preview.jpg?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/application-metro-preview.jpg",
+      "kinds": [
+        "html_button_data-xzm-zoom-src",
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 674,
+      "value": "/media/assets/xiaozhaomao/application-public-full.png?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "edge_media_route",
+      "resolved_path": "edge-functions/media/[[path]].js",
+      "part_count": 2,
+      "kinds": [
+        "html_button_data-xzm-zoom-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 674,
+      "value": "./assets/xiaozhaomao/application-public-preview.jpg?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/application-public-preview.jpg",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 700,
+      "value": "./assets/xiaozhaomao/workflow/traditional-modeling-2x.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/traditional-modeling-2x.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 709,
+      "value": "./assets/xiaozhaomao/workflow/traditional-rendering-2x.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/traditional-rendering-2x.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 718,
+      "value": "./assets/xiaozhaomao/workflow/traditional-post-2x.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/traditional-post-2x.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 772,
+      "value": "./assets/xiaozhaomao/workflow/ai-batch-group-2x.png?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-batch-group-2x.png",
+      "kinds": [
+        "html_button_data-xzm-zoom-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 773,
+      "value": "./assets/xiaozhaomao/workflow/ai-batch-group-2x.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-batch-group-2x.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 788,
+      "value": "./assets/xiaozhaomao/workflow/ai-calibration-group-2x.png?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-calibration-group-2x.png",
+      "kinds": [
+        "html_button_data-xzm-zoom-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 789,
+      "value": "./assets/xiaozhaomao/workflow/ai-calibration-group-2x.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-calibration-group-2x.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 804,
+      "value": "./assets/xiaozhaomao/workflow/ai-enterprise-hero-2x.png?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-enterprise-hero-2x.png",
+      "kinds": [
+        "html_button_data-xzm-zoom-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 805,
+      "value": "./assets/xiaozhaomao/workflow/ai-enterprise-hero-2x.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-enterprise-hero-2x.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 809,
+      "value": "./assets/xiaozhaomao/workflow/ai-app-ai-work-2x.png?media=20261004",
+      "kind": "html_button_data-xzm-app-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-app-ai-work-2x.png",
+      "kinds": [
+        "html_button_data-xzm-app-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 810,
+      "value": "./assets/xiaozhaomao/workflow/ai-app-ai-work-2x.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-app-ai-work-2x.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 813,
+      "value": "./assets/xiaozhaomao/workflow/ai-app-security-2x.png?media=20261004",
+      "kind": "html_button_data-xzm-app-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-app-security-2x.png",
+      "kinds": [
+        "html_button_data-xzm-app-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 814,
+      "value": "./assets/xiaozhaomao/workflow/ai-app-security-2x.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-app-security-2x.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 817,
+      "value": "./assets/xiaozhaomao/workflow/ai-app-customer-2x.png?media=20261004",
+      "kind": "html_button_data-xzm-app-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-app-customer-2x.png",
+      "kinds": [
+        "html_button_data-xzm-app-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 818,
+      "value": "./assets/xiaozhaomao/workflow/ai-app-customer-2x.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-app-customer-2x.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 821,
+      "value": "./assets/xiaozhaomao/workflow/ai-enterprise-hero-2x.png?media=20261004",
+      "kind": "html_button_data-xzm-app-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-enterprise-hero-2x.png",
+      "kinds": [
+        "html_button_data-xzm-app-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 822,
+      "value": "./assets/xiaozhaomao/workflow/ai-app-enterprise-2x.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/workflow/ai-app-enterprise-2x.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 833,
+      "value": "./assets/xiaozhaomao/aigc-workflow-comparison.png?media=20261004",
+      "kind": "html_button_data-xzm-zoom-src",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/aigc-workflow-comparison.png",
+      "kinds": [
+        "html_button_data-xzm-zoom-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 927,
+      "value": "./assets/treasury/process-needs.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/treasury/process-needs.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 951,
+      "value": "./assets/treasury/process-needs.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/treasury/process-needs.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 952,
+      "value": "./assets/treasury/process-architecture.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/treasury/process-architecture.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 953,
+      "value": "./assets/treasury/process-components.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/treasury/process-components.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 954,
+      "value": "./assets/treasury/treasury-dashboard.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/treasury/treasury-dashboard.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1004,
+      "value": "./assets/triad-exhibition/assets/empty-exhibition-5404x3040.png?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/assets/empty-exhibition-5404x3040.png",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1008,
+      "value": "./assets/triad-exhibition/index.html?media=20261004",
+      "kind": "html_a_href",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/index.html",
+      "kinds": [
+        "html_a_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1057,
+      "value": "./assets/crm/hero-workbench.webp?media=20261004",
+      "kind": "html_button_data-src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/hero-workbench.webp",
+      "kinds": [
+        "html_button_data-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1058,
+      "value": "./assets/crm/stage-leads.webp?media=20261004",
+      "kind": "html_button_data-src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/stage-leads.webp",
+      "kinds": [
+        "html_button_data-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1059,
+      "value": "./assets/crm/stage-form.webp?media=20261004",
+      "kind": "html_button_data-src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/stage-form.webp",
+      "kinds": [
+        "html_button_data-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1060,
+      "value": "./assets/crm/stage-analytics.webp?media=20261004",
+      "kind": "html_button_data-src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/stage-analytics.webp",
+      "kinds": [
+        "html_button_data-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1063,
+      "value": "./assets/crm/hero-workbench.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/hero-workbench.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1099,
+      "value": "./assets/crm/research.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/research.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1116,
+      "value": "./assets/crm/workbench-before.webp?media=20261004",
+      "kind": "html_button_data-src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/workbench-before.webp",
+      "kinds": [
+        "html_button_data-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1117,
+      "value": "./assets/crm/workbench-after.webp?media=20261004",
+      "kind": "html_button_data-src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/workbench-after.webp",
+      "kinds": [
+        "html_button_data-src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1120,
+      "value": "./assets/crm/workbench-before.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/workbench-before.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1124,
+      "value": "./assets/crm/navigation-system.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/navigation-system.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1125,
+      "value": "./assets/crm/mobile-workbench.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/mobile-workbench.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1136,
+      "value": "./assets/crm/lead-overview.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/lead-overview.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1140,
+      "value": "./assets/crm/lead-density.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/lead-density.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1141,
+      "value": "./assets/crm/advanced-filter.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/advanced-filter.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1142,
+      "value": "./assets/crm/lead-detail.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/lead-detail.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1158,
+      "value": "./assets/crm/form-overview.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/form-overview.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1159,
+      "value": "./assets/crm/form-efficiency.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/form-efficiency.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1160,
+      "value": "./assets/crm/task-health.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/task-health.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1171,
+      "value": "./assets/crm/analytics-overview.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/analytics-overview.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1172,
+      "value": "./assets/crm/mobile-analytics.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/mobile-analytics.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1173,
+      "value": "./assets/crm/motivation-system.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/motivation-system.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1185,
+      "value": "./assets/crm/design-system.webp?media=20261004",
+      "kind": "html_img_src",
+      "status": "local_file",
+      "resolved_path": "assets/crm/design-system.webp",
+      "kinds": [
+        "html_img_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1250,
+      "value": "mailto:1150636346@qq.com",
+      "kind": "html_a_href",
+      "status": "external_not_requested",
+      "kinds": [
+        "html_a_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1264,
+      "value": "tel:18268893023",
+      "kind": "html_a_href",
+      "status": "external_not_requested",
+      "kinds": [
+        "html_a_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1268,
+      "value": "tel:17263680632",
+      "kind": "html_a_href",
+      "status": "external_not_requested",
+      "kinds": [
+        "html_a_href"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1420,
+      "value": "./screen-handoff.js?v=transition-clear-20261007",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "screen-handoff.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1421,
+      "value": "./hero.js?v=contact-panel-20261007",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "hero.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1422,
+      "value": "./contact-panel.js?v=transient-motion-20261007",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "contact-panel.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1423,
+      "value": "./copilot-showcase-data.js?v=screen2-experience-20261007",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "copilot-showcase-data.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1424,
+      "value": "./copilot.js?v=hero-type-grid-20261008",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "copilot.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1425,
+      "value": "./project-index.js?v=contact-handoff-refined-20261007",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "project-index.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1426,
+      "value": "./copilot-handoff.js?v=contact-handoff-refined-20261007",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "copilot-handoff.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1427,
+      "value": "./crm-case.js?v=reading-experience-20261007",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "crm-case.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1428,
+      "value": "./xiaozhaomao.js?v=reading-experience-20261007",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "xiaozhaomao.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1429,
+      "value": "./treasury-dashboard.js?v=contact-handoff-refined-20261007",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "treasury-dashboard.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1430,
+      "value": "./triad-exhibition.js?v=contact-handoff-refined-20261007",
+      "kind": "html_script_src",
+      "status": "local_file",
+      "resolved_path": "triad-exhibition.js",
+      "kinds": [
+        "html_script_src"
+      ]
+    },
+    {
+      "source": "styles.css",
+      "line": 763,
+      "value": "./hero-poster.png?media=20261004",
+      "kind": "css_url",
+      "status": "local_file",
+      "resolved_path": "hero-poster.png",
+      "kinds": [
+        "css_url"
+      ]
+    },
+    {
+      "source": "styles.css",
+      "line": 1998,
+      "value": "./hero-poster.png?media=20261004",
+      "kind": "css_url",
+      "status": "local_file",
+      "resolved_path": "hero-poster.png",
+      "kinds": [
+        "css_url"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/controller-focus.js",
+      "line": 1,
+      "value": "./controller-camera.js?v=keyboard-sharpness-20260906&media=20261004",
+      "kind": "module_import",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/controller-camera.js",
+      "kinds": [
+        "module_import",
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/controller-focus.js",
+      "line": 2,
+      "value": "./product-details.js?v=detail-motion-20260906&media=20261004",
+      "kind": "module_import",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/product-details.js",
+      "kinds": [
+        "module_import",
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/exhibition-ui.js",
+      "line": 1,
+      "value": "./controller-focus.js?v=detail-motion-20260906&media=20261004",
+      "kind": "module_import",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/controller-focus.js",
+      "kinds": [
+        "module_import",
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/film-ui.js",
+      "line": 1,
+      "value": "./playback-config.js?v=c4d-web-final14-20260908&media=20261004",
+      "kind": "module_import",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/playback-config.js",
+      "kinds": [
+        "module_import",
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/keyboard-legends.js",
+      "line": 141,
+      "value": "./keyboard-legends-worker.js?v=c4d-web-final4-20260907&media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/keyboard-legends-worker.js",
+      "kinds": [
+        "js_path_literal",
+        "worker_module_url"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/keyboard-legends.js",
+      "line": 362,
+      "value": "./assets/keyboard-legends-stable.json?v=keyboard-flicker-fix-20260906&media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/assets/keyboard-legends-stable.json",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/playback-config.js",
+      "line": 5,
+      "value": "/media/assets/triad-exhibition/assets/bright-intro-4k60-web.mp4?media=20261004",
+      "kind": "js_path_literal",
+      "status": "edge_media_route",
+      "resolved_path": "edge-functions/media/[[path]].js",
+      "part_count": 5,
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/playback-config.js",
+      "line": 10,
+      "value": "/media/assets/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4?media=20261004",
+      "kind": "js_path_literal",
+      "status": "edge_media_route",
+      "resolved_path": "edge-functions/media/[[path]].js",
+      "part_count": 3,
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/portfolio-embed.js",
+      "line": 208,
+      "value": "./film-ui.js?v=c4d-loader-fix4-20260910&media=20261004",
+      "kind": "dynamic_import_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/film-ui.js",
+      "kinds": [
+        "dynamic_import_literal",
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/portfolio-embed.js",
+      "line": 209,
+      "value": "./exhibition-ui.js?v=c4d-loader-fix4-20260910&media=20261004",
+      "kind": "dynamic_import_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/exhibition-ui.js",
+      "kinds": [
+        "dynamic_import_literal",
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/portfolio-embed.js",
+      "line": 210,
+      "value": "./controller-focus.js?v=c4d-loader-fix4-20260910&media=20261004",
+      "kind": "dynamic_import_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/controller-focus.js",
+      "kinds": [
+        "dynamic_import_literal",
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/portfolio-embed.js",
+      "line": 224,
+      "value": "./keyboard-legends.js?v=c4d-loader-fix4-20260910&media=20261004",
+      "kind": "dynamic_import_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/keyboard-legends.js",
+      "kinds": [
+        "dynamic_import_literal",
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/product-details.js",
+      "line": 7,
+      "value": "./assets/controller-design-front-4096.png?media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/assets/controller-design-front-4096.png",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/product-details.js",
+      "line": 42,
+      "value": "./assets/keyboard-design-front-5404.png?media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/assets/keyboard-design-front-5404.png",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "assets/triad-exhibition/product-details.js",
+      "line": 77,
+      "value": "./assets/drone-design-right-front-2848.png?media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/assets/drone-design-right-front-2848.png",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "copilot.js",
+      "line": 8,
+      "value": "/api/dify-chat",
+      "kind": "js_path_literal",
+      "status": "edge_cloud_route",
+      "resolved_path": "cloud-functions/api/dify-chat.js",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "treasury-dashboard.js",
+      "line": 112,
+      "value": "./assets/treasury/process-needs.png?media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/treasury/process-needs.png",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "treasury-dashboard.js",
+      "line": 143,
+      "value": "./assets/treasury/process-architecture.png?media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/treasury/process-architecture.png",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "treasury-dashboard.js",
+      "line": 174,
+      "value": "./assets/treasury/process-components.png?media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/treasury/process-components.png",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "treasury-dashboard.js",
+      "line": 205,
+      "value": "./assets/treasury/treasury-dashboard.png?media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/treasury/treasury-dashboard.png",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "triad-exhibition.js",
+      "line": 203,
+      "value": "./assets/triad-exhibition/index.html?portfolio=1&v=c4d-loader-fix4-20260910&media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/index.html",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "triad-exhibition.js",
+      "line": 216,
+      "value": "./assets/triad-exhibition/index.html?media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/triad-exhibition/index.html",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "xiaozhaomao.js",
+      "line": 373,
+      "value": "./assets/xiaozhaomao/training-stage-02.jpg?v=2&media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/training-stage-02.jpg",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "xiaozhaomao.js",
+      "line": 381,
+      "value": "./assets/xiaozhaomao/training-stage-03.jpg?v=2&media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/training-stage-03.jpg",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "xiaozhaomao.js",
+      "line": 389,
+      "value": "./assets/xiaozhaomao/training-stage-04.jpg?v=2&media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/training-stage-04.jpg",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "xiaozhaomao.js",
+      "line": 397,
+      "value": "./assets/xiaozhaomao/training-stage-05.jpg?v=2&media=20261004",
+      "kind": "js_path_literal",
+      "status": "local_file",
+      "resolved_path": "assets/xiaozhaomao/training-stage-05.jpg",
+      "kinds": [
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "index.html",
+      "line": 1431,
+      "value": "./perf-probe.js?v=perf-audit-20260907-8&media=20261004",
+      "kind": "dynamic_import_literal",
+      "status": "local_file",
+      "resolved_path": "perf-probe.js",
+      "kinds": [
+        "dynamic_import_literal",
+        "js_path_literal"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 32,
+      "value": "./assets/crm-archive/full/crm-4.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-4.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 32,
+      "value": "./assets/crm-archive/thumbs/crm-4.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-4.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 32,
+      "value": "./assets/crm-archive/full/crm-5.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-5.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 32,
+      "value": "./assets/crm-archive/thumbs/crm-5.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-5.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 33,
+      "value": "./assets/crm-archive/full/crm-6.jpg",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-6.jpg",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 33,
+      "value": "./assets/crm-archive/thumbs/crm-6.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-6.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 33,
+      "value": "./assets/crm-archive/full/crm-7.jpg",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-7.jpg",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 33,
+      "value": "./assets/crm-archive/thumbs/crm-7.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-7.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 42,
+      "value": "./assets/crm-archive/full/crm-9.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-9.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 42,
+      "value": "./assets/crm-archive/thumbs/crm-9.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-9.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 42,
+      "value": "./assets/crm-archive/full/crm-10.jpg",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-10.jpg",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 42,
+      "value": "./assets/crm-archive/thumbs/crm-10.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-10.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 43,
+      "value": "./assets/crm-archive/full/crm-11.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-11.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 43,
+      "value": "./assets/crm-archive/thumbs/crm-11.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-11.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 43,
+      "value": "./assets/crm-archive/full/crm-12.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-12.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 43,
+      "value": "./assets/crm-archive/thumbs/crm-12.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-12.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 44,
+      "value": "./assets/crm-archive/full/crm-13.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-13.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 44,
+      "value": "./assets/crm-archive/thumbs/crm-13.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-13.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 44,
+      "value": "./assets/crm-archive/full/crm-14.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-14.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 44,
+      "value": "./assets/crm-archive/thumbs/crm-14.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-14.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 45,
+      "value": "./assets/crm-archive/full/crm-15.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-15.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 45,
+      "value": "./assets/crm-archive/thumbs/crm-15.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-15.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 45,
+      "value": "./assets/crm-archive/full/crm-16.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-16.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 45,
+      "value": "./assets/crm-archive/thumbs/crm-16.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-16.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 46,
+      "value": "./assets/crm-archive/full/crm-17.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-17.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 46,
+      "value": "./assets/crm-archive/thumbs/crm-17.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-17.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 46,
+      "value": "./assets/crm-archive/full/crm-18.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-18.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 46,
+      "value": "./assets/crm-archive/thumbs/crm-18.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-18.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 55,
+      "value": "./assets/crm-archive/full/crm-19.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-19.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 55,
+      "value": "./assets/crm-archive/thumbs/crm-19.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-19.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 55,
+      "value": "./assets/crm-archive/full/crm-20.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-20.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 55,
+      "value": "./assets/crm-archive/thumbs/crm-20.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-20.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 56,
+      "value": "./assets/crm-archive/full/crm-21.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-21.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 56,
+      "value": "./assets/crm-archive/thumbs/crm-21.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-21.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 56,
+      "value": "./assets/crm-archive/full/crm-22.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-22.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 56,
+      "value": "./assets/crm-archive/thumbs/crm-22.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-22.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 57,
+      "value": "./assets/crm-archive/full/crm-23.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-23.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 57,
+      "value": "./assets/crm-archive/thumbs/crm-23.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-23.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 57,
+      "value": "./assets/crm-archive/full/crm-24.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-24.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 57,
+      "value": "./assets/crm-archive/thumbs/crm-24.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-24.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 58,
+      "value": "./assets/crm-archive/full/crm-25.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-25.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 58,
+      "value": "./assets/crm-archive/thumbs/crm-25.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-25.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 58,
+      "value": "./assets/crm-archive/full/crm-26.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-26.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 58,
+      "value": "./assets/crm-archive/thumbs/crm-26.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-26.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 59,
+      "value": "./assets/crm-archive/full/crm-27.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-27.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 59,
+      "value": "./assets/crm-archive/thumbs/crm-27.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-27.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 59,
+      "value": "./assets/crm-archive/full/crm-28.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-28.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 59,
+      "value": "./assets/crm-archive/thumbs/crm-28.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-28.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 60,
+      "value": "./assets/crm-archive/full/crm-29.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-29.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 60,
+      "value": "./assets/crm-archive/thumbs/crm-29.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-29.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 60,
+      "value": "./assets/crm-archive/full/crm-30.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-30.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 60,
+      "value": "./assets/crm-archive/thumbs/crm-30.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-30.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 61,
+      "value": "./assets/crm-archive/full/crm-31.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-31.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 61,
+      "value": "./assets/crm-archive/thumbs/crm-31.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-31.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 70,
+      "value": "./assets/crm-archive/full/crm-33.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-33.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 70,
+      "value": "./assets/crm-archive/thumbs/crm-33.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-33.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 70,
+      "value": "./assets/crm-archive/full/crm-34.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-34.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 70,
+      "value": "./assets/crm-archive/thumbs/crm-34.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-34.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 71,
+      "value": "./assets/crm-archive/full/crm-35.jpg",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-35.jpg",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 71,
+      "value": "./assets/crm-archive/thumbs/crm-35.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-35.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 71,
+      "value": "./assets/crm-archive/full/crm-36.jpg",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-36.jpg",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 71,
+      "value": "./assets/crm-archive/thumbs/crm-36.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-36.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 72,
+      "value": "./assets/crm-archive/full/crm-37.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-37.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 72,
+      "value": "./assets/crm-archive/thumbs/crm-37.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-37.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 72,
+      "value": "./assets/crm-archive/full/crm-38.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-38.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 72,
+      "value": "./assets/crm-archive/thumbs/crm-38.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-38.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 81,
+      "value": "./assets/crm-archive/full/crm-40.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-40.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 81,
+      "value": "./assets/crm-archive/thumbs/crm-40.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-40.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 81,
+      "value": "./assets/crm-archive/full/crm-41.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-41.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 81,
+      "value": "./assets/crm-archive/thumbs/crm-41.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-41.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 82,
+      "value": "./assets/crm-archive/full/crm-42.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-42.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 82,
+      "value": "./assets/crm-archive/thumbs/crm-42.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-42.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 82,
+      "value": "./assets/crm-archive/full/crm-43.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-43.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 82,
+      "value": "./assets/crm-archive/thumbs/crm-43.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-43.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 83,
+      "value": "./assets/crm-archive/full/crm-44.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-44.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 83,
+      "value": "./assets/crm-archive/thumbs/crm-44.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-44.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 92,
+      "value": "./assets/crm-archive/full/crm-45.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-45.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 92,
+      "value": "./assets/crm-archive/thumbs/crm-45.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-45.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 92,
+      "value": "./assets/crm-archive/full/crm-46.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-46.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 92,
+      "value": "./assets/crm-archive/thumbs/crm-46.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-46.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 93,
+      "value": "./assets/crm-archive/full/crm-47.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-47.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 93,
+      "value": "./assets/crm-archive/thumbs/crm-47.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-47.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 93,
+      "value": "./assets/crm-archive/full/crm-48.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-48.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 93,
+      "value": "./assets/crm-archive/thumbs/crm-48.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-48.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 94,
+      "value": "./assets/crm-archive/full/crm-49.png",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-49.png",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 94,
+      "value": "./assets/crm-archive/thumbs/crm-49.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-49.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 95,
+      "value": "./assets/crm-archive/full/crm-50.jpg",
+      "kind": "expanded_makeSlide_full",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/full/crm-50.jpg",
+      "kinds": [
+        "expanded_makeSlide_full"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 95,
+      "value": "./assets/crm-archive/thumbs/crm-50.webp?media=20261004",
+      "kind": "expanded_makeSlide_thumb",
+      "status": "local_file",
+      "resolved_path": "assets/crm-archive/thumbs/crm-50.webp",
+      "kinds": [
+        "expanded_makeSlide_thumb"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 104,
+      "value": "./assets/crm-videos/chapter-01-browser.mp4?media=20261004",
+      "kind": "expanded_videoBase",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/chapter-01-browser.mp4",
+      "kinds": [
+        "expanded_videoBase"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 104,
+      "value": "./assets/crm-videos/posters/chapter-01.png?media=20261004",
+      "kind": "expanded_videoBase",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/posters/chapter-01.png",
+      "kinds": [
+        "expanded_videoBase"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 109,
+      "value": "./assets/crm-videos/chapter-02-browser.mp4?media=20261004",
+      "kind": "expanded_videoBase",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/chapter-02-browser.mp4",
+      "kinds": [
+        "expanded_videoBase"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 109,
+      "value": "./assets/crm-videos/posters/chapter-02.png?media=20261004",
+      "kind": "expanded_videoBase",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/posters/chapter-02.png",
+      "kinds": [
+        "expanded_videoBase"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 114,
+      "value": "./assets/crm-videos/chapter-03-browser.mp4?media=20261004",
+      "kind": "expanded_videoBase",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/chapter-03-browser.mp4",
+      "kinds": [
+        "expanded_videoBase"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 114,
+      "value": "./assets/crm-videos/posters/chapter-03.png?media=20261004",
+      "kind": "expanded_videoBase",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/posters/chapter-03.png",
+      "kinds": [
+        "expanded_videoBase"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 119,
+      "value": "./assets/crm-videos/chapter-04-browser.mp4?media=20261004",
+      "kind": "expanded_videoBase",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/chapter-04-browser.mp4",
+      "kinds": [
+        "expanded_videoBase"
+      ]
+    },
+    {
+      "source": "crm-case.js",
+      "line": 119,
+      "value": "./assets/crm-videos/posters/chapter-04.png?media=20261004",
+      "kind": "expanded_videoBase",
+      "status": "local_file",
+      "resolved_path": "assets/crm-videos/posters/chapter-04.png",
+      "kinds": [
+        "expanded_videoBase"
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "source": "assets/triad-exhibition/index.html",
+      "line": 16,
+      "value": "#product-controller",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "assets/triad-exhibition/index.html",
+      "line": 27,
+      "value": "#exhibition",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 26,
+      "value": "#home",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 32,
+      "value": "#featured-work",
+      "kind": "html_a_href",
+      "target_exists": false,
+      "classification": "existing_navigation_defect_not_missing_asset"
+    },
+    {
+      "source": "index.html",
+      "line": 34,
+      "value": "#about",
+      "kind": "html_a_href",
+      "target_exists": false,
+      "classification": "existing_navigation_defect_not_missing_asset"
+    },
+    {
+      "source": "index.html",
+      "line": 46,
+      "value": "#featured-work",
+      "kind": "html_a_href",
+      "target_exists": false,
+      "classification": "existing_navigation_defect_not_missing_asset"
+    },
+    {
+      "source": "index.html",
+      "line": 48,
+      "value": "#about",
+      "kind": "html_a_href",
+      "target_exists": false,
+      "classification": "existing_navigation_defect_not_missing_asset"
+    },
+    {
+      "source": "index.html",
+      "line": 136,
+      "value": "#case-hubei-job-matching",
+      "kind": "html_a_href",
+      "target_exists": false,
+      "classification": "existing_navigation_defect_not_missing_asset"
+    },
+    {
+      "source": "index.html",
+      "line": 150,
+      "value": "#case-cmb-crm",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 164,
+      "value": "#case-xiaozhaomao-aigc",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 178,
+      "value": "#case-treasury-dashboard",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 192,
+      "value": "#case-c4d-visual",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 219,
+      "value": "#ai-portfolio-copilot",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 220,
+      "value": "#case-cmb-crm",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 221,
+      "value": "#case-xiaozhaomao-aigc",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 222,
+      "value": "#case-treasury-dashboard",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 223,
+      "value": "#case-c4d-visual",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 312,
+      "value": "#capabilities",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 345,
+      "value": "#ai-portfolio-copilot",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 346,
+      "value": "#case-cmb-crm",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 347,
+      "value": "#case-xiaozhaomao-aigc",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 348,
+      "value": "#case-treasury-dashboard",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 349,
+      "value": "#case-c4d-visual",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 477,
+      "value": "#ai-portfolio-copilot",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 478,
+      "value": "#case-cmb-crm",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 479,
+      "value": "#case-xiaozhaomao-aigc",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 480,
+      "value": "#case-treasury-dashboard",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 481,
+      "value": "#case-c4d-visual",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 865,
+      "value": "#ai-portfolio-copilot",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 866,
+      "value": "#case-cmb-crm",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 867,
+      "value": "#case-xiaozhaomao-aigc",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 868,
+      "value": "#case-treasury-dashboard",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 869,
+      "value": "#case-c4d-visual",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 978,
+      "value": "#ai-portfolio-copilot",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 979,
+      "value": "#case-cmb-crm",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 980,
+      "value": "#case-xiaozhaomao-aigc",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 981,
+      "value": "#case-treasury-dashboard",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 982,
+      "value": "#case-c4d-visual",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 1011,
+      "value": "#capabilities",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 1050,
+      "value": "#crm-overview",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 1074,
+      "value": "#crm-overview",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 1075,
+      "value": "#crm-workbench",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 1076,
+      "value": "#crm-leads",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 1077,
+      "value": "#crm-forms",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 1078,
+      "value": "#crm-analytics",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 1079,
+      "value": "#crm-system",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    },
+    {
+      "source": "index.html",
+      "line": 1080,
+      "value": "#crm-reflection",
+      "kind": "html_a_href",
+      "target_exists": true,
+      "classification": "valid_document_anchor"
+    }
+  ],
+  "html_documents": {
+    "assets/triad-exhibition/index.html": {
+      "ids": [
+        "controller-focus",
+        "controller-hotspot",
+        "detail-copy",
+        "detail-eyebrow",
+        "detail-facts",
+        "detail-sheet",
+        "detail-subtitle",
+        "detail-title",
+        "drone-hotspot",
+        "exhibition",
+        "exhibition-film",
+        "exhibition-film-next",
+        "exhibition-title",
+        "focus-design-facts",
+        "focus-detail-image",
+        "focus-feature",
+        "focus-feature-copy",
+        "focus-feature-observations",
+        "focus-feature-tags",
+        "focus-feature-title",
+        "focus-image-caption",
+        "focus-image-index",
+        "focus-map-area",
+        "focus-map-image",
+        "focus-map-label",
+        "focus-map-svg",
+        "focus-palette",
+        "focus-playback",
+        "focus-profile-title",
+        "focus-tab-keys",
+        "focus-tab-light",
+        "focus-tab-stick",
+        "focus-title",
+        "keyboard-hotspot",
+        "product-controller",
+        "ui-announcement"
+      ],
+      "named_anchors": [],
+      "scripts": [
+        {
+          "source": "assets/triad-exhibition/index.html",
+          "line": 13,
+          "type": "module",
+          "src": "./portfolio-embed.js?v=c4d-loader-fix4-20260910&media=20261004"
+        }
+      ]
+    },
+    "index.html": {
+      "ids": [
+        "ai-portfolio-copilot",
+        "capabilities",
+        "case-c4d-visual",
+        "case-cmb-crm",
+        "case-cmb-crm-legacy",
+        "case-treasury-dashboard",
+        "case-xiaozhaomao-aigc",
+        "contact-drawer-title",
+        "contact-panel-role",
+        "contact-panel-title",
+        "contact-roles-title",
+        "contact-tab-contact",
+        "contact-tab-skills",
+        "contact-view-contact",
+        "contact-view-skills",
+        "copilot-footer-note",
+        "copilot-hint",
+        "copilot-input",
+        "copilot-title",
+        "crm-analytics",
+        "crm-case-title",
+        "crm-case-title-legacy",
+        "crm-detail-title",
+        "crm-directory-title",
+        "crm-forms",
+        "crm-leads",
+        "crm-overview",
+        "crm-reader-description",
+        "crm-reader-overview",
+        "crm-reader-overview-title",
+        "crm-reflection",
+        "crm-system",
+        "crm-workbench",
+        "hero-title",
+        "home",
+        "project-c4d-visual",
+        "project-cmb-crm",
+        "project-hubei-job-matching",
+        "project-treasury-dashboard",
+        "project-xiaozhaomao-aigc",
+        "screen-handoff-01-02",
+        "screen-handoff-02-03",
+        "screen-handoff-03-04",
+        "screen-handoff-04-05",
+        "screen-handoff-05-06",
+        "td-case-title",
+        "td-lightbox-caption",
+        "td-stage-view",
+        "td-tab-architecture",
+        "td-tab-components",
+        "td-tab-final",
+        "td-tab-needs",
+        "triad-case-title",
+        "xzm-ai-evidence-1",
+        "xzm-ai-evidence-2",
+        "xzm-ai-evidence-3",
+        "xzm-ai-evidence-4",
+        "xzm-ai-stage-1",
+        "xzm-ai-stage-2",
+        "xzm-ai-stage-3",
+        "xzm-ai-stage-4",
+        "xzm-ai-title",
+        "xzm-case-title",
+        "xzm-lightbox-caption",
+        "xzm-panel-application",
+        "xzm-panel-brand",
+        "xzm-panel-efficiency",
+        "xzm-panel-training",
+        "xzm-panel-workflow",
+        "xzm-tab-application",
+        "xzm-tab-brand",
+        "xzm-tab-efficiency",
+        "xzm-tab-training",
+        "xzm-tab-workflow",
+        "xzm-traditional-title"
+      ],
+      "named_anchors": [],
+      "scripts": [
+        {
+          "source": "index.html",
+          "line": 1420,
+          "type": "classic",
+          "src": "./screen-handoff.js?v=transition-clear-20261007"
+        },
+        {
+          "source": "index.html",
+          "line": 1421,
+          "type": "classic",
+          "src": "./hero.js?v=contact-panel-20261007"
+        },
+        {
+          "source": "index.html",
+          "line": 1422,
+          "type": "classic",
+          "src": "./contact-panel.js?v=transient-motion-20261007"
+        },
+        {
+          "source": "index.html",
+          "line": 1423,
+          "type": "classic",
+          "src": "./copilot-showcase-data.js?v=screen2-experience-20261007"
+        },
+        {
+          "source": "index.html",
+          "line": 1424,
+          "type": "classic",
+          "src": "./copilot.js?v=hero-type-grid-20261008"
+        },
+        {
+          "source": "index.html",
+          "line": 1425,
+          "type": "classic",
+          "src": "./project-index.js?v=contact-handoff-refined-20261007"
+        },
+        {
+          "source": "index.html",
+          "line": 1426,
+          "type": "classic",
+          "src": "./copilot-handoff.js?v=contact-handoff-refined-20261007"
+        },
+        {
+          "source": "index.html",
+          "line": 1427,
+          "type": "classic",
+          "src": "./crm-case.js?v=reading-experience-20261007"
+        },
+        {
+          "source": "index.html",
+          "line": 1428,
+          "type": "classic",
+          "src": "./xiaozhaomao.js?v=reading-experience-20261007"
+        },
+        {
+          "source": "index.html",
+          "line": 1429,
+          "type": "classic",
+          "src": "./treasury-dashboard.js?v=contact-handoff-refined-20261007"
+        },
+        {
+          "source": "index.html",
+          "line": 1430,
+          "type": "module",
+          "src": "./triad-exhibition.js?v=contact-handoff-refined-20261007"
+        },
+        {
+          "source": "index.html",
+          "line": 1431,
+          "type": "module",
+          "src": null
+        }
+      ]
+    }
+  },
+  "worker_urls": [
+    {
+      "source": "assets/triad-exhibition/keyboard-legends.js",
+      "line": 141,
+      "value": "./keyboard-legends-worker.js?v=c4d-web-final4-20260907&media=20261004"
+    }
+  ],
+  "crm_slide_expansions": [
+    {
+      "source_number": "4",
+      "line": 32,
+      "full": "./assets/crm-archive/full/crm-4.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-4.webp?media=20261004"
+    },
+    {
+      "source_number": "5",
+      "line": 32,
+      "full": "./assets/crm-archive/full/crm-5.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-5.webp?media=20261004"
+    },
+    {
+      "source_number": "6",
+      "line": 33,
+      "full": "./assets/crm-archive/full/crm-6.jpg",
+      "thumb": "./assets/crm-archive/thumbs/crm-6.webp?media=20261004"
+    },
+    {
+      "source_number": "7",
+      "line": 33,
+      "full": "./assets/crm-archive/full/crm-7.jpg",
+      "thumb": "./assets/crm-archive/thumbs/crm-7.webp?media=20261004"
+    },
+    {
+      "source_number": "9",
+      "line": 42,
+      "full": "./assets/crm-archive/full/crm-9.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-9.webp?media=20261004"
+    },
+    {
+      "source_number": "10",
+      "line": 42,
+      "full": "./assets/crm-archive/full/crm-10.jpg",
+      "thumb": "./assets/crm-archive/thumbs/crm-10.webp?media=20261004"
+    },
+    {
+      "source_number": "11",
+      "line": 43,
+      "full": "./assets/crm-archive/full/crm-11.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-11.webp?media=20261004"
+    },
+    {
+      "source_number": "12",
+      "line": 43,
+      "full": "./assets/crm-archive/full/crm-12.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-12.webp?media=20261004"
+    },
+    {
+      "source_number": "13",
+      "line": 44,
+      "full": "./assets/crm-archive/full/crm-13.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-13.webp?media=20261004"
+    },
+    {
+      "source_number": "14",
+      "line": 44,
+      "full": "./assets/crm-archive/full/crm-14.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-14.webp?media=20261004"
+    },
+    {
+      "source_number": "15",
+      "line": 45,
+      "full": "./assets/crm-archive/full/crm-15.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-15.webp?media=20261004"
+    },
+    {
+      "source_number": "16",
+      "line": 45,
+      "full": "./assets/crm-archive/full/crm-16.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-16.webp?media=20261004"
+    },
+    {
+      "source_number": "17",
+      "line": 46,
+      "full": "./assets/crm-archive/full/crm-17.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-17.webp?media=20261004"
+    },
+    {
+      "source_number": "18",
+      "line": 46,
+      "full": "./assets/crm-archive/full/crm-18.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-18.webp?media=20261004"
+    },
+    {
+      "source_number": "19",
+      "line": 55,
+      "full": "./assets/crm-archive/full/crm-19.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-19.webp?media=20261004"
+    },
+    {
+      "source_number": "20",
+      "line": 55,
+      "full": "./assets/crm-archive/full/crm-20.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-20.webp?media=20261004"
+    },
+    {
+      "source_number": "21",
+      "line": 56,
+      "full": "./assets/crm-archive/full/crm-21.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-21.webp?media=20261004"
+    },
+    {
+      "source_number": "22",
+      "line": 56,
+      "full": "./assets/crm-archive/full/crm-22.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-22.webp?media=20261004"
+    },
+    {
+      "source_number": "23",
+      "line": 57,
+      "full": "./assets/crm-archive/full/crm-23.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-23.webp?media=20261004"
+    },
+    {
+      "source_number": "24",
+      "line": 57,
+      "full": "./assets/crm-archive/full/crm-24.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-24.webp?media=20261004"
+    },
+    {
+      "source_number": "25",
+      "line": 58,
+      "full": "./assets/crm-archive/full/crm-25.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-25.webp?media=20261004"
+    },
+    {
+      "source_number": "26",
+      "line": 58,
+      "full": "./assets/crm-archive/full/crm-26.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-26.webp?media=20261004"
+    },
+    {
+      "source_number": "27",
+      "line": 59,
+      "full": "./assets/crm-archive/full/crm-27.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-27.webp?media=20261004"
+    },
+    {
+      "source_number": "28",
+      "line": 59,
+      "full": "./assets/crm-archive/full/crm-28.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-28.webp?media=20261004"
+    },
+    {
+      "source_number": "29",
+      "line": 60,
+      "full": "./assets/crm-archive/full/crm-29.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-29.webp?media=20261004"
+    },
+    {
+      "source_number": "30",
+      "line": 60,
+      "full": "./assets/crm-archive/full/crm-30.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-30.webp?media=20261004"
+    },
+    {
+      "source_number": "31",
+      "line": 61,
+      "full": "./assets/crm-archive/full/crm-31.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-31.webp?media=20261004"
+    },
+    {
+      "source_number": "33",
+      "line": 70,
+      "full": "./assets/crm-archive/full/crm-33.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-33.webp?media=20261004"
+    },
+    {
+      "source_number": "34",
+      "line": 70,
+      "full": "./assets/crm-archive/full/crm-34.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-34.webp?media=20261004"
+    },
+    {
+      "source_number": "35",
+      "line": 71,
+      "full": "./assets/crm-archive/full/crm-35.jpg",
+      "thumb": "./assets/crm-archive/thumbs/crm-35.webp?media=20261004"
+    },
+    {
+      "source_number": "36",
+      "line": 71,
+      "full": "./assets/crm-archive/full/crm-36.jpg",
+      "thumb": "./assets/crm-archive/thumbs/crm-36.webp?media=20261004"
+    },
+    {
+      "source_number": "37",
+      "line": 72,
+      "full": "./assets/crm-archive/full/crm-37.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-37.webp?media=20261004"
+    },
+    {
+      "source_number": "38",
+      "line": 72,
+      "full": "./assets/crm-archive/full/crm-38.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-38.webp?media=20261004"
+    },
+    {
+      "source_number": "40",
+      "line": 81,
+      "full": "./assets/crm-archive/full/crm-40.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-40.webp?media=20261004"
+    },
+    {
+      "source_number": "41",
+      "line": 81,
+      "full": "./assets/crm-archive/full/crm-41.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-41.webp?media=20261004"
+    },
+    {
+      "source_number": "42",
+      "line": 82,
+      "full": "./assets/crm-archive/full/crm-42.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-42.webp?media=20261004"
+    },
+    {
+      "source_number": "43",
+      "line": 82,
+      "full": "./assets/crm-archive/full/crm-43.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-43.webp?media=20261004"
+    },
+    {
+      "source_number": "44",
+      "line": 83,
+      "full": "./assets/crm-archive/full/crm-44.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-44.webp?media=20261004"
+    },
+    {
+      "source_number": "45",
+      "line": 92,
+      "full": "./assets/crm-archive/full/crm-45.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-45.webp?media=20261004"
+    },
+    {
+      "source_number": "46",
+      "line": 92,
+      "full": "./assets/crm-archive/full/crm-46.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-46.webp?media=20261004"
+    },
+    {
+      "source_number": "47",
+      "line": 93,
+      "full": "./assets/crm-archive/full/crm-47.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-47.webp?media=20261004"
+    },
+    {
+      "source_number": "48",
+      "line": 93,
+      "full": "./assets/crm-archive/full/crm-48.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-48.webp?media=20261004"
+    },
+    {
+      "source_number": "49",
+      "line": 94,
+      "full": "./assets/crm-archive/full/crm-49.png",
+      "thumb": "./assets/crm-archive/thumbs/crm-49.webp?media=20261004"
+    },
+    {
+      "source_number": "50",
+      "line": 95,
+      "full": "./assets/crm-archive/full/crm-50.jpg",
+      "thumb": "./assets/crm-archive/thumbs/crm-50.webp?media=20261004"
+    }
+  ],
+  "dynamic_asset_templates": [
+    {
+      "source": "crm-case.js",
+      "line": 16,
+      "template": "${assetBase}/full/crm-${stem}.${options.publicExtension || extension}",
+      "coverage": "expanded_44_makeSlide_calls"
+    },
+    {
+      "source": "crm-case.js",
+      "line": 17,
+      "template": "${assetBase}/thumbs/crm-${stem}.webp?media=20261004",
+      "coverage": "expanded_44_makeSlide_calls"
+    },
+    {
+      "source": "crm-case.js",
+      "line": 104,
+      "template": "${videoBase}/chapter-01-browser.mp4?media=20261004",
+      "coverage": "expanded_constant_videoBase"
+    },
+    {
+      "source": "crm-case.js",
+      "line": 104,
+      "template": "${videoBase}/posters/chapter-01.png?media=20261004",
+      "coverage": "expanded_constant_videoBase"
+    },
+    {
+      "source": "crm-case.js",
+      "line": 109,
+      "template": "${videoBase}/chapter-02-browser.mp4?media=20261004",
+      "coverage": "expanded_constant_videoBase"
+    },
+    {
+      "source": "crm-case.js",
+      "line": 109,
+      "template": "${videoBase}/posters/chapter-02.png?media=20261004",
+      "coverage": "expanded_constant_videoBase"
+    },
+    {
+      "source": "crm-case.js",
+      "line": 114,
+      "template": "${videoBase}/chapter-03-browser.mp4?media=20261004",
+      "coverage": "expanded_constant_videoBase"
+    },
+    {
+      "source": "crm-case.js",
+      "line": 114,
+      "template": "${videoBase}/posters/chapter-03.png?media=20261004",
+      "coverage": "expanded_constant_videoBase"
+    },
+    {
+      "source": "crm-case.js",
+      "line": 119,
+      "template": "${videoBase}/chapter-04-browser.mp4?media=20261004",
+      "coverage": "expanded_constant_videoBase"
+    },
+    {
+      "source": "crm-case.js",
+      "line": 119,
+      "template": "${videoBase}/posters/chapter-04.png?media=20261004",
+      "coverage": "expanded_constant_videoBase"
+    }
+  ]
+}

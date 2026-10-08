@@ -1,0 +1,117 @@
+[
+  {
+    "route": "/media/assets/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4",
+    "expected_bytes": 55224621,
+    "expected_sha256": "b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217",
+    "parts": [
+      {
+        "path": "/media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/0.bin",
+        "exists": true,
+        "expected_bytes": 20971520,
+        "actual_bytes": 20971520,
+        "size_match": true
+      },
+      {
+        "path": "/media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/1.bin",
+        "exists": true,
+        "expected_bytes": 20971520,
+        "actual_bytes": 20971520,
+        "size_match": true
+      },
+      {
+        "path": "/media-parts/b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217/2.bin",
+        "exists": true,
+        "expected_bytes": 13281581,
+        "actual_bytes": 13281581,
+        "size_match": true
+      }
+    ],
+    "part_count": 3,
+    "expected_part_count": 3,
+    "actual_bytes": 55224621,
+    "concatenated_sha256": "b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217",
+    "concatenated_sha256_match": true,
+    "original_path": "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4",
+    "original_exists": true,
+    "matches_original": true
+  },
+  {
+    "route": "/media/assets/triad-exhibition/assets/bright-intro-4k60-web.mp4",
+    "expected_bytes": 84638439,
+    "expected_sha256": "7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27",
+    "parts": [
+      {
+        "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/0.bin",
+        "exists": true,
+        "expected_bytes": 20971520,
+        "actual_bytes": 20971520,
+        "size_match": true
+      },
+      {
+        "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/1.bin",
+        "exists": true,
+        "expected_bytes": 20971520,
+        "actual_bytes": 20971520,
+        "size_match": true
+      },
+      {
+        "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/2.bin",
+        "exists": true,
+        "expected_bytes": 20971520,
+        "actual_bytes": 20971520,
+        "size_match": true
+      },
+      {
+        "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/3.bin",
+        "exists": true,
+        "expected_bytes": 20971520,
+        "actual_bytes": 20971520,
+        "size_match": true
+      },
+      {
+        "path": "/media-parts/7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27/4.bin",
+        "exists": true,
+        "expected_bytes": 752359,
+        "actual_bytes": 752359,
+        "size_match": true
+      }
+    ],
+    "part_count": 5,
+    "expected_part_count": 5,
+    "actual_bytes": 84638439,
+    "concatenated_sha256": "7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27",
+    "concatenated_sha256_match": true,
+    "original_path": "原始素材/triad-exhibition/assets/bright-intro-4k60-web.mp4",
+    "original_exists": true,
+    "matches_original": true
+  },
+  {
+    "route": "/media/assets/xiaozhaomao/application-public-full.png",
+    "expected_bytes": 37113692,
+    "expected_sha256": "b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf",
+    "parts": [
+      {
+        "path": "/media-parts/b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf/0.bin",
+        "exists": true,
+        "expected_bytes": 20971520,
+        "actual_bytes": 20971520,
+        "size_match": true
+      },
+      {
+        "path": "/media-parts/b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf/1.bin",
+        "exists": true,
+        "expected_bytes": 16142172,
+        "actual_bytes": 16142172,
+        "size_match": true
+      }
+    ],
+    "part_count": 2,
+    "expected_part_count": 2,
+    "actual_bytes": 37113692,
+    "concatenated_sha256": "b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf",
+    "concatenated_sha256_match": true,
+    "original_path": "原始素材/xiaozhaomao/application-public-full.png",
+    "original_exists": true,
+    "matches_original": true
+  }
+]

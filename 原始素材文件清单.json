@@ -1,0 +1,227 @@
+{
+  "format": 1,
+  "file_count": 55,
+  "total_bytes": 976462344,
+  "files": {
+    "原始素材/crm/product-overview.webp": {
+      "bytes": 82244,
+      "sha256": "b68bab0f3b2b0c6b1d44b2cf5d7827e2e9ad985d04a6039fe923a716a0f5ae22"
+    },
+    "原始素材/crm/workbench-redesign.webp": {
+      "bytes": 158056,
+      "sha256": "49c23745c1cb366764b1340c04edb89781026f4930626540001106af1ddc85bc"
+    },
+    "原始素材/crm-archive/full/crm-18-1.jpg": {
+      "bytes": 454325,
+      "sha256": "6f2ca5b58ae24d062191f9873095975b2f01e4b592bf3c6697f6a6c571e43edb"
+    },
+    "原始素材/crm-archive/full/crm-32.png": {
+      "bytes": 777569,
+      "sha256": "ffd6982d8b41183d2c872ef487ff7b7de0430f293efad735b717d07bd6b4a714"
+    },
+    "原始素材/crm-archive/full/crm-39.png": {
+      "bytes": 751966,
+      "sha256": "5a3b3b5a3e680d862d1e1ec9dc10c890f1cf00fcc648fc479714a20432276aae"
+    },
+    "原始素材/crm-archive/full/crm-8.png": {
+      "bytes": 741201,
+      "sha256": "11f02ebe00c15ef1b364f09bb738661be11fb1e13f2c5a205502b78ec3807380"
+    },
+    "原始素材/crm-archive/manifest.json": {
+      "bytes": 11505,
+      "sha256": "691bcc0421045beb54b93a1d95f763060b91cede4436c5e20259d3e0ff5bc26d"
+    },
+    "原始素材/crm-archive/thumbs/crm-18-1.webp": {
+      "bytes": 6284,
+      "sha256": "cb4d04f69f6b327352912534d81482de385e33c2b4bda2430a2f4cc549558ade"
+    },
+    "原始素材/crm-archive/thumbs/crm-32.webp": {
+      "bytes": 6974,
+      "sha256": "ff81c30b9c58893765464078e8205942b94b76b363987b538301c412c7a6be8b"
+    },
+    "原始素材/crm-archive/thumbs/crm-39.webp": {
+      "bytes": 6752,
+      "sha256": "c3574197cedc2115319e60eb5420513d4ff8f7faf92e3c571de3f7d52bc61db4"
+    },
+    "原始素材/crm-archive/thumbs/crm-8.webp": {
+      "bytes": 6090,
+      "sha256": "ffb1f5c1915337168d0893aba64890274648692244229725e2728d92ec79fd13"
+    },
+    "原始素材/crm-videos/chapter-01.mp4": {
+      "bytes": 5395308,
+      "sha256": "d20fa876dfc6a22e224461b8818fb8df03bc0f73ff34c56798f5682221054b7e"
+    },
+    "原始素材/crm-videos/chapter-02.mp4": {
+      "bytes": 5082960,
+      "sha256": "b6ad199166c47b6c19c173e26b778d8c6f3b27194d461dbb6512e184db6ef150"
+    },
+    "原始素材/crm-videos/chapter-03.mp4": {
+      "bytes": 5536545,
+      "sha256": "c6b0eb14f975d7e49635c194a2d517b52e60277f2892711af44505d01615abfe"
+    },
+    "原始素材/crm-videos/chapter-04.mp4": {
+      "bytes": 5219854,
+      "sha256": "daf5c6903b6381c9d2cbb8d4f980159540d9905ca902407447a37a245dbbd34b"
+    },
+    "原始素材/treasury/figma-source.svg": {
+      "bytes": 16664359,
+      "sha256": "f628fa677089f7af3474ef7ee40116f94e707332288d8b015d43ba7776f47751"
+    },
+    "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-crf10-test.mp4": {
+      "bytes": 24319548,
+      "sha256": "f772bcc0aaa1e52733ce6d1635e243709e7897baaf9ce0f6ebf46a1363ca3e1a"
+    },
+    "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-hevc.mp4": {
+      "bytes": 66666824,
+      "sha256": "f5564f7649dd96f2d82e12f25b83ecae78077d7df8c62d877a71008f63fa84ec"
+    },
+    "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web-ref1.mp4": {
+      "bytes": 49942871,
+      "sha256": "c2910abab42e8ce5324d4779c35f1a93a7dd80fe8be5d477679d58a2767cea45"
+    },
+    "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60-web.mp4": {
+      "bytes": 55224621,
+      "sha256": "b81027b0b73ea0c881c68f76d9c9399ab121e05c706657711d0e1a10506ac217"
+    },
+    "原始素材/triad-exhibition/assets/bright-idle-smooth-turns-4k60.mp4": {
+      "bytes": 89690095,
+      "sha256": "6aad0288768b603aabe5f9711fe1c79e4d2ec430f5894e3391f56bb806d0afce"
+    },
+    "原始素材/triad-exhibition/assets/bright-intro-4k60-web-crf10-test.mp4": {
+      "bytes": 37099638,
+      "sha256": "b2d529c64c48304d1c27231738439e93357e2c98b4aaf6bdf6728528586653f6"
+    },
+    "原始素材/triad-exhibition/assets/bright-intro-4k60-web-hevc.mp4": {
+      "bytes": 102521369,
+      "sha256": "87ab188b277d10035b878f4d0d698ecf007edbb8e76585df1b3b11a286e2e5ba"
+    },
+    "原始素材/triad-exhibition/assets/bright-intro-4k60-web-ref1.mp4": {
+      "bytes": 80910795,
+      "sha256": "7f26a42562afd162aa97ed785f53fcbbbebc10f40c503f8b052cfb4132e526b0"
+    },
+    "原始素材/triad-exhibition/assets/bright-intro-4k60-web.mp4": {
+      "bytes": 84638439,
+      "sha256": "7de85b5a5982c254fe9930b338ab441d90acad86e91ca210d99814daae2a6e27"
+    },
+    "原始素材/triad-exhibition/assets/bright-intro-4k60.mp4": {
+      "bytes": 142500008,
+      "sha256": "0296a580b723dd886fc31e5c93bdd0accefc471683620c3b12ee637254ece5d7"
+    },
+    "原始素材/xiaozhaomao/application-lightbox.jpg": {
+      "bytes": 740755,
+      "sha256": "161a6765c6157c0d2aa088ce381d1e8c1e5f3f62688819e9be8b632ae05a25a9"
+    },
+    "原始素材/xiaozhaomao/application-metro-full.png": {
+      "bytes": 74979544,
+      "sha256": "18e36d1697f9e22e07bfeab901f4211583fc05cf31bb32cbe3d44782b471d243"
+    },
+    "原始素材/xiaozhaomao/application-metro.jpg": {
+      "bytes": 947205,
+      "sha256": "4ed83b06a7dbf8c587bec2d0188de6b32394561abe62a1bb26757beb48e65a53"
+    },
+    "原始素材/xiaozhaomao/application-outdoor-full.png": {
+      "bytes": 63685006,
+      "sha256": "e7f0857813b8feec1ca56ddd24a515cb38295fef7987e743fc4fe28b061406b1"
+    },
+    "原始素材/xiaozhaomao/application-outdoor.jpg": {
+      "bytes": 608635,
+      "sha256": "602a7c01763faf99e078ee1ec9abf81aaa95b5de003e0e432ae9fa018b935374"
+    },
+    "原始素材/xiaozhaomao/application-public-full.png": {
+      "bytes": 37113692,
+      "sha256": "b944ecce55d415d200ae69b2f1c1aeb34498c81090b4f1827e92a987224acadf"
+    },
+    "原始素材/xiaozhaomao/application-public.jpg": {
+      "bytes": 407197,
+      "sha256": "25869054618bf214d05f58ac28665205843cff3ce39903ddec0f06a6e94919ba"
+    },
+    "原始素材/xiaozhaomao/brand-application.png": {
+      "bytes": 16023562,
+      "sha256": "ab5750a2fe383b7740d014fd98b15d82f9172ccd8b597ac77aedf8510acb68a6"
+    },
+    "原始素材/xiaozhaomao/ip-line.png": {
+      "bytes": 76451,
+      "sha256": "612a53499905fcd90513eca06041dcef7a6804e11123e023e3cdb1a311a27f31"
+    },
+    "原始素材/xiaozhaomao/ip-seed.png": {
+      "bytes": 103299,
+      "sha256": "ecc3920a4afd7e617d44cd6dfda643df2e2dbf27263ce9b4d2955f615b88f603"
+    },
+    "原始素材/xiaozhaomao/mascot-hero.png": {
+      "bytes": 841188,
+      "sha256": "6e0e1f83a7abc23439802a1ef7932b7dee47aecb654ae0dca2d980c2292aaf7b"
+    },
+    "原始素材/xiaozhaomao/season-autumn.jpg": {
+      "bytes": 328944,
+      "sha256": "765dbb3f3c8d8372f0e2023549e549b75ee883200a3559a8ab3ed74c8fa659d7"
+    },
+    "原始素材/xiaozhaomao/season-spring.jpg": {
+      "bytes": 200485,
+      "sha256": "8e4fd496c65f0a3feb1c16812e16c38bb416365200820d14d0697519cc981114"
+    },
+    "原始素材/xiaozhaomao/season-summer.jpg": {
+      "bytes": 265114,
+      "sha256": "5d9520ba8061ec20ef764379b650a49da1495661a643387294068451be6f56e1"
+    },
+    "原始素材/xiaozhaomao/season-winter.jpg": {
+      "bytes": 265744,
+      "sha256": "4ce301cf280fafaf23ec7845efd8ec751b3cfee44a3fb855ad8dec378d83a784"
+    },
+    "原始素材/xiaozhaomao/training-matrix.png": {
+      "bytes": 1588985,
+      "sha256": "9cf88d7d5848f85abeb3f8b67ee2ad6b5ab8037bced5d4fba7969398fb6470c8"
+    },
+    "原始素材/xiaozhaomao/training-process.png": {
+      "bytes": 3178462,
+      "sha256": "48ca5eaf43b341313d23d03fab5c767c5a4cbffe444cd15708b83ad4eabd79a5"
+    },
+    "原始素材/xiaozhaomao/training-stage-01.jpg": {
+      "bytes": 65739,
+      "sha256": "539192bec4d314f805cb61315f9a924fcfed560b7d1fccbd21c05858ce4f66b7"
+    },
+    "原始素材/xiaozhaomao/workflow/ai-app-ai-work.png": {
+      "bytes": 28533,
+      "sha256": "43167c6a34c1958518d8044e97923833fee8da7fa4e52cc3bf03798d63e4f95f"
+    },
+    "原始素材/xiaozhaomao/workflow/ai-app-customer.png": {
+      "bytes": 29434,
+      "sha256": "a70e2e00c5e4683b472eab23dc685374f9ae01a86fab80266e011427aaff668a"
+    },
+    "原始素材/xiaozhaomao/workflow/ai-app-enterprise.png": {
+      "bytes": 28505,
+      "sha256": "f3a4da6b05eda675e9d3298e0b4dbcdea70caa5910fc89e3794457f10fbca925"
+    },
+    "原始素材/xiaozhaomao/workflow/ai-app-security.png": {
+      "bytes": 29185,
+      "sha256": "38a9d022cd0047f5d07eba0c771553dcf719b5ea6927220a1b832be2b293390a"
+    },
+    "原始素材/xiaozhaomao/workflow/ai-application-group.png": {
+      "bytes": 126142,
+      "sha256": "bf63e5eb3b0dad09a8ab4caf0d9d285f5bb55f3f7af1dfcee1043873aaea09f3"
+    },
+    "原始素材/xiaozhaomao/workflow/ai-batch-group.png": {
+      "bytes": 60942,
+      "sha256": "e75e5d9680da1a63128d2267a233b78c759f4237f67c6a7b59e5d6e71b5ee860"
+    },
+    "原始素材/xiaozhaomao/workflow/ai-calibration-group.png": {
+      "bytes": 17641,
+      "sha256": "699321379b8cbf911a83ddaff178ed0a61560e7811ff108aed10395167071681"
+    },
+    "原始素材/xiaozhaomao/workflow/ai-enterprise-hero.png": {
+      "bytes": 247225,
+      "sha256": "7827eec4ce3bdbe9f56aab13ebbdcc6e9f75677d0527454990402dffa5a125c6"
+    },
+    "原始素材/xiaozhaomao/workflow/traditional-modeling.png": {
+      "bytes": 25346,
+      "sha256": "16467ede93d8a8901ff5003332c5be65b4065af7fe8cc27325372f867771dbc7"
+    },
+    "原始素材/xiaozhaomao/workflow/traditional-post.png": {
+      "bytes": 17367,
+      "sha256": "4df07ecee77551760c89ac682395ea038c89dbb74feb20214e7688317587cfa2"
+    },
+    "原始素材/xiaozhaomao/workflow/traditional-rendering.png": {
+      "bytes": 15817,
+      "sha256": "c50a53a432b660eb89347999a7dd85c9ca3855a07bbd8495f26d907292570130"
+    }
+  }
+}
