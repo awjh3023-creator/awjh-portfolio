@@ -6,12 +6,12 @@
 
 1. 安装 [Git for Windows](https://git-scm.com/install/windows)，保留 Git Credential Manager 登录支持。
 2. 安装 [Python 3.10 或以上](https://www.python.org/downloads/windows/)。安装后重新打开终端，运行 `py -3 --version`，确认版本符合要求。
-3. 使用已有 GitHub Desktop，或安装 [GitHub Desktop](https://desktop.github.com/) 后通过浏览器登录 `Andy010302`。在 **File → Clone repository → GitHub.com** 找到私有仓库 `awjh-portfolio`，选择本地目录并克隆。列表未出现时先确认账户与仓库权限，也可在 URL 页填写仓库地址。
+3. 使用已有 GitHub Desktop，或安装 [GitHub Desktop](https://desktop.github.com/) 后通过浏览器登录 `awjh3023-creator`。在 **File → Clone repository → GitHub.com** 找到私有仓库 `awjh-portfolio`，选择本地目录并克隆。列表未出现时先确认账户与仓库权限，也可在 URL 页填写仓库地址。
 
 如果使用终端克隆，在希望保存项目的父目录执行：
 
 ```powershell
-git clone https://github.com/Andy010302/awjh-portfolio.git
+git clone https://github.com/awjh3023-creator/awjh-portfolio.git
 cd awjh-portfolio
 ```
 
@@ -26,7 +26,7 @@ Mac 使用已经建立的新本地仓库。若更换位置或电脑，在父目�
 进入仓库，在 GitHub **Settings → Emails** 获取自己的 `noreply` 地址。将下面第二行的占位文字替换为该地址再执行；使用仓库级配置，不影响其他项目。
 
 ```bash
-git config --local user.name "Andy010302"
+git config --local user.name "awjh3023-creator"
 git config --local user.email "YOUR_GITHUB_NOREPLY_ADDRESS"
 git config --local --get user.name
 git config --local --get user.email

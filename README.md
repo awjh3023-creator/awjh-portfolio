@@ -1,6 +1,6 @@
 # 魏佳豪个人作品集 · awjh-portfolio
 
-这是 [awjh.design](https://awjh.design/) 的开发仓库，GitHub 地址为 [Andy010302/awjh-portfolio](https://github.com/Andy010302/awjh-portfolio)，可见性为 **Private**。
+这是 [awjh.design](https://awjh.design/) 的开发仓库，GitHub 地址为 [awjh3023-creator/awjh-portfolio](https://github.com/awjh3023-creator/awjh-portfolio)，可见性为 **Private**。
 
 `site/` 从最新正式线上版本 `hero-type-grid-20261008` 的完整发布包导入，初始 **204 个文件保持原字节**。正式部署为腾讯云 EdgeOne Pages，部署 ID `dps7znsy7xkz`。GitHub 保存代码、协作和版本历史；**提交或 push 不会自动更新网站**，本仓库不启用 GitHub Pages 或自动发布流水线。
 

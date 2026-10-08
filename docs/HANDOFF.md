@@ -6,7 +6,7 @@
 
 | 项目 | 接续事实 |
 | --- | --- |
-| GitHub | `Andy010302/awjh-portfolio`，Private，默认分支 `main` |
+| GitHub | `awjh3023-creator/awjh-portfolio`，Private，默认分支 `main` |
 | 正式网站 | <https://awjh.design/> |
 | 导入版本 / 正式基线标签 | `hero-type-grid-20261008` |
 | 生产托管 | 腾讯云 EdgeOne Pages |
