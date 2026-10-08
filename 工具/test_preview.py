@@ -11,6 +11,7 @@ import sys
 import threading
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.dont_write_bytecode = True
 TOOLS = Path(__file__).resolve().parent
@@ -113,6 +114,96 @@ class PortablePreviewTest(unittest.TestCase):
             self.assertIn("已被占用", result.stdout)
             with socket.create_connection(("127.0.0.1", 4183), timeout=1):
                 pass
+
+
+class ChatRelayPreviewTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        spec = importlib.util.spec_from_file_location("relay_preview", TOOLS / "preview.py")
+        cls.preview = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.preview)
+        spec = importlib.util.spec_from_file_location("preview_chat_relay", TOOLS / "chat_relay.py")
+        cls.relay = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.relay)
+
+    def start_server(self, real_chat=True):
+        handler = type("TestRealChatHandler", (self.relay.ChatRelayMixin, self.preview.PreviewHandler), {}) if real_chat else None
+        server = self.preview.PreviewServer(("127.0.0.1", 0), handler_class=handler)
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        self.addCleanup(server.server_close)
+        self.addCleanup(thread.join, 5)
+        self.addCleanup(server.shutdown)
+        thread.start()
+        return server
+
+    @staticmethod
+    def request(server, body, headers):
+        connection = http.client.HTTPConnection("127.0.0.1", server.server_port, timeout=5)
+        try:
+            connection.request("POST", "/api/dify-chat", body, headers)
+            response = connection.getresponse()
+            return response.status, dict(response.getheaders()), response.read()
+        finally:
+            connection.close()
+
+    def test_random_loopback_port_uses_an_accepted_upstream_origin(self):
+        server = self.start_server()
+        question = b'{"query":"local regression question"}'
+        answer = '{"answer":"本地回归答案","conversation_id":"local-test"}\n'.encode("utf-8")
+
+        def upstream(command, **kwargs):
+            self.assertEqual(command[-1], "https://awjh.design/api/dify-chat")
+            self.assertEqual(kwargs["input"], question)
+            origins = [command[index + 1] for index, argument in enumerate(command[:-1])
+                       if argument == "--header" and command[index + 1].startswith("Origin:")]
+            if origins != ["Origin: https://awjh.design"]:
+                return subprocess.CompletedProcess(command, 0, b'HTTP/2 403\r\n\r\n{"code":"ORIGIN_NOT_ALLOWED"}', b"")
+            return subprocess.CompletedProcess(command, 0,
+                b'HTTP/2 200\r\nContent-Type: application/json\r\nAccess-Control-Allow-Origin: https://awjh.design\r\nVary: Accept-Encoding\r\n\r\n' + answer, b"")
+
+        with patch.object(self.relay.subprocess, "run", side_effect=upstream):
+            for host in ("127.0.0.1", "localhost"):
+                origin = f"http://{host}:{server.server_port}"
+                with self.subTest(origin=origin):
+                    status, headers, body = self.request(server, question, {
+                        "Host": f"{host}:{server.server_port}", "Origin": origin,
+                        "Content-Type": "application/json",
+                    })
+                    self.assertEqual(status, 200)
+                    self.assertEqual(body, answer)
+                    self.assertEqual(headers["Access-Control-Allow-Origin"], origin)
+                    self.assertEqual(headers["Vary"], "Accept-Encoding, Origin")
+                    self.assertEqual(headers["Cache-Control"], "no-store")
+
+    def test_invalid_requests_never_contact_upstream(self):
+        server = self.start_server()
+        allowed = {"Origin": f"http://127.0.0.1:{server.server_port}", "Content-Type": "application/json"}
+        cases = [
+            ({"Origin": "https://example.com"}, 403, "ORIGIN_NOT_ALLOWED"),
+            ({"Origin": f"http://127.0.0.1:{server.server_port % 65535 + 1}"}, 403, "ORIGIN_NOT_ALLOWED"),
+            ({"Host": "example.com"}, 403, "HOST_NOT_ALLOWED"),
+            ({"Content-Type": "text/plain"}, 415, "UNSUPPORTED_MEDIA_TYPE"),
+            ({"Content-Length": "invalid"}, 400, "INVALID_INPUT"),
+            ({"Transfer-Encoding": "chunked"}, 400, "INVALID_INPUT"),
+            ({"Content-Length": "16385"}, 413, "REQUEST_TOO_LARGE"),
+        ]
+        with patch.object(self.relay.subprocess, "run", side_effect=AssertionError("Unexpected upstream request")) as curl:
+            for changed, expected_status, code in cases:
+                with self.subTest(headers=changed):
+                    status, _, body = self.request(server, b"{}", {**allowed, **changed})
+                    self.assertEqual(status, expected_status)
+                    self.assertEqual(json.loads(body)["code"], code)
+            curl.assert_not_called()
+
+    def test_default_preview_rejects_chat_without_contacting_upstream(self):
+        server = self.start_server(real_chat=False)
+        with patch.object(self.relay.subprocess, "run", side_effect=AssertionError("Unexpected upstream request")) as curl:
+            status, _, body = self.request(server, b"{}", {
+                "Origin": f"http://127.0.0.1:{server.server_port}", "Content-Type": "application/json",
+            })
+            self.assertEqual(status, 503)
+            self.assertEqual(json.loads(body)["error"], "local_preview_dify_disabled")
+            curl.assert_not_called()
 
 
 if __name__ == "__main__":

@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 
 API_PATH = "/api/dify-chat"
 UPSTREAM_URL = "https://awjh.design/api/dify-chat"
+UPSTREAM_ORIGIN = "https://awjh.design"
 CURL = "/usr/bin/curl"
 MAX_BODY_BYTES = 16 * 1024
 RELAY_TIMEOUT_SECONDS = 57
@@ -126,9 +127,8 @@ class ChatRelayMixin:
         command = [CURL, "-q", "--silent", "--show-error", "--include",
                    "--suppress-connect-headers", "--proto", "=https",
                    "--connect-timeout", "5", "--max-time", str(RELAY_TIMEOUT_SECONDS),
-                   "--request", method, "--header", "Accept: application/json"]
-        if origin:
-            command += ["--header", f"Origin: {origin}"]
+                   "--request", method, "--header", "Accept: application/json",
+                   "--header", f"Origin: {UPSTREAM_ORIGIN}"]
         if method == "POST":
             command += ["--header", "Content-Type: application/json", "--data-binary", "@-"]
         command.append(UPSTREAM_URL)
@@ -141,6 +141,12 @@ class ChatRelayMixin:
                 return self.api_error(502, "AI_SERVICE_UNAVAILABLE", "本地预览暂时无法连接线上AI服务，请稍后重试。")
             status, headers, reply = parse_curl_response(completed.stdout)
             headers["Cache-Control"] = "no-store"
+            # Upstream authorization uses its fixed site origin; the browser
+            # receives only the loopback origin already checked by serve_api.
+            headers["Access-Control-Allow-Origin"] = origin or None
+            vary = headers.get("Vary") or ""
+            if origin and "origin" not in {item.strip().lower() for item in vary.split(",")}:
+                headers["Vary"] = f"{vary}, Origin" if vary else "Origin"
             # Location, cookies and hop-by-hop framing are not relayed.
             self.send_api_body(status, reply, headers)
         except subprocess.TimeoutExpired:
