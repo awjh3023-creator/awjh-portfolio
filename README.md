@@ -1,4 +1,4 @@
-# 魏佳豪个人作品集 · 最新正式版
+# andy
 
 这是 [awjh.design](https://awjh.design/) 最新已上线版本的完整整理，版本 `hero-type-grid-20261008`。本仓库属于 **awjh3023-creator（3023 账号）**，保持私有。
 
